@@ -18,7 +18,7 @@
 <div class="apps-whats-new" aria-label="Latest updates">
   <div class="apps-whats-new-title">What's new</div>
   <div class="apps-whats-new-items">
-    <span class="apps-whats-new-item is-neon-vision-editor">Nov 24, 2026: Neon Vision Editor 2.2.7 Line commands such as Join Lines, Delete Line, Toggle Comment and Sort Lines change only the lines you selected. Before, they could rewrite the whole document.</span>
+<span class="apps-whats-new-item">No app updates have been documented in the last seven days. Browse the changelog for earlier releases.</span>
   </div>
 </div>
 
