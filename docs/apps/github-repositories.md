@@ -14,7 +14,7 @@ This page tracks repository, GitHub Pages, and release status for all documented
 | [Morphia](/apps/morphia/overview) | App Store release · 1.2.0 | [h3pdesign.github.io/Morphia-Public](https://h3pdesign.github.io/Morphia-Public/) | [Morphia-Public](https://github.com/h3pdesign/Morphia-Public) | [App Store](https://apps.apple.com/app/morphia-living-art/id6833573410) |
 | [Image Sorter](/apps/image-sorter/overview) | App Store release · 1.0 | — | [Image-Sorter-AI-Public](https://github.com/h3pdesign/Image-Sorter-AI-Public) | [Mac App Store](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) |
 | [Vistral](/apps/vistral/overview) | App Store release · 1.0 | — | Not public | [App Store](https://apps.apple.com/us/app/vistral/id6759879882) |
-| [Broadside](/apps/broadside/overview) | Private beta · 10 | — | [Broadside-Public](https://github.com/h3pdesign/Broadside-Public) | [Request access](/support/support-and-feedback) |
+| [Broadside](/apps/broadside/overview) | Private beta · 10 | [h3pdesign.github.io/Broadside-Public](https://h3pdesign.github.io/Broadside-Public/) | [Broadside-Public](https://github.com/h3pdesign/Broadside-Public) | [Request access](/support/support-and-feedback) |
 | [History Vision](/apps/history-vision/overview) | Private beta · 1.0 | — | Not public | [Request access](/support/support-and-feedback) |
 | [Release Assistant](/apps/release-assistant/overview) | Internal alpha · 0.2.0 | — | Not public | [Request access](/support/support-and-feedback) |
 
