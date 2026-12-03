@@ -1,35 +1,33 @@
 # GitHub Repositories
 
-This page tracks repository mapping for all documented apps.
+This page tracks repository, GitHub Pages, and release status for all documented apps. Release data mirrors the app catalog (`docs/.vitepress/data/apps.ts`).
 
-## Public Repositories
+## Apps
 
-- Neon Vision Editor: [GitHub](https://github.com/h3pdesign/Neon-Vision-Editor)
-- GitBird: [GitHub](https://github.com/h3pdesign/GitBird)
-- Documentation Portal (`apps-h3p.com`): [GitHub](https://github.com/h3pdesign/appsh3p)
+| App | Release status | Visit | GitHub | Store |
+| --- | --- | --- | --- | --- |
+| [Neon Vision Editor](/apps/neon-vision-editor/overview) | App Store release · 2.3 | [h3pdesign.github.io/Neon-Vision-Editor](https://h3pdesign.github.io/Neon-Vision-Editor/) | [Neon-Vision-Editor](https://github.com/h3pdesign/Neon-Vision-Editor) | [App Store](https://apps.apple.com/us/app/neon-vision-editor/id6758950965) |
+| [GitBird](/apps/gitbird/overview) | Public release · 2.1.10 | — | [GitBird](https://github.com/h3pdesign/GitBird) | [GitHub Releases](https://github.com/h3pdesign/GitBird/releases) |
+| [Liquid Record](/apps/liquid-record/overview) | App Store release · 1.3.0 | [h3pdesign.github.io/Liquid-Record-Public](https://h3pdesign.github.io/Liquid-Record-Public/) | [Liquid-Record-Public](https://github.com/h3pdesign/Liquid-Record-Public) | [App Store](https://apps.apple.com/us/app/liquid-record-audio-recorder/id6812232944) |
+| [Metrics Data](/apps/metric-data/overview) | App Store release · 1.1.2 | [h3pdesign.github.io/Metrics-Data-Public](https://h3pdesign.github.io/Metrics-Data-Public/) | [Metrics-Data-Public](https://github.com/h3pdesign/Metrics-Data-Public) | [App Store](https://apps.apple.com/us/app/metrics-data/id6758959570) |
+| [Lingua Latina](/apps/lingua-latina/overview) | App Store release · 1.8.3 | [h3pdesign.github.io/Lingua-Latina-Public](https://h3pdesign.github.io/Lingua-Latina-Public/) | [Lingua-Latina-Public](https://github.com/h3pdesign/Lingua-Latina-Public) | [App Store](https://apps.apple.com/us/app/lingua-latina/id6767503541) |
+| [Morphia](/apps/morphia/overview) | App Store release · 1.2.0 | [h3pdesign.github.io/Morphia-Public](https://h3pdesign.github.io/Morphia-Public/) | [Morphia-Public](https://github.com/h3pdesign/Morphia-Public) | [App Store](https://apps.apple.com/app/morphia-living-art/id6833573410) |
+| [Image Sorter](/apps/image-sorter/overview) | App Store release · 1.0 | — | [Image-Sorter-AI-Public](https://github.com/h3pdesign/Image-Sorter-AI-Public) | [Mac App Store](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) |
+| [Vistral](/apps/vistral/overview) | App Store release · 1.0 | — | Not public | [App Store](https://apps.apple.com/us/app/vistral/id6759879882) |
+| [Broadside](/apps/broadside/overview) | Private beta · 10 | — | [Broadside-Public](https://github.com/h3pdesign/Broadside-Public) | [Request access](/support/support-and-feedback) |
+| [History Vision](/apps/history-vision/overview) | Private beta · 1.0 | — | Not public | [Request access](/support/support-and-feedback) |
+| [Release Assistant](/apps/release-assistant/overview) | Internal alpha · 0.2.0 | — | Not public | [Request access](/support/support-and-feedback) |
 
-## Public App Store Listings
+A dash under **Visit** means no GitHub Pages site is listed for that app yet.
 
-- Neon Vision Editor: [App Store](https://apps.apple.com/us/app/neon-vision-editor/id6758950965)
-- Liquid Record: [App Store](https://apps.apple.com/us/app/liquid-record-audio-recorder/id6812232944)
-- Metrics Data: [App Store](https://apps.apple.com/us/app/metrics-data/id6758959570)
-- Lingua Latina: [App Store](https://apps.apple.com/us/app/lingua-latina/id6767503541)
+## Documentation Portal
 
-## Repositories Not Publicly Listed (as of August 9, 2026)
-
-- Liquid Record
-- Metrics Data
-- Broadside
-- Release Assistant
-- Image Sorter
-- Vistral
-- History Vision
-- Lingua Latina
-- Morphia
+- `apps-h3p.com`: [GitHub](https://github.com/h3pdesign/appsh3p)
 
 ## Publication Checklist
 
 1. Create repository under `h3pdesign`.
 2. Push `main` and set visibility as intended.
-3. Add link to app overview page.
-4. Update status on `/apps/index`.
+3. Enable GitHub Pages and add the site under **Visit** above (and as `websiteUrl` in the app catalog).
+4. Add link to app overview page.
+5. Update status on `/apps/index`.
