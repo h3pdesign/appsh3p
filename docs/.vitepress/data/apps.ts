@@ -57,7 +57,7 @@ export const appCatalog: AppCatalogEntry[] = [
     description: 'A newspaper-style reader that sets your RSS/Atom feeds, Feedly and X timeline into a daily front page.', icon: '/icons/broadside.png?v=20261126-1',
     status: 'private', statusLabel: 'Private beta', version: '10', releaseDate: '2026-02-13', platforms: ['macOS', 'iPadOS', 'iOS'],
     useCases: ['reading', 'research'], overview: '/apps/broadside/overview', installation: '/apps/broadside/installation', changelog: '/apps/broadside/changelog', privacy: '/apps/broadside/privacy-policy',
-    installLabel: 'Request access', installUrl: '/support/support-and-feedback', privacySummary: 'No data collected; feeds, Feedly and X are fetched directly from the device and tokens stay in the Keychain.'
+    installLabel: 'Request access', installUrl: '/support/support-and-feedback', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Broadside-Public/', privacySummary: 'No data collected; feeds, Feedly and X are fetched directly from the device and tokens stay in the Keychain.'
   },
   {
     slug: 'release-assistant', name: 'Release Assistant', category: 'Release operations',
