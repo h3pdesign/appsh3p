@@ -10,7 +10,22 @@ head:
 
 # Neon Vision Editor Changelog
 
-_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on November 24, 2026._
+_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 3, 2026._
+
+## v2.3.0 (published December 3, 2026)
+
+Release link: [GitHub Release v2.3.0](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.3.0)
+
+- A new Transform menu converts text to Title Case, camelCase, snake_case or kebab-case and encodes or decodes Base64 and URLs.
+- On the Mac, the Toggle Sidebar button in the toolbar opens the table of contents while the sidebar is hidden.
+- On the Mac, an AI suggestion in the middle of a line shows in a bubble below it instead of covering your text.
+- Reverse Lines, Remove Duplicate Lines and Remove Blank Lines clean up the selected lines or the whole document.
+- On the Mac, HEX colors in JSON, JSONC and JSON5 files show clickable color swatches in the gutter.
+- A large file changed by another app reloads even while the Mac is busy.
+- A Transform submenu in the Mac Editor menu and new command palette commands convert the selection to Title Case, camelCase, snake_case or kebab-case. Without a selection, the case styles change the word at the caret.
+- Base64 Encode and Decode and URL Encode and Decode work on the selection or the current line. Text that is not valid Base64 stays unchanged.
+- Reverse Lines, Remove Duplicate Lines and Remove Blank Lines work on the selected lines, or on the whole document from the command palette when nothing is selected. Remove Duplicate Lines keeps the first occurrence of each line in its place.
+- On the Mac, the Toggle Sidebar toolbar button has a menu with the table of contents, so you can jump to a heading while the sidebar is hidden ([#1117](https://github.com/h3pdesign/Neon-Vision-Editor/issues/1117)).
 
 ## v2.2.7 (published November 24, 2026)
 
@@ -101,7 +116,6 @@ Release link: [GitHub Release v2.2.2](https://github.com/h3pdesign/Neon-Vision-E
 - In the Mac version downloaded from GitHub (not the Mac App Store version), a MeierScript console runs the script with the `meierscript` command-line tool from an installed SidUI Editor or SidUI Viewer and shows output and errors in separate panes. Run is ⌘R, Check Syntax is ⇧⌘R, and Auto-Check and opt-in Auto-Run react to each edit.
 - Help › MeierScript Help… and the ? button in the MeierScript console open a MeierScript section in the editor help.
 - In the Mac version downloaded from GitHub, the run console also runs Python, JavaScript (Node.js), Ruby, Perl, PHP, Lua, R, Bash, Zsh, Fish, PowerShell and Swift files with an interpreter installed on the Mac, such as from Homebrew or the Xcode Command Line Tools. ⌘R runs the script as it is in the editor and opens the console; ⇧⌘R and Auto-Check check the syntax where the language offers a check, and a click on the error jumps to its line. Python uses the interpreter set in Settings or a `.venv` next to the file. The console stays hidden for these languages until you run a script, and Help › Run Scripts Help… explains it.
-
 ## v2.2.0 (published November 9, 2026)
 
 Release link: [GitHub Release v2.2.0](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.2.0)

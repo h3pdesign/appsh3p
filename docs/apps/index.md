@@ -18,14 +18,14 @@
 <div class="apps-whats-new" aria-label="Latest updates">
   <div class="apps-whats-new-title">What's new</div>
   <div class="apps-whats-new-items">
-<span class="apps-whats-new-item">No app updates have been documented in the last seven days. Browse the changelog for earlier releases.</span>
+    <span class="apps-whats-new-item is-neon-vision-editor">Dec 3, 2026: Neon Vision Editor 2.3.0 A new Transform menu converts text to Title Case, camelCase, snakecase or kebab-case and encodes or decodes Base64 and URLs.</span>
   </div>
 </div>
 
 <div class="apps-release-timeline" aria-label="Latest app version and update dates">
   <div class="apps-release-group">
   <div class="apps-release-heading"><span>App</span><span>Version</span><span>Updated</span></div>
-  <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.3</span><span class="date">2026-12-03</span></div>
+  <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.3.0</span><span class="date">2026-12-03</span></div>
   <div class="apps-release-item gitbird"><span class="name">GitBird</span><span class="tag">2.1.10</span><span class="date">2026-10-25</span></div>
   <div class="apps-release-item liquid"><span class="name">Liquid Record</span><span class="tag">1.3.0</span><span class="date">2026-11-21</span></div>
   <div class="apps-release-item metric"><span class="name">Metrics Data</span><span class="tag">1.1.2</span><span class="date">2026-10-25</span></div>
