@@ -38,7 +38,7 @@ head:
       <a href="/changelog">View changelog <span>↗</span></a>
     </div>
     <div class="h3p-home-update-list">
-      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-03">Dec 3, 2026</time><span><strong>Neon Vision Editor 2.3.0</strong> A new Transform menu converts text to Title Case, camelCase, snakecase or kebab-case and encodes or decodes Base64 and URLs.</span><b>↗</b></a>
+      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-06">Dec 6, 2026</time><span><strong>Neon Vision Editor 2.3.1</strong> The Mac App Store version now has the run console, so Cmd+R runs your scripts with interpreters installed on the Mac.</span><b>↗</b></a>
     </div>
   </section>
 

@@ -10,7 +10,22 @@ head:
 
 # Neon Vision Editor Changelog
 
-_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 3, 2026._
+_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 6, 2026._
+
+## v2.3.1 (published December 6, 2026)
+
+Release link: [GitHub Release v2.3.1](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.3.1)
+
+- The Mac App Store version now has the run console, so Cmd+R runs your scripts with interpreters installed on the Mac.
+- A new Editor Background theme lets the Markdown preview use the same background and colors as your editor.
+- On the Mac, Home and End move to the start and end of the line, and Shift-Home and Shift-End extend the selection.
+- Reverse Lines, Remove Duplicate Lines and Remove Blank Lines change the whole document when nothing is selected.
+- OpenCode Go completions work again, and AI Chat shows the provider's error message when a request fails.
+- Sort Lines keeps Windows (CRLF) line endings when it sorts a whole document.
+- The Mac App Store version now has the run console. `Cmd+R` runs the current MeierScript, Python, JavaScript, Ruby, Perl, PHP, Lua, R, shell, PowerShell or Swift document with an interpreter installed on the Mac, inside the App Sandbox. Nothing is bundled or downloaded. The terminal in the project sidebar stays in the GitHub version only.
+- A new Editor Background theme for the Markdown preview on Mac, iPhone and iPad. It has no background of its own, so the preview shows the same window background as the editor, including translucency, and uses the text and syntax colors of your editor theme. PDF export still prints on white.
+- Reverse Lines, Remove Duplicate Lines and Remove Blank Lines in the Editor > Transform menu now change the whole document when nothing is selected, as in the command palette, and the change can be undone. Before, they did nothing without a selection. Selecting the whole document with Cmd+A also works in long files.
+- Remove Duplicate Lines keeps blank lines, so paragraphs in Markdown and other text stay separated.
 
 ## v2.3.0 (published December 3, 2026)
 
@@ -101,7 +116,6 @@ Release link: [GitHub Release v2.2.3](https://github.com/h3pdesign/Neon-Vision-E
 - Settings › Editor › Completion › Accept Suggestions with Return makes Return insert the selected suggestion from the list, as in Xcode. It is off by default, so Return still ends the line unless you chose a suggestion with the arrow keys.
 - In the Mac version from GitHub, the divider between the run console's Output and Errors panes can be dragged to resize them; a double-click splits them evenly again. The console keeps its height and split.
 - In the Mac version from GitHub, the run console's Output and Errors panes stay scrolled to the start of their lines after each run instead of jumping to the middle of long lines.
-
 ## v2.2.2 (published November 13, 2026)
 
 Release link: [GitHub Release v2.2.2](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.2.2)
