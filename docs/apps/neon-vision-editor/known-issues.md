@@ -26,7 +26,7 @@ Workaround:
 
 ## App Store and TestFlight Build Divergence
 
-Behavior in [TestFlight](https://testflight.apple.com/join/YWB2fGAP) can differ from [App Store](https://apps.apple.com/us/app/neon-vision-editor/id6758950965) while fixes are being validated.
+Behavior in [TestFlight](https://testflight.apple.com/join/YWB2fGAP) can differ from [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965) while fixes are being validated.
 
 App Store, GitHub Releases, and Homebrew currently publish version 2.1.5. Release channels can diverge temporarily during future reviews.
 

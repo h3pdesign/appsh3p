@@ -12,7 +12,7 @@ head:
 
 <div class="overview-status-pill overview-status-release">Status: App Store release</div>
 
-<p class="overview-last-updated">Last updated: <span data-date="2026-11-14">November 14, 2026</span></p>
+<p class="overview-last-updated">Last updated: <span data-date="2026-11-25">November 25, 2026</span></p>
 
 ## Application Purpose
 

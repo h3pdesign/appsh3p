@@ -1,8 +1,14 @@
 # Vistral Changelog
 
+## 1.2.0 (App Store, November 25, 2026)
+
+- Makes neighboring charts easier to tell apart and improves German localization, including on Apple Watch.
+
+[View on the App Store](https://apps.apple.com/app/vistral/id6759879882)
+
 ## 1.0 (App Store, November 10, 2026)
 
-- First public App Store release, for iPhone, iPad, and Apple Watch. [Download on the App Store](https://apps.apple.com/us/app/vistral/id6759879882)
+- First public App Store release, for iPhone, iPad, and Apple Watch. [Download on the App Store](https://apps.apple.com/app/vistral/id6759879882)
 - Includes the October project updates below.
 
 ## October project updates (through build 306)

@@ -9,14 +9,70 @@ Source: published release notes and documentation snapshots from the H3P app cat
   <span class="is-breaking">Breaking</span>
 </div>
 
+## December 2026
+
+### Neon Vision Editor 2.3.2 - December 7, 2026 (App Store)
+
+- Improves tab focus and clipboard handling on Mac and distinguishes CSV more reliably.
+
+[Full release notes](/apps/neon-vision-editor/changelog) · [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965)
+
+### Lingua Latina 1.8.6 - December 7, 2026 (App Store)
+
+- Keeps context across AI follow-up questions and improves provider readiness and messaging in Offline Only mode.
+
+[Full release notes](/apps/lingua-latina/changelog) · [App Store](https://apps.apple.com/app/lingua-latina/id6767503541)
+
+### Broadside 1.1.0 - December 6, 2026 (App Store)
+
+- Schedule automatic editions, keep one busy feed from dominating the front page, and see the next edition time in the masthead.
+
+[Full release notes](/apps/broadside/changelog) · [App Store](https://apps.apple.com/app/broadside-newspaper/id6839681018)
+
+### Image Sorter AI 1.1 - December 5, 2026 (App Store)
+
+- Import entire folders, recategorize multiple images at once, and preview a selected image with Quick Look.
+
+[Full release notes](/apps/image-sorter/changelog) · [App Store](https://apps.apple.com/app/image-sorter-ai/id6832581913)
+
+### Liquid Record 1.5.1 - December 3, 2026 (App Store)
+
+- Add timeline markers while reviewing an existing recording, directly at the playhead.
+
+[Full release notes](/apps/liquid-record/changelog) · [App Store](https://apps.apple.com/app/liquid-record-audio-recorder/id6812232944)
+
+### History Vision 1.1 - December 3, 2026 (App Store)
+
+- Add people and events to the timeline with clearly labelled on-device write-ups; improves date interpretation and expands the sourced catalogue.
+
+[Full release notes](/apps/history-vision/changelog) · [App Store](https://apps.apple.com/app/history-vision/id6811299487)
+
 ## November 2026
+
+### Vistral 1.2.0 - November 25, 2026 (App Store)
+
+- Makes neighboring charts easier to tell apart and improves German localization, including on Apple Watch.
+
+[Full release notes](/apps/vistral/changelog) · [App Store](https://apps.apple.com/app/vistral/id6759879882)
+
+### Morphia 1.4.0 - November 25, 2026 (App Store)
+
+- Adds Heart Waves, Ant Trails and Bacterial Colony, each with goals, source notes, a quiz, and an Apple Watch version.
+
+[Full release notes](/apps/morphia/changelog) · [App Store](https://apps.apple.com/app/morphia-living-art/id6833573410)
+
+### Metrics Data 1.1.5 - November 25, 2026 (App Store)
+
+- Adds a native Mac app, more useful weekly earnings digests, and corrected local dates in CSV exports.
+
+[Full release notes](/apps/metric-data/changelog) · [App Store](https://apps.apple.com/app/metrics-data/id6758959570)
 
 ### Liquid Record 1.3.0 - November 21 (App Store)
 
 - Adds project-wide transcript/summary/marker search, silence-aware trim suggestions, caption export, Siri/Shortcuts and Spotlight playback, and on-device suggested chapters.
 - The latest version and full notes are in the [Liquid Record changelog](/apps/liquid-record/changelog).
 
-[Liquid Record App Store](https://apps.apple.com/us/app/liquid-record-audio-recorder/id6812232944) · [Product website](https://h3pdesign.github.io/Liquid-Record-Public/)
+[Liquid Record App Store](https://apps.apple.com/app/liquid-record-audio-recorder/id6812232944) · [Product website](https://h3pdesign.github.io/Liquid-Record-Public/)
 
 ### Morphia: Living Art 1.2.0 - November 14 (App Store)
 
@@ -207,15 +263,16 @@ October updates below separate verified public releases from project builds that
 
 ## App changelogs
 
-- [Neon Vision Editor](/apps/neon-vision-editor/changelog)
-- [GitBird](/apps/gitbird/changelog)
-- [Liquid Record](/apps/liquid-record/changelog)
-- [Metrics Data](/apps/metric-data/changelog)
-- [Lingua Latina](/apps/lingua-latina/changelog)
-- [Vistral](/apps/vistral/changelog)
-- [History Vision](/apps/history-vision/changelog)
-- [Release Assistant](/apps/release-assistant/changelog)
-- [Image Sorter](/apps/image-sorter/changelog)
-- [Broadside](/apps/broadside/changelog)
+- [Neon Vision Editor release notes](/apps/neon-vision-editor/changelog) · [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965)
+- [GitBird release notes](/apps/gitbird/changelog) · [GitHub Releases](https://github.com/h3pdesign/GitBird/releases)
+- [Liquid Record release notes](/apps/liquid-record/changelog) · [App Store](https://apps.apple.com/app/liquid-record-audio-recorder/id6812232944)
+- [Metrics Data release notes](/apps/metric-data/changelog) · [App Store](https://apps.apple.com/app/metrics-data/id6758959570)
+- [Broadside release notes](/apps/broadside/changelog) · [App Store](https://apps.apple.com/app/broadside-newspaper/id6839681018)
+- [Image Sorter AI release notes](/apps/image-sorter/changelog) · [Mac App Store](https://apps.apple.com/app/image-sorter-ai/id6832581913)
+- [Vistral release notes](/apps/vistral/changelog) · [App Store](https://apps.apple.com/app/vistral/id6759879882)
+- [History Vision release notes](/apps/history-vision/changelog) · [App Store](https://apps.apple.com/app/history-vision/id6811299487)
+- [Lingua Latina release notes](/apps/lingua-latina/changelog) · [App Store](https://apps.apple.com/app/lingua-latina/id6767503541)
+- [Morphia release notes](/apps/morphia/changelog) · [App Store](https://apps.apple.com/app/morphia-living-art/id6833573410)
+- [Release Assistant release notes](/apps/release-assistant/changelog) · Internal alpha
 
 Dates and version numbers are documentation snapshots. Follow the linked release page for the app's current distribution channel and detailed notes.

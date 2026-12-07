@@ -12,7 +12,7 @@ head:
 
 ## App Store
 
-Install Metrics Data from the [App Store](https://apps.apple.com/us/app/metrics-data/id6758959570).
+Install Metrics Data from the [App Store](https://apps.apple.com/app/metrics-data/id6758959570).
 
 ## Open in Xcode
 

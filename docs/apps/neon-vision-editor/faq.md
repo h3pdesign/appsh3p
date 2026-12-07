@@ -23,7 +23,7 @@ Yes. Version 2.1.5 is available on the App Store for macOS, iPadOS, iOS, and vis
 
 - Direct macOS release: [GitHub Releases](https://github.com/h3pdesign/Neon-Vision-Editor/releases)
 - Homebrew Cask: [neon-vision-editor](https://github.com/Homebrew/homebrew-cask/blob/HEAD/Casks/n/neon-vision-editor.rb)
-- App Store: [App Store](https://apps.apple.com/us/app/neon-vision-editor/id6758950965)
+- App Store: [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965)
 - TestFlight preview: [TestFlight](https://testflight.apple.com/join/YWB2fGAP)
 
 ## Why does the App Store version differ from the GitHub release?

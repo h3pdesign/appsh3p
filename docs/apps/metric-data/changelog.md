@@ -1,5 +1,11 @@
 # Metrics Data Changelog
 
+## 1.1.5 (App Store, November 25, 2026)
+
+- Adds a native Mac app, more useful weekly earnings digests, and corrected local dates in CSV exports.
+
+[View on the App Store](https://apps.apple.com/app/metrics-data/id6758959570)
+
 ## 1.1.2 (App Store, October 25, 2026)
 
 - Adapted dashboard chart pairs for foldable phones and larger screens, placing compatible charts side by side at regular width and height.

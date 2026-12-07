@@ -1,5 +1,11 @@
 # Lingua Latina Changelog
 
+## 1.8.6 (App Store, December 7, 2026)
+
+- Keeps context across AI follow-up questions and improves provider readiness and messaging in Offline Only mode.
+
+[View on the App Store](https://apps.apple.com/app/lingua-latina/id6767503541)
+
 ## 1.8.3 (App Store, November 9, 2026)
 
 - iPhone Duo: on the large inner display, Grammar topics and Study decks are shown in two columns.

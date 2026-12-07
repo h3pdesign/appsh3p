@@ -12,7 +12,7 @@ head:
 
 <div class="overview-status-pill overview-status-release">Status: App Store release</div>
 
-<p class="overview-last-updated">Last updated: <span data-date="2026-11-14">November 14, 2026</span></p>
+<p class="overview-last-updated">Last updated: <span data-date="2026-12-07">December 7, 2026</span></p>
 
 ## Application Purpose
 
@@ -32,7 +32,7 @@ Primary user outcomes:
 </div>
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
-  <div><span>App Store version</span><strong>1.8.3</strong></div>
+  <div><span>App Store version</span><strong>1.8.6</strong></div>
   <div><span>App Store platforms</span><strong>iPhone / iPad</strong></div>
   <div><span>distribution</span><strong>App Store</strong></div>
 </div>
@@ -52,7 +52,7 @@ Primary user outcomes:
 ## Quick Links
 
 - [Components Overview](/apps/lingua-latina/components-overview)
-- [App Store](https://apps.apple.com/us/app/lingua-latina/id6767503541)
+- [App Store](https://apps.apple.com/app/lingua-latina/id6767503541)
 - [Product Website](https://h3pdesign.github.io/Lingua-Latina-Public/)
 - [Installation](/apps/lingua-latina/installation)
 - [Features](/apps/lingua-latina/features)

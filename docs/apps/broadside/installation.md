@@ -2,12 +2,12 @@
 
 ## Requirements
 
-- iOS 17+ / iPadOS 17+ / macOS 14+
+- See the App Store listing for current OS and device requirements.
 - network access for feed updates
 
 ## Install Steps
 
-1. Install TestFlight or internal distribution build.
+1. Install [Broadside from the App Store](https://apps.apple.com/app/broadside-newspaper/id6839681018).
 2. Launch Broadside and allow required permissions.
 3. Add at least one source feed in onboarding.
 

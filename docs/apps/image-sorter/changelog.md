@@ -1,5 +1,11 @@
 # Image Sorter Changelog
 
+## 1.1 (App Store, December 5, 2026)
+
+- Import entire folders, recategorize multiple images at once, and preview a selected image with Quick Look.
+
+[View on the Mac App Store](https://apps.apple.com/app/image-sorter-ai/id6832581913)
+
 ## 1.0 App Store release (November 20, 2026)
 
 - Initial Mac App Store release of Image Sorter AI.

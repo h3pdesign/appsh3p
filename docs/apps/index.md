@@ -18,7 +18,12 @@
 <div class="apps-whats-new" aria-label="Latest updates">
   <div class="apps-whats-new-title">What's new</div>
   <div class="apps-whats-new-items">
+    <span class="apps-whats-new-item is-lingua-latina">Dec 7, 2026: Lingua Latina 1.8.6 Keeps context across AI follow-up questions and improves provider readiness and messaging in Offline Only mode.</span>
     <span class="apps-whats-new-item is-neon-vision-editor">Dec 7, 2026: Neon Vision Editor 2.3.4 Typing after a search keeps the caret in place while match highlights update.</span>
+    <span class="apps-whats-new-item is-broadside">Dec 6, 2026: Broadside 1.1.0 Schedule automatic editions, keep one busy feed from dominating the front page, and see the next edition time in the masthead.</span>
+    <span class="apps-whats-new-item is-image-sorter">Dec 5, 2026: Image Sorter 1.1 Import entire folders, recategorize multiple images at once, and preview a selected image with Quick Look.</span>
+    <span class="apps-whats-new-item is-history-vision">Dec 3, 2026: History Vision 1.1 Add people and events to the timeline with clearly labelled on-device write-ups; improves date interpretation and expands the sourced catalogue.</span>
+    <span class="apps-whats-new-item is-liquid-record">Dec 3, 2026: Liquid Record 1.5.1 Add timeline markers while reviewing an existing recording, directly at the playhead.</span>
   </div>
 </div>
 
@@ -27,18 +32,18 @@
   <div class="apps-release-heading"><span>App</span><span>Version</span><span>Updated</span></div>
   <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.3.4</span><span class="date">2026-12-07</span></div>
   <div class="apps-release-item gitbird"><span class="name">GitBird</span><span class="tag">2.1.10</span><span class="date">2026-10-25</span></div>
-  <div class="apps-release-item liquid"><span class="name">Liquid Record</span><span class="tag">1.3.0</span><span class="date">2026-11-21</span></div>
-  <div class="apps-release-item metric"><span class="name">Metrics Data</span><span class="tag">1.1.2</span><span class="date">2026-10-25</span></div>
-  <div class="apps-release-item broadside"><span class="name">Broadside</span><span class="tag">10</span><span class="date">2026-02-13</span></div>
+  <div class="apps-release-item liquid"><span class="name">Liquid Record</span><span class="tag">1.5.1</span><span class="date">2026-12-03</span></div>
+  <div class="apps-release-item metric"><span class="name">Metrics Data</span><span class="tag">1.1.5</span><span class="date">2026-11-25</span></div>
+  <div class="apps-release-item broadside"><span class="name">Broadside</span><span class="tag">1.1.0</span><span class="date">2026-12-06</span></div>
   </div>
   <div class="apps-release-group">
   <div class="apps-release-heading"><span>App</span><span>Version</span><span>Updated</span></div>
   <div class="apps-release-item release"><span class="name">Release Assistant</span><span class="tag">0.2.0</span><span class="date">2026-05-06</span></div>
-  <div class="apps-release-item sorter"><span class="name">Image Sorter</span><span class="tag">1.0</span><span class="date">2026-11-20</span></div>
-  <div class="apps-release-item vistral"><span class="name">Vistral</span><span class="tag">1.0</span><span class="date">2026-11-10</span></div>
-  <div class="apps-release-item history"><span class="name">History Vision</span><span class="tag">1.0 · build 262</span><span class="date">2026-10-27</span></div>
-  <div class="apps-release-item lingua"><span class="name">Lingua Latina</span><span class="tag">1.8.3</span><span class="date">2026-11-09</span></div>
-  <div class="apps-release-item morphia"><span class="name">Morphia</span><span class="tag">1.2.0</span><span class="date">2026-11-14</span></div>
+  <div class="apps-release-item sorter"><span class="name">Image Sorter</span><span class="tag">1.1</span><span class="date">2026-12-05</span></div>
+  <div class="apps-release-item vistral"><span class="name">Vistral</span><span class="tag">1.2.0</span><span class="date">2026-11-25</span></div>
+  <div class="apps-release-item history"><span class="name">History Vision</span><span class="tag">1.1</span><span class="date">2026-12-03</span></div>
+  <div class="apps-release-item lingua"><span class="name">Lingua Latina</span><span class="tag">1.8.6</span><span class="date">2026-12-07</span></div>
+  <div class="apps-release-item morphia"><span class="name">Morphia</span><span class="tag">1.4.0</span><span class="date">2026-11-25</span></div>
   </div>
 </div>
 
@@ -112,8 +117,9 @@
       </div>
       <p>Native editor for macOS, iPadOS, iOS, and visionOS with optional AI assistance, syntax highlighting, and large-file performance controls.</p>
       <div class="app-actions-row">
+        <a class="chip chip-link" href="/apps/neon-vision-editor/changelog">Release notes</a>
         <span class="chip chip-live">App Store: public listing</span>
-        <a class="chip chip-link" href="https://apps.apple.com/us/app/neon-vision-editor/id6758950965" target="_blank" rel="noreferrer">App Store</a>
+        <a class="chip chip-link" href="https://apps.apple.com/app/neon-vision-editor/id6758950965" target="_blank" rel="noreferrer">App Store</a>
         <a class="chip chip-link" href="https://h3pdesign.github.io/Neon-Vision-Editor/" target="_blank" rel="noreferrer">Website</a>
         <a class="chip chip-link" href="https://github.com/h3pdesign/Neon-Vision-Editor/releases" target="_blank" rel="noreferrer">GitHub Releases</a>
         <a class="chip chip-link" href="https://testflight.apple.com/join/YWB2fGAP" target="_blank" rel="noreferrer">TestFlight</a>
@@ -136,6 +142,7 @@
       </div>
       <p>Native menu bar app for GitHub and GitLab notifications with provider-aware actions and Keychain token storage.</p>
       <div class="app-actions-row">
+        <a class="chip chip-link" href="/apps/gitbird/changelog">Release notes</a>
         <span class="chip chip-live">GitHub: public repository</span>
         <a class="chip chip-link" href="https://github.com/h3pdesign/GitBird/releases" target="_blank" rel="noreferrer">GitHub Releases</a>
         <a class="chip chip-link" href="/apps/gitbird/privacy-policy">Privacy Policy</a>
@@ -158,8 +165,9 @@
       </div>
       <p>iPhone field-recorder console for WAV recording, live meters, markers, notes, playback, scrubbing, and export.</p>
       <div class="app-actions-row">
+        <a class="chip chip-link" href="/apps/liquid-record/changelog">Release notes</a>
         <span class="chip chip-live">App Store: public listing</span>
-        <a class="chip chip-link" href="https://apps.apple.com/us/app/liquid-record-audio-recorder/id6812232944" target="_blank" rel="noreferrer">App Store</a>
+        <a class="chip chip-link" href="https://apps.apple.com/app/liquid-record-audio-recorder/id6812232944" target="_blank" rel="noreferrer">App Store</a>
         <a class="chip chip-link" href="https://h3pdesign.github.io/Liquid-Record-Public/" target="_blank" rel="noreferrer">Website</a>
         <a class="chip chip-link" href="/apps/liquid-record/privacy-policy">Privacy Policy</a>
       </div>
@@ -181,8 +189,9 @@
       </div>
       <p>App Store analytics app for Google AdSense and GA4 with OAuth, multi-account switching, filters, and Swift Charts dashboards.</p>
       <div class="app-actions-row">
+        <a class="chip chip-link" href="/apps/metric-data/changelog">Release notes</a>
         <span class="chip chip-live">App Store: public listing</span>
-        <a class="chip chip-link" href="https://apps.apple.com/us/app/metrics-data/id6758959570" target="_blank" rel="noreferrer">App Store</a>
+        <a class="chip chip-link" href="https://apps.apple.com/app/metrics-data/id6758959570" target="_blank" rel="noreferrer">App Store</a>
         <a class="chip chip-link" href="https://h3pdesign.github.io/Metrics-Data-Public/" target="_blank" rel="noreferrer">Website</a>
         <a class="chip chip-link" href="/apps/metric-data/privacy-policy">Privacy Policy</a>
       </div>
@@ -204,15 +213,16 @@
       </div>
       <p>macOS orchestration tool for guarded release pipelines, workflow checks, and audit-oriented output.</p>
       <div class="app-actions-row">
-        <span class="chip">GitHub: repository not public yet</span>
+        <a class="chip chip-link" href="/apps/release-assistant/changelog">Release notes</a>
+        <a class="chip chip-link" href="/support/support-and-feedback">Request access</a>
       </div>
     </div>
   </article>
 
-  <article class="app-card app-card-broadside" data-changelog="/apps/broadside/changelog" data-status="private" data-platforms="macos,ipados,ios" data-use-cases="reading,research">
+  <article class="app-card app-card-broadside" data-changelog="/apps/broadside/changelog" data-status="public" data-platforms="macos,ipados,ios" data-use-cases="reading,research">
     <img loading="lazy" decoding="async" src="/icons/broadside.png?v=20261126-1" alt="Broadside icon" class="app-icon" />
     <div class="app-card-content">
-      <h3 class="app-title-row"><a class="app-title-link" href="/apps/broadside/overview">Broadside</a><span class="app-status app-status-private">Private beta</span></h3>
+      <h3 class="app-title-row"><a class="app-title-link" href="/apps/broadside/overview">Broadside</a><span class="app-status app-status-release">App Store release</span></h3>
       <div class="app-card-meta-row">
         <div class="app-platform-pills">
           <span>macOS</span><span>iPadOS</span><span>iOS</span>
@@ -224,7 +234,8 @@
       </div>
       <p>A newspaper-style reader that sets your RSS/Atom feeds, Feedly and X timeline into a daily front page.</p>
       <div class="app-actions-row">
-        <span class="chip">GitHub: repository not public yet</span>
+        <a class="chip chip-link" href="/apps/broadside/changelog">Release notes</a>
+        <a class="chip chip-link" href="https://apps.apple.com/app/broadside-newspaper/id6839681018" target="_blank" rel="noreferrer">App Store</a>
       </div>
     </div>
   </article>
@@ -244,7 +255,8 @@
       </div>
       <p>macOS queue-based image ingest and processing tool with category, naming, duplicate, and diagnostics workflows.</p>
       <div class="app-actions-row">
-        <a class="chip" href="https://apps.apple.com/us/app/image-sorter-ai/id6832581913">Mac App Store</a><span class="chip">GitHub: repository not public yet</span>
+        <a class="chip chip-link" href="/apps/image-sorter/changelog">Release notes</a>
+        <a class="chip" href="https://apps.apple.com/app/image-sorter-ai/id6832581913">Mac App Store</a>
       </div>
     </div>
   </article>
@@ -264,16 +276,17 @@
       </div>
       <p>Personal data visualization app with local-first analytics dashboards and explainable insight blocks.</p>
       <div class="app-actions-row">
+        <a class="chip chip-link" href="/apps/vistral/changelog">Release notes</a>
         <span class="chip chip-live">App Store: public listing</span>
-        <a class="chip chip-link" href="https://apps.apple.com/us/app/vistral/id6759879882" target="_blank" rel="noreferrer">App Store</a>
+        <a class="chip chip-link" href="https://apps.apple.com/app/vistral/id6759879882" target="_blank" rel="noreferrer">App Store</a>
       </div>
     </div>
   </article>
 
-  <article class="app-card app-card-history" data-changelog="/apps/history-vision/changelog" data-status="private" data-platforms="macos,ipados,ios,watchos" data-use-cases="history,research,reading">
+  <article class="app-card app-card-history" data-changelog="/apps/history-vision/changelog" data-status="public" data-platforms="macos,ipados,ios,watchos" data-use-cases="history,research,reading">
     <img loading="lazy" decoding="async" src="/icons/history-vision.png?v=20260914-2" alt="History Vision icon" class="app-icon" />
     <div class="app-card-content">
-      <h3 class="app-title-row"><a class="app-title-link" href="/apps/history-vision/overview">History Vision</a><span class="app-status app-status-private">Private beta</span></h3>
+      <h3 class="app-title-row"><a class="app-title-link" href="/apps/history-vision/overview">History Vision</a><span class="app-status app-status-release">App Store release</span></h3>
       <div class="app-card-meta-row">
         <div class="app-platform-pills">
           <span>macOS</span><span>iPadOS</span><span>iOS</span><span>watchOS</span>
@@ -283,9 +296,10 @@
           <span class="app-updated-badge">updated recently</span>
         </div>
       </div>
-      <p>A 295-article source-aware library with research tools, evidence-led timelines, comparisons, and an offline Watch companion.</p>
+      <p>A source-aware library with research tools, evidence-led timelines, comparisons, and an offline Watch companion.</p>
       <div class="app-actions-row">
-        <span class="chip">GitHub: repository not public yet</span>
+        <a class="chip chip-link" href="/apps/history-vision/changelog">Release notes</a>
+        <a class="chip chip-link" href="https://apps.apple.com/app/history-vision/id6811299487" target="_blank" rel="noreferrer">App Store</a>
       </div>
     </div>
   </article>
@@ -305,8 +319,9 @@
       </div>
       <p>Native Latin learning app with dictionary lookup, morphology analysis, grammar reference, and vocabulary study.</p>
       <div class="app-actions-row">
+        <a class="chip chip-link" href="/apps/lingua-latina/changelog">Release notes</a>
         <span class="chip chip-live">App Store: public listing</span>
-        <a class="chip chip-link" href="https://apps.apple.com/us/app/lingua-latina/id6767503541" target="_blank" rel="noreferrer">App Store</a>
+        <a class="chip chip-link" href="https://apps.apple.com/app/lingua-latina/id6767503541" target="_blank" rel="noreferrer">App Store</a>
         <a class="chip chip-link" href="https://h3pdesign.github.io/Lingua-Latina-Public/" target="_blank" rel="noreferrer">Website</a>
         <a class="chip chip-link" href="/apps/lingua-latina/privacy-policy">Privacy Policy</a>
       </div>
@@ -328,6 +343,7 @@
       </div>
       <p>Generative art where every canvas is a real biology simulation: animal coats, starling murmurations, cuttlefish skin, slime mould, fireflies, and sunflowers. Includes games, quizzes, and Game Center.</p>
       <div class="app-actions-row">
+        <a class="chip chip-link" href="/apps/morphia/changelog">Release notes</a>
         <span class="chip chip-live">App Store: public listing</span>
         <a class="chip chip-link" href="https://apps.apple.com/app/morphia-living-art/id6833573410" target="_blank" rel="noreferrer">App Store</a>
         <a class="chip chip-link" href="https://h3pdesign.github.io/Morphia-Public/" target="_blank" rel="noreferrer">Website</a>

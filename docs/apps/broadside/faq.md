@@ -2,7 +2,7 @@
 
 ## Is Broadside public?
 
-Not yet. It is currently documented as private beta.
+Yes. Download [Broadside Newspaper from the App Store](https://apps.apple.com/app/broadside-newspaper/id6839681018).
 
 ## Which platforms are targeted?
 

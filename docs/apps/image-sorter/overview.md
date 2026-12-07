@@ -12,13 +12,13 @@ head:
 
 <div class="overview-status-pill overview-status-release">Status: App Store release</div>
 
-<p class="overview-last-updated">Last updated: <span data-date="2026-11-24">November 24, 2026</span></p>
+<p class="overview-last-updated">Last updated: <span data-date="2026-12-05">December 5, 2026</span></p>
 
 ## Application Purpose
 
 Image Sorter AI is a macOS image-ingestion and organization app. It helps users review image batches, classify them into consistent categories, and process them into structured output folders.
 
-Version 1.0 is available on the [Mac App Store](https://apps.apple.com/us/app/image-sorter-ai/id6832581913). The release includes safer image recognition and file operations, a faster review queue, and clearer numbering controls.
+Get the latest release on the [Mac App Store](https://apps.apple.com/app/image-sorter-ai/id6832581913) or read the [release notes](/apps/image-sorter/changelog).
 
 Primary user outcomes:
 
@@ -32,7 +32,7 @@ Primary user outcomes:
 </div>
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
-  <div><span>App Store version</span><strong>1.0</strong></div>
+  <div><span>App Store version</span><strong>1.1</strong></div>
   <div><span>platform</span><strong>macOS</strong></div>
   <div><span>distribution</span><strong>Mac App Store</strong></div>
 </div>
@@ -55,7 +55,7 @@ Primary user outcomes:
 - [Installation](/apps/image-sorter/installation)
 - [Features](/apps/image-sorter/features)
 - [Gallery](/apps/image-sorter/gallery)
-- [Mac App Store](https://apps.apple.com/us/app/image-sorter-ai/id6832581913)
+- [Mac App Store](https://apps.apple.com/app/image-sorter-ai/id6832581913)
 - [Privacy Policy](/apps/image-sorter-ai/privacy-policy)
 
 ## Related Pages

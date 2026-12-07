@@ -2,7 +2,7 @@
 
 ## Status
 
-Liquid Record 1.3.0 is available from the [App Store](https://apps.apple.com/us/app/liquid-record-audio-recorder/id6812232944).
+Liquid Record 1.3.0 is available from the [App Store](https://apps.apple.com/app/liquid-record-audio-recorder/id6812232944).
 
 ## Requirements
 
@@ -13,7 +13,7 @@ Liquid Record 1.3.0 is available from the [App Store](https://apps.apple.com/us/
 
 ## Install
 
-1. Open [Liquid Record: Audio Recorder](https://apps.apple.com/us/app/liquid-record-audio-recorder/id6812232944) on the App Store.
+1. Open [Liquid Record: Audio Recorder](https://apps.apple.com/app/liquid-record-audio-recorder/id6812232944) on the App Store.
 2. Install the app on a supported Apple device.
 3. Allow microphone access when you choose to record, and Speech Recognition access only if you choose to transcribe.
 

@@ -1,5 +1,11 @@
 # Morphia Changelog
 
+## 1.4.0 (App Store, November 25, 2026)
+
+- Adds Heart Waves, Ant Trails and Bacterial Colony, each with goals, source notes, a quiz, and an Apple Watch version.
+
+[View on the App Store](https://apps.apple.com/app/morphia-living-art/id6833573410)
+
 ## 1.2.0 (November 14, 2026)
 
 - Now on the App Store, with three new living systems: Slime Mould, Fireflies, and Sunflower, each with presets, games, a quiz, and an Apple Watch version.

@@ -10,9 +10,11 @@ head:
 
 # History Vision
 
-<div class="overview-status-pill overview-status-private">Status: Private beta</div>
+<div class="overview-status-pill overview-status-release">Status: App Store release</div>
 
-<p class="overview-last-updated">Last updated: <span data-date="2026-10-27">October 27, 2026</span></p>
+<p class="overview-last-updated">Last updated: <span data-date="2026-12-03">December 3, 2026</span></p>
+
+[View on the App Store](https://apps.apple.com/app/history-vision/id6811299487) · [Release notes](/apps/history-vision/changelog)
 
 ## Application Purpose
 
@@ -62,7 +64,7 @@ Primary user outcomes:
 
 ## Current Catalogue
 
-The bundled database in project build 262 contains **2,079 articles**, **6,635 timeline records**, **4,532 research sources**, and **4,868 structured historical claims**. October content work expanded source-backed entries and corrected chronology across modern and ancient topics. Source-backed editorial content and archived research material remain visibly distinguished; database counts and structural validation are not substitutes for independent historical review. The app remains a private beta.
+The bundled database in project build 262 contains **2,079 articles**, **6,635 timeline records**, **4,532 research sources**, and **4,868 structured historical claims**. October content work expanded source-backed entries and corrected chronology across modern and ancient topics. Source-backed editorial content and archived research material remain visibly distinguished; database counts and structural validation are not substitutes for independent historical review.
 
 ## Related Pages
 

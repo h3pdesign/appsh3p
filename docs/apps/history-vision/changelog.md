@@ -1,5 +1,11 @@
 # History Vision Changelog
 
+## 1.1 (App Store, December 3, 2026)
+
+- Add people and events to the timeline with clearly labelled on-device write-ups; improves date interpretation and expands the sourced catalogue.
+
+[View on the App Store](https://apps.apple.com/app/history-vision/id6811299487)
+
 ## October 2026 private-beta project updates (build 262)
 
 - Expanded and revised source-backed entries across ancient, medieval, and modern history, including new material on statue-menhir traditions and corrections to chronology, attribution, and regional assignments.

@@ -2,7 +2,7 @@
 
 ## App Store
 
-Download [Vistral on the App Store](https://apps.apple.com/us/app/vistral/id6759879882). It is free and runs on iPhone, iPad, and Apple Watch.
+Download [Vistral on the App Store](https://apps.apple.com/app/vistral/id6759879882). It is free and runs on iPhone, iPad, and Apple Watch.
 
 ## Requirements
 

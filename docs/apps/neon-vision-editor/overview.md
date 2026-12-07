@@ -8,7 +8,7 @@ head:
       content: https://apps-h3p.com/media/neon/neon-v1.4-hero.webp
   - - script
     - type: application/ld+json
-    - '{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://apps-h3p.com/#organization","name":"H3P","url":"https://apps-h3p.com","sameAs":["https://github.com/h3pdesign"]},{"@type":"SoftwareApplication","@id":"https://apps-h3p.com/apps/neon-vision-editor/overview#app","name":"Neon Vision Editor","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, iPadOS, iOS, visionOS","url":"https://apps-h3p.com/apps/neon-vision-editor/overview","downloadUrl":"https://apps.apple.com/us/app/neon-vision-editor/id6758950965","softwareVersion":"2.3.4","isAccessibleForFree":true,"publisher":{"@id":"https://apps-h3p.com/#organization"}}]}'
+    - '{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://apps-h3p.com/#organization","name":"H3P","url":"https://apps-h3p.com","sameAs":["https://github.com/h3pdesign"]},{"@type":"SoftwareApplication","@id":"https://apps-h3p.com/apps/neon-vision-editor/overview#app","name":"Neon Vision Editor","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, iPadOS, iOS, visionOS","url":"https://apps-h3p.com/apps/neon-vision-editor/overview","downloadUrl":"https://apps.apple.com/app/neon-vision-editor/id6758950965","softwareVersion":"2.3.4","isAccessibleForFree":true,"publisher":{"@id":"https://apps-h3p.com/#organization"}}]}'
 ---
 
 # Neon Vision Editor
@@ -50,7 +50,7 @@ head:
       </div>
     </div>
     <div class="overview-download-badges overview-download-badges-hero" aria-label="Download Neon Vision Editor">
-      <a class="overview-download-badge overview-download-appstore overview-download-appstore-image" href="https://apps.apple.com/us/app/neon-vision-editor/id6758950965" target="_blank" rel="noreferrer noopener" aria-label="Download Neon Vision Editor on the App Store">
+      <a class="overview-download-badge overview-download-appstore overview-download-appstore-image" href="https://apps.apple.com/app/neon-vision-editor/id6758950965" target="_blank" rel="noreferrer noopener" aria-label="Download Neon Vision Editor on the App Store">
         <img src="/media/app-store-badge.png" alt="Download on the App Store" width="220" height="76" loading="lazy" decoding="async" />
       </a>
       <a class="overview-download-badge overview-download-github" href="https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.3.4" target="_blank" rel="noreferrer noopener">
@@ -63,7 +63,7 @@ head:
 
 ## Quick Links
 
-- [App Store](https://apps.apple.com/us/app/neon-vision-editor/id6758950965)
+- [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965)
 - [App Clip](/apps/neon-vision-editor/app-clip)
 - [TestFlight](https://testflight.apple.com/join/YWB2fGAP)
 - [GitHub](https://github.com/h3pdesign/Neon-Vision-Editor)

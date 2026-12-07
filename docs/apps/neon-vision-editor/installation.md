@@ -14,7 +14,7 @@ head:
 
 - Direct macOS release: [GitHub Releases](https://github.com/h3pdesign/Neon-Vision-Editor/releases)
 - Homebrew Cask: [neon-vision-editor](https://github.com/Homebrew/homebrew-cask/blob/HEAD/Casks/n/neon-vision-editor.rb)
-- App Store: [App Store](https://apps.apple.com/us/app/neon-vision-editor/id6758950965)
+- App Store: [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965)
 - TestFlight preview: [TestFlight](https://testflight.apple.com/join/YWB2fGAP)
 
 Version 2.1.5 is available through the App Store, GitHub Releases, and Homebrew. TestFlight may contain preview builds.
@@ -64,7 +64,7 @@ brew install --cask --appdir="$HOME/Applications" neon-vision-editor
 
 ## App Store Install
 
-1. Open [App Store](https://apps.apple.com/us/app/neon-vision-editor/id6758950965).
+1. Open [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965).
 2. Install Neon Vision Editor.
 3. Launch and complete first run.
 

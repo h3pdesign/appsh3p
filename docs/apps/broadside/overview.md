@@ -8,14 +8,14 @@ head:
       content: https://apps-h3p.com/icons/broadside.png?v=20261126-1
   - - script
     - type: application/ld+json
-    - '{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://apps-h3p.com/#organization","name":"H3P","url":"https://apps-h3p.com","sameAs":["https://github.com/h3pdesign"]},{"@type":"SoftwareApplication","@id":"https://apps-h3p.com/apps/broadside/overview#app","name":"Broadside","applicationCategory":"NewsApplication","operatingSystem":"macOS, iPadOS, iOS","url":"https://apps-h3p.com/apps/broadside/overview","softwareVersion":"10","isAccessibleForFree":true,"publisher":{"@id":"https://apps-h3p.com/#organization"}}]}'
+    - '{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://apps-h3p.com/#organization","name":"H3P","url":"https://apps-h3p.com","sameAs":["https://github.com/h3pdesign"]},{"@type":"SoftwareApplication","@id":"https://apps-h3p.com/apps/broadside/overview#app","name":"Broadside","applicationCategory":"NewsApplication","operatingSystem":"macOS, iPadOS, iOS","url":"https://apps-h3p.com/apps/broadside/overview","softwareVersion":"1.1.0","isAccessibleForFree":true,"publisher":{"@id":"https://apps-h3p.com/#organization"}}]}'
 ---
 
 # Broadside
 
-<div class="overview-status-pill overview-status-private">Status: Private beta</div>
+<div class="overview-status-pill overview-status-release">Status: App Store release</div>
 
-<p class="overview-last-updated">Last updated: <span data-date="2026-02-13">February 13, 2026</span></p>
+<p class="overview-last-updated">Last updated: <span data-date="2026-12-06">December 6, 2026</span></p>
 
 <div class="overview-platform-badges overview-reveal" aria-label="supported platforms">
   <span>macOS</span>
@@ -24,7 +24,7 @@ head:
 </div>
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
-  <div><span>latest version</span><strong>10 (build 12)</strong></div>
+  <div><span>latest version</span><strong>1.1.0</strong></div>
   <div><span>platforms</span><strong>macOS / iPadOS / iOS</strong></div>
   <div><span>repo status</span><strong>private</strong></div>
 </div>
@@ -42,6 +42,8 @@ head:
 
 - [Code Examples](/apps/code-examples)
 - [Components Overview](/apps/broadside/components-overview)
+
+[View on the App Store](https://apps.apple.com/app/broadside-newspaper/id6839681018) · [Release notes](/apps/broadside/changelog)
 
 ## Application Purpose
 

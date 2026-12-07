@@ -38,7 +38,12 @@ head:
       <a href="/changelog">View changelog <span>↗</span></a>
     </div>
     <div class="h3p-home-update-list">
+      <a href="/apps/lingua-latina/changelog"><time datetime="2026-12-07">Dec 7, 2026</time><span><strong>Lingua Latina 1.8.6</strong> Keeps context across AI follow-up questions and improves provider readiness and messaging in Offline Only mode.</span><b>↗</b></a>
       <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-07">Dec 7, 2026</time><span><strong>Neon Vision Editor 2.3.4</strong> Typing after a search keeps the caret in place while match highlights update.</span><b>↗</b></a>
+      <a href="/apps/broadside/changelog"><time datetime="2026-12-06">Dec 6, 2026</time><span><strong>Broadside 1.1.0</strong> Schedule automatic editions, keep one busy feed from dominating the front page, and see the next edition time in the masthead.</span><b>↗</b></a>
+      <a href="/apps/image-sorter/changelog"><time datetime="2026-12-05">Dec 5, 2026</time><span><strong>Image Sorter 1.1</strong> Import entire folders, recategorize multiple images at once, and preview a selected image with Quick Look.</span><b>↗</b></a>
+      <a href="/apps/history-vision/changelog"><time datetime="2026-12-03">Dec 3, 2026</time><span><strong>History Vision 1.1</strong> Add people and events to the timeline with clearly labelled on-device write-ups; improves date interpretation and expands the sourced catalogue.</span><b>↗</b></a>
+      <a href="/apps/liquid-record/changelog"><time datetime="2026-12-03">Dec 3, 2026</time><span><strong>Liquid Record 1.5.1</strong> Add timeline markers while reviewing an existing recording, directly at the playhead.</span><b>↗</b></a>
     </div>
   </section>
 
@@ -57,7 +62,7 @@ head:
       <p class="h3p-home-lede">A calm, native editor for real files, Markdown, and code. Move from thought to finished work without leaving your workspace.</p>
       <div class="h3p-home-actions">
         <a class="h3p-button h3p-button-primary" href="/apps/neon-vision-editor/overview">Explore Neon <span>↗</span></a>
-        <a class="h3p-button h3p-button-quiet" href="https://apps.apple.com/us/app/neon-vision-editor/id6758950965" target="_blank" rel="noreferrer noopener">App Store <span>↗</span></a>
+        <a class="h3p-button h3p-button-quiet" href="https://apps.apple.com/app/neon-vision-editor/id6758950965" target="_blank" rel="noreferrer noopener">App Store <span>↗</span></a>
       </div>
       <div class="h3p-home-meta"><span>macOS</span><span>iPhone</span><span>iPad</span><span>visionOS</span></div>
     </div>
@@ -81,9 +86,9 @@ head:
       <a class="h3p-app-card" href="/apps/morphia/overview"><img loading="lazy" decoding="async" src="/icons/morphia.png?v=20261114-1" alt="" aria-hidden="true" /><span class="h3p-card-status">App Store</span><h3>Morphia</h3><p>Generative art driven by real biology simulations.</p><span class="h3p-card-arrow">↗</span></a>
       <a class="h3p-app-card" href="/apps/liquid-record/overview"><img loading="lazy" decoding="async" src="/icons/liquid-record.png?v=20260914-1" alt="" aria-hidden="true" /><span class="h3p-card-status">App Store</span><h3>Liquid Record</h3><p>Field recording with markers, playback, and export.</p><span class="h3p-card-arrow">↗</span></a>
       <a class="h3p-app-card" href="/apps/vistral/overview"><img loading="lazy" decoding="async" src="/icons/vistral.png?v=20260430-1" alt="" aria-hidden="true" /><span class="h3p-card-status">App Store</span><h3>Vistral</h3><p>Private, explainable dashboards for the data you choose.</p><span class="h3p-card-arrow">↗</span></a>
-      <a class="h3p-app-card" href="/apps/broadside/overview"><img loading="lazy" decoding="async" src="/icons/broadside.png?v=20261126-1" alt="" aria-hidden="true" /><span class="h3p-card-status">Private beta</span><h3>Broadside</h3><p>A newspaper-style reader that sets your RSS/Atom feeds, Feedly and X timeline into a daily front page.</p><span class="h3p-card-arrow">↗</span></a>
-      <a class="h3p-app-card" href="/apps/history-vision/overview"><img loading="lazy" decoding="async" src="/icons/history-vision.png?v=20260914-2" alt="" aria-hidden="true" /><span class="h3p-card-status">Private beta</span><h3>History Vision</h3><p>Read 295 source-aware articles and explore evidence-led timelines.</p><span class="h3p-card-arrow">↗</span></a>
-      <a class="h3p-app-card" href="/apps/image-sorter/overview"><img loading="lazy" decoding="async" src="/icons/image-sorter.png?v=20260914-1" alt="" aria-hidden="true" /><span class="h3p-card-status">Private beta</span><h3>Image Sorter</h3><p>A deliberate queue for organizing visual assets.</p><span class="h3p-card-arrow">↗</span></a>
+      <a class="h3p-app-card" href="/apps/broadside/overview"><img loading="lazy" decoding="async" src="/icons/broadside.png?v=20261126-1" alt="" aria-hidden="true" /><span class="h3p-card-status">App Store</span><h3>Broadside</h3><p>A newspaper-style reader that sets your RSS/Atom feeds, Feedly and X timeline into a daily front page.</p><span class="h3p-card-arrow">↗</span></a>
+      <a class="h3p-app-card" href="/apps/history-vision/overview"><img loading="lazy" decoding="async" src="/icons/history-vision.png?v=20260914-2" alt="" aria-hidden="true" /><span class="h3p-card-status">App Store</span><h3>History Vision</h3><p>Read source-aware articles and explore evidence-led timelines.</p><span class="h3p-card-arrow">↗</span></a>
+      <a class="h3p-app-card" href="/apps/image-sorter/overview"><img loading="lazy" decoding="async" src="/icons/image-sorter.png?v=20260914-1" alt="" aria-hidden="true" /><span class="h3p-card-status">App Store</span><h3>Image Sorter</h3><p>A deliberate queue for organizing visual assets.</p><span class="h3p-card-arrow">↗</span></a>
       <a class="h3p-app-card" href="/apps/release-assistant/overview"><img loading="lazy" decoding="async" src="/icons/release-assistant.png?v=20260430-1" alt="" aria-hidden="true" /><span class="h3p-card-status">Internal alpha</span><h3>Release Assistant</h3><p>Guarded release workflows with audit-ready output.</p><span class="h3p-card-arrow">↗</span></a>
       <a class="h3p-app-card" href="/apps/index"><img loading="lazy" decoding="async" class="h3p-documentation-icon" src="/icons/documentation.svg" alt="" aria-hidden="true" /><span class="h3p-card-status">Documentation</span><h3>App documentation</h3><p>Installation, features, galleries, FAQs, privacy, and changelogs for every app.</p><span class="h3p-card-arrow">↗</span></a>
     </div>

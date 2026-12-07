@@ -1,5 +1,11 @@
 # Liquid Record Changelog
 
+## 1.5.1 (App Store, December 3, 2026)
+
+- Add timeline markers while reviewing an existing recording, directly at the playhead.
+
+[View on the App Store](https://apps.apple.com/app/liquid-record-audio-recorder/id6812232944)
+
 ## 1.3.0 - 2026-11-21 (App Store)
 
 - Search in Projects now finds words in transcripts, Apple Intelligence summaries, marker labels, and notes, and shows each match's location.

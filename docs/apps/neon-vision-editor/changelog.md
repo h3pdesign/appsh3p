@@ -8,6 +8,8 @@ head:
       content: https://apps-h3p.com/media/neon/neon-v1.4-hero.webp
 ---
 
+Distribution: [App Store 2.3.2](https://apps.apple.com/app/neon-vision-editor/id6758950965) · [GitHub Releases](https://github.com/h3pdesign/Neon-Vision-Editor/releases). Releases may differ by channel.
+
 # Neon Vision Editor Changelog
 
 _Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 7, 2026._
@@ -808,7 +810,7 @@ Release link: [GitHub Release v0.4.21](https://github.com/h3pdesign/Neon-Vision-
 
 ## v1.0.0 milestone context
 
-- App is available on [App Store](https://apps.apple.com/us/app/neon-vision-editor/id6758950965) with preview builds via [TestFlight](https://testflight.apple.com/join/YWB2fGAP).
+- App is available on [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965) with preview builds via [TestFlight](https://testflight.apple.com/join/YWB2fGAP).
 - Core launch scope included macOS, iPadOS, and iOS platform parity with native implementation.
 
 ## Related Pages
