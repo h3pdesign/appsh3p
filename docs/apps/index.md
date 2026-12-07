@@ -18,14 +18,14 @@
 <div class="apps-whats-new" aria-label="Latest updates">
   <div class="apps-whats-new-title">What's new</div>
   <div class="apps-whats-new-items">
-    <span class="apps-whats-new-item is-neon-vision-editor">Dec 6, 2026: Neon Vision Editor 2.3.1 The Mac App Store version now has the run console, so Cmd+R runs your scripts with interpreters installed on the Mac.</span>
+    <span class="apps-whats-new-item is-neon-vision-editor">Dec 7, 2026: Neon Vision Editor 2.3.4 Typing after a search keeps the caret in place while match highlights update.</span>
   </div>
 </div>
 
 <div class="apps-release-timeline" aria-label="Latest app version and update dates">
   <div class="apps-release-group">
   <div class="apps-release-heading"><span>App</span><span>Version</span><span>Updated</span></div>
-  <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.3.1</span><span class="date">2026-12-06</span></div>
+  <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.3.4</span><span class="date">2026-12-07</span></div>
   <div class="apps-release-item gitbird"><span class="name">GitBird</span><span class="tag">2.1.10</span><span class="date">2026-10-25</span></div>
   <div class="apps-release-item liquid"><span class="name">Liquid Record</span><span class="tag">1.3.0</span><span class="date">2026-11-21</span></div>
   <div class="apps-release-item metric"><span class="name">Metrics Data</span><span class="tag">1.1.2</span><span class="date">2026-10-25</span></div>

@@ -10,7 +10,36 @@ head:
 
 # Neon Vision Editor Changelog
 
-_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 6, 2026._
+_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 7, 2026._
+
+## v2.3.4 (published December 7, 2026)
+
+Release link: [GitHub Release v2.3.4](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.3.4)
+
+- Typing after a search keeps the caret in place while match highlights update.
+- Move selected lines without losing the selection at the end of a file.
+- Choose an editor theme during the first-run welcome tour.
+- Search results refresh as you edit without jumping to another match.
+- The first-run theme chooser previews editor colors before you start editing.
+- Moving selected lines preserves selection bounds at EOF, complete LF/CRLF endings, and Unicode text.
+- Refreshing search results after an edit updates highlights and replacement targets without moving the caret or scrolling to a match. Explicit Next and Previous commands still navigate matches.
+- No migration required. Existing documents and preferences are preserved.
+- Development version 2.3.4 (build 1194).
+- The localization audit covers both optional and standard welcome-tour pages.
+
+## v2.3.2 (published December 6, 2026)
+
+Release link: [GitHub Release v2.3.2](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.3.2)
+
+- On the Mac, a new tab accepts typing and pasting without a click in the editor first.
+- Pasting paragraphs with commas keeps them in the text editor.
+- Pasting copied files opens them in the window where you pasted them.
+- CSV detection recognizes quoted cells with commas and rows with Windows line endings.
+- Focus returns to the editor when an unfocused native tab becomes active. An already focused field keeps focus.
+- Clipboard file and text actions stay in the window where they started.
+- Automatic CSV detection distinguishes ordinary comma-separated prose from tabular rows and recognizes common quoted fields and Windows line endings.
+- No migration required.
+- Development version 2.3.2 (build 1192).
 
 ## v2.3.1 (published December 6, 2026)
 
@@ -86,7 +115,6 @@ Release link: [GitHub Release v2.2.5](https://github.com/h3pdesign/Neon-Vision-E
 - Compare can ignore whitespace: turn on Ignore Whitespace in the compare panel, and lines that differ only in indentation or spacing count as unchanged. JSON exported by two tools with different indentation now highlights only the values that changed. The setting is remembered and works for Compare with Tab, Compare with Disk and the Git panel's change and commit diffs on Mac, iPhone and iPad.
 - On the Mac, the integrated terminal starts without a stray `%` line and without a wrapped banner: zsh now gets the panel's real width, and the banner is a short "zsh in &lt;folder&gt;" line with the home folder shown as `~`. iCloud Drive folders show by name instead of their Mobile Documents path.
 - On iPhone and iPad, tapping or dragging to place the cursor no longer scrolls the text under your finger, so a second tap on the same line lands where you aim instead of jumping elsewhere ([#1036](https://github.com/h3pdesign/Neon-Vision-Editor/issues/1036), [#770](https://github.com/h3pdesign/Neon-Vision-Editor/issues/770)).
-
 ## v2.2.4 (published November 14, 2026)
 
 Release link: [GitHub Release v2.2.4](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.2.4)
