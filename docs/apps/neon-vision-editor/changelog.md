@@ -12,7 +12,18 @@ Distribution: [App Store 2.3.2](https://apps.apple.com/app/neon-vision-editor/id
 
 # Neon Vision Editor Changelog
 
-_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 7, 2026._
+_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 8, 2026._
+
+## v2.3.5 (published December 8, 2026)
+
+Release link: [GitHub Release v2.3.5](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.3.5)
+
+- See which project file is active as you switch between editor tabs.
+- Jump straight to an open file inside deeply nested project folders.
+- Keep the active file visible even when the sidebar's current filter would hide it.
+- Opening a file in a project brings its row into view and marks it as selected in the Project sidebar.
+- The active file remains visible when it does not match the current sidebar filter.
+- No migration required.
 
 ## v2.3.4 (published December 7, 2026)
 
@@ -102,7 +113,6 @@ Release link: [GitHub Release v2.2.6](https://github.com/h3pdesign/Neon-Vision-E
 - No migration required. Existing documents, sessions, and preferences are preserved.
 - Development version 2.2.6 (build 1166).
 - Release preparation now updates the README roadmap's Now entry, which still described v1.4.0.
-
 ## v2.2.5 (published November 18, 2026)
 
 Release link: [GitHub Release v2.2.5](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.2.5)

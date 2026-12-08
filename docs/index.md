@@ -38,8 +38,8 @@ head:
       <a href="/changelog">View changelog <span>↗</span></a>
     </div>
     <div class="h3p-home-update-list">
+      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-08">Dec 8, 2026</time><span><strong>Neon Vision Editor 2.3.5</strong> See which project file is active as you switch between editor tabs.</span><b>↗</b></a>
       <a href="/apps/lingua-latina/changelog"><time datetime="2026-12-07">Dec 7, 2026</time><span><strong>Lingua Latina 1.8.6</strong> Keeps context across AI follow-up questions and improves provider readiness and messaging in Offline Only mode.</span><b>↗</b></a>
-      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-07">Dec 7, 2026</time><span><strong>Neon Vision Editor 2.3.4</strong> Typing after a search keeps the caret in place while match highlights update.</span><b>↗</b></a>
       <a href="/apps/broadside/changelog"><time datetime="2026-12-06">Dec 6, 2026</time><span><strong>Broadside 1.1.0</strong> Schedule automatic editions, keep one busy feed from dominating the front page, and see the next edition time in the masthead.</span><b>↗</b></a>
       <a href="/apps/image-sorter/changelog"><time datetime="2026-12-05">Dec 5, 2026</time><span><strong>Image Sorter 1.1</strong> Import entire folders, recategorize multiple images at once, and preview a selected image with Quick Look.</span><b>↗</b></a>
       <a href="/apps/history-vision/changelog"><time datetime="2026-12-03">Dec 3, 2026</time><span><strong>History Vision 1.1</strong> Add people and events to the timeline with clearly labelled on-device write-ups; improves date interpretation and expands the sourced catalogue.</span><b>↗</b></a>
