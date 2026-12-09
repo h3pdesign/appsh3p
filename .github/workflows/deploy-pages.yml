@@ -4,6 +4,13 @@ env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'scripts/**'
+      - 'package*.json'
+      - '.github/workflows/deploy-pages.yml'
   schedule:
     - cron: '0 6 * * 1'
   workflow_dispatch:
