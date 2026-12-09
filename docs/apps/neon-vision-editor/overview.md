@@ -8,12 +8,12 @@ head:
       content: https://apps-h3p.com/media/neon/neon-v1.4-hero.webp
   - - script
     - type: application/ld+json
-    - '{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://apps-h3p.com/#organization","name":"H3P","url":"https://apps-h3p.com","sameAs":["https://github.com/h3pdesign"]},{"@type":"SoftwareApplication","@id":"https://apps-h3p.com/apps/neon-vision-editor/overview#app","name":"Neon Vision Editor","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, iPadOS, iOS, visionOS","url":"https://apps-h3p.com/apps/neon-vision-editor/overview","downloadUrl":"https://apps.apple.com/app/neon-vision-editor/id6758950965","softwareVersion":"2.3.5","isAccessibleForFree":true,"publisher":{"@id":"https://apps-h3p.com/#organization"}}]}'
+    - '{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://apps-h3p.com/#organization","name":"H3P","url":"https://apps-h3p.com","sameAs":["https://github.com/h3pdesign"]},{"@type":"SoftwareApplication","@id":"https://apps-h3p.com/apps/neon-vision-editor/overview#app","name":"Neon Vision Editor","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 14.6+ (Apple Silicon), iPadOS 18.6+, iOS 18.6+, visionOS 26.5+","url":"https://apps-h3p.com/apps/neon-vision-editor/overview","downloadUrl":"https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.3.5","softwareVersion":"2.3.5","isAccessibleForFree":true,"publisher":{"@id":"https://apps-h3p.com/#organization"}}]}'
 ---
 
 # Neon Vision Editor
 
-<div class="overview-status-pill overview-status-release">Status: App Store release</div>
+<div class="overview-status-pill overview-status-release">Status: GitHub release · App Store available</div>
 
 <p class="overview-last-updated">Last updated: <span data-date="2026-12-08">December 8, 2026</span></p>
 
@@ -25,7 +25,7 @@ head:
 </div>
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
-  <div><span>latest version</span><strong>v2.3.5</strong></div>
+  <div><span>latest GitHub version</span><strong>v2.3.5</strong></div>
   <div><span>platforms</span><strong>macOS / iPadOS / iOS / visionOS</strong></div>
   <div><span>repo status</span><strong>public</strong></div>
 </div>
@@ -136,7 +136,7 @@ Live repository metrics (auto-updated by GitHub):
 - iOS
 - visionOS
 
-App Store, GitHub Releases, and Homebrew currently publish version 2.1.5. TestFlight may contain preview builds.
+GitHub Releases and the developer Homebrew tap publish v2.3.5 (December 8, 2026). App Store versions vary by platform and review status; see the [product website](https://h3pdesign.github.io/Neon-Vision-Editor/) for channel-specific availability. TestFlight may contain preview builds.
 
 ## Why It Exists
 
