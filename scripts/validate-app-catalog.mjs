@@ -14,3 +14,24 @@ if (slugs.length !== 11 || missing.length || duplicate.length) {
 }
 
 console.log(`[app-catalog] ${slugs.length} entries validated`)
+
+const neon = source.match(/slug: 'neon-vision-editor'[\s\S]*?version: '([^']+)', releaseDate: '([^']+)'/)
+if (!neon) throw new Error('NVE catalog version missing')
+const [, version, date] = neon
+const tag = 'v' + version
+const overview = fs.readFileSync('docs/apps/neon-vision-editor/overview.md', 'utf8')
+const compare = fs.readFileSync('docs/apps/compare.md', 'utf8')
+const changelog = fs.readFileSync('docs/apps/neon-vision-editor/changelog.md', 'utf8')
+const row = compare.split('\n').find(line => line.startsWith('| [Neon Vision Editor]'))
+const checks = [
+  [index.includes('<span class="tag">' + tag + '</span><span class="date">' + date + '</span>'), 'release timeline'],
+  [overview.includes('latest GitHub version</span><strong>' + tag + '</strong>'), 'overview version'],
+  [overview.includes('"softwareVersion":"' + version + '"'), 'structured version'],
+  [overview.includes('"downloadUrl":"https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/' + tag + '"'), 'structured download'],
+  [row?.includes('GitHub ' + tag + ' (' + date + ')'), 'comparison row'],
+  [changelog.match(/^## (v\d+\.\d+\.\d+) \(published /m)?.[1] === tag, 'changelog']
+]
+for (const [ok, label] of checks) {
+  if (!ok) throw new Error('NVE release mismatch: ' + label)
+}
+console.log('[app-catalog] NVE ' + tag + ' references validated')
