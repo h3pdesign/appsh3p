@@ -20,12 +20,14 @@ const APPS = {
       let out = content
       out = out.replace(/(<p class="overview-last-updated">Last updated: <span data-date=")\d{4}-\d{2}-\d{2}(">)[^<]+(<\/span><\/p>)/, `$1${rel.publishedDate}$2${rel.publishedLong}$3`)
       out = out.replace(/(<p class="overview-last-updated">Last updated: )[^<]+(<\/p>)/, `$1${rel.publishedLong}$2`)
-      out = out.replace(/(<div><span>latest version<\/span><strong>)v\d+\.\d+\.\d+(<\/strong><\/div>)/, `$1${rel.tag}$2`)
+      out = out.replace(/(<div><span>latest (?:GitHub )?version<\/span><strong>)v\d+\.\d+\.\d+(<\/strong><\/div>)/, `$1${rel.tag}$2`)
       out = out.replace(/\[Latest GitHub Release \(v\d+\.\d+\.\d+\)\]\(https:\/\/github.com\/h3pdesign\/Neon-Vision-Editor\/releases\/tag\/v\d+\.\d+\.\d+\)/, `[Latest GitHub Release (${rel.tag})](${rel.url})`)
       out = out.replace(
         /(<a class="overview-download-badge overview-download-github" href=")https:\/\/github.com\/h3pdesign\/Neon-Vision-Editor\/releases\/tag\/v\d+\.\d+\.\d+("[^>]*>[\s\S]*?<strong>)GitHub v\d+\.\d+\.\d+(<\/strong>)/,
         `$1${rel.url}$2GitHub ${rel.tag}$3`
       )
+      out = out.replace(/GitHub Releases and the developer Homebrew tap publish v\d+\.\d+\.\d+ \([^)]+\)/, `GitHub Releases and the developer Homebrew tap publish ${rel.tag} (${rel.publishedLong})`)
+      out = out.replace(/("downloadUrl":")https:\/\/github.com\/h3pdesign\/Neon-Vision-Editor\/releases\/tag\/v\d+\.\d+\.\d+(")/, `$1${rel.url}$2`)
       out = out.replace(/Direct GitHub releases currently track v\d+\.\d+\.\d+\./, `Direct GitHub releases currently track ${rel.tag}.`)
       out = out.replace(/("softwareVersion":")\d+\.\d+\.\d+(")/, `$1${rel.tag.replace(/^v/, '')}$2`)
       return out
@@ -271,19 +273,21 @@ async function main() {
   )
   if (await writeIfChanged(appsIndexPath, appsIndex)) changed.push(appsIndexPath)
 
-  let compare = await read(comparePath)
-  compare = compare.replace(
-    /(\| \[Neon Vision Editor\][^|]+\|[^|]+\|[^|]+\| Public · )v\d+\.\d+\.\d+ \(\d{4}-\d{2}-\d{2}\)( \|)/,
-    `$1${rel.tag} (${rel.publishedDate})$2`
-  )
-  if (await writeIfChanged(comparePath, compare)) changed.push(comparePath)
+  if (APP_KEY === 'neon') {
+    let compare = await read(comparePath)
+    compare = compare.replace(
+      /(\| \[Neon Vision Editor\][^|]+\|[^|]+\|[^|]+\| GitHub )v\d+\.\d+\.\d+ \(\d{4}-\d{2}-\d{2}\)( · App Store versions vary by platform \|)/,
+      `$1${rel.tag} (${rel.publishedDate})$2`
+    )
+    if (await writeIfChanged(comparePath, compare)) changed.push(comparePath)
 
-  let catalog = await read(catalogPath)
-  catalog = catalog.replace(
-    /(slug: 'neon-vision-editor'[\s\S]*?version: ')[^']+(', releaseDate: ')[^']+(')/,
-    `$1${rel.tag.replace(/^v/, '')}$2${rel.publishedDate}$3`
-  )
-  if (await writeIfChanged(catalogPath, catalog)) changed.push(catalogPath)
+    let catalog = await read(catalogPath)
+    catalog = catalog.replace(
+      /(slug: 'neon-vision-editor'[\s\S]*?version: ')[^']+(', releaseDate: ')[^']+(')/,
+      `$1${rel.tag.replace(/^v/, '')}$2${rel.publishedDate}$3`
+    )
+    if (await writeIfChanged(catalogPath, catalog)) changed.push(catalogPath)
+  }
 
   const overview = app.updateOverview(await read(app.overviewPath), rel)
   if (await writeIfChanged(app.overviewPath, overview)) changed.push(app.overviewPath)
