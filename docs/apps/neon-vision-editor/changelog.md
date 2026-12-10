@@ -12,7 +12,22 @@ Distribution: [App Store 2.3.2](https://apps.apple.com/app/neon-vision-editor/id
 
 # Neon Vision Editor Changelog
 
-_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 8, 2026._
+_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 9, 2026._
+
+## v2.4.0 (published December 9, 2026)
+
+Release link: [GitHub Release v2.4.0](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.4.0)
+
+- Markdown project cards show titles and excerpts before loading thumbnails.
+- Markdown previews use Editor Background until you choose another template.
+- Failed local saves offer a retry and recovery options while keeping the original document open.
+- On the Mac, the toolbar has the Editor menu, and the menu bar shows when a document needs attention.
+- Reveal Current File in Project opens the Files sidebar and scrolls to the selected document.
+- Markdown previews use Editor Background by default on Mac, iPhone, and iPad when no theme has been selected.
+- The Welcome Tour includes Markdown preview appearance settings.
+- On the Mac, Reveal Current File in Project opens the Files sidebar and scrolls to the selected document.
+- Failed local saves offer a retry. On Mac you can save a separate copy, and on mobile you can open a recovery copy when one exists.
+- The Mac menu bar distinguishes unsaved changes and conflicts from save failures, and shows the save error in the menu.
 
 ## v2.3.5 (published December 8, 2026)
 
@@ -98,7 +113,6 @@ Release link: [GitHub Release v2.2.7](https://github.com/h3pdesign/Neon-Vision-E
 - Toggle Comment is in the Mac Editor menu and on the iPad keyboard with ⌘/. It uses the comment syntax of the document's language, such as `#` in Python or `<!-- -->` in HTML.
 - Duplicate Line (⌥⇧⌘↓) and Delete Line (⇧⌘K) are in the Mac Editor menu and on the iPad keyboard. They work on the current line or every selected line.
 - More files open with the right syntax highlighting: SCSS and Less, `.cxx` and `.hxx`, JSON Lines and GeoJSON, Xcode storyboards, XIBs and entitlements, and Gemfile, Podfile, Brewfile, Fastfile, Containerfile, Pipfile, `.zshenv` and `.editorconfig`.
-
 ## v2.2.6 (published November 19, 2026)
 
 Release link: [GitHub Release v2.2.6](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.2.6)
