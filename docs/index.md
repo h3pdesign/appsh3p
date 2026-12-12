@@ -38,10 +38,9 @@ head:
       <a href="/changelog">View changelog <span>↗</span></a>
     </div>
     <div class="h3p-home-update-list">
-      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-09">Dec 9, 2026</time><span><strong>Neon Vision Editor 2.4.0</strong> Markdown project cards show titles and excerpts before loading thumbnails.</span><b>↗</b></a>
+      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-11">Dec 11, 2026</time><span><strong>Neon Vision Editor 2.4.1</strong> Pasting text copied from Terminal always inserts it, and the editor keeps accepting typing.</span><b>↗</b></a>
       <a href="/apps/lingua-latina/changelog"><time datetime="2026-12-07">Dec 7, 2026</time><span><strong>Lingua Latina 1.8.6</strong> Keeps context across AI follow-up questions and improves provider readiness and messaging in Offline Only mode.</span><b>↗</b></a>
       <a href="/apps/broadside/changelog"><time datetime="2026-12-06">Dec 6, 2026</time><span><strong>Broadside 1.1.0</strong> Schedule automatic editions, keep one busy feed from dominating the front page, and see the next edition time in the masthead.</span><b>↗</b></a>
-      <a href="/apps/image-sorter/changelog"><time datetime="2026-12-05">Dec 5, 2026</time><span><strong>Image Sorter 1.1</strong> Import entire folders, recategorize multiple images at once, and preview a selected image with Quick Look.</span><b>↗</b></a>
     </div>
   </section>
 

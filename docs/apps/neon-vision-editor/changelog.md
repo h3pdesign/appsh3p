@@ -12,7 +12,22 @@ Distribution: [App Store 2.3.2](https://apps.apple.com/app/neon-vision-editor/id
 
 # Neon Vision Editor Changelog
 
-_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 9, 2026._
+_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 11, 2026._
+
+## v2.4.1 (published December 11, 2026)
+
+Release link: [GitHub Release v2.4.1](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.4.1)
+
+- Pasting text copied from Terminal always inserts it, and the editor keeps accepting typing.
+- The Mac App Store version now includes the sidebar terminal, running inside the app sandbox.
+- The run console shows a script's output while it runs, and Stop also ends processes the script started.
+- On the Mac, the sidebar terminal recalls earlier commands with Up and Down Arrow.
+- Sending a command after the shell exited starts a new shell, with no Restart needed.
+- On the Mac, the sidebar terminal recalls earlier commands with Up and Down Arrow in the command field.
+- The run console shows a script's output while it runs, instead of only after it ends.
+- The Mac App Store build now includes the sidebar terminal. Like the run console, it runs inside the App Sandbox: it reaches only folders you opened, its home folder is the app container, and it says so below the command field.
+- On the Mac, Return in an empty terminal command field sends a blank line, so prompts waiting for Return can be answered.
+- On the Mac, pasting a path copied from Terminal inserts the text instead of trying to open it. Copied files from Finder still open as documents.
 
 ## v2.4.0 (published December 9, 2026)
 
@@ -98,7 +113,6 @@ Release link: [GitHub Release v2.3.0](https://github.com/h3pdesign/Neon-Vision-E
 - Base64 Encode and Decode and URL Encode and Decode work on the selection or the current line. Text that is not valid Base64 stays unchanged.
 - Reverse Lines, Remove Duplicate Lines and Remove Blank Lines work on the selected lines, or on the whole document from the command palette when nothing is selected. Remove Duplicate Lines keeps the first occurrence of each line in its place.
 - On the Mac, the Toggle Sidebar toolbar button has a menu with the table of contents, so you can jump to a heading while the sidebar is hidden ([#1117](https://github.com/h3pdesign/Neon-Vision-Editor/issues/1117)).
-
 ## v2.2.7 (published November 24, 2026)
 
 Release link: [GitHub Release v2.2.7](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.2.7)
