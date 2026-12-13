@@ -20,7 +20,6 @@
   <div class="apps-whats-new-items">
     <span class="apps-whats-new-item is-neon-vision-editor">Dec 11, 2026: Neon Vision Editor 2.4.1 Pasting text copied from Terminal always inserts it, and the editor keeps accepting typing.</span>
     <span class="apps-whats-new-item is-lingua-latina">Dec 7, 2026: Lingua Latina 1.8.6 Keeps context across AI follow-up questions and improves provider readiness and messaging in Offline Only mode.</span>
-    <span class="apps-whats-new-item is-broadside">Dec 6, 2026: Broadside 1.1.0 Schedule automatic editions, keep one busy feed from dominating the front page, and see the next edition time in the masthead.</span>
   </div>
 </div>
 
