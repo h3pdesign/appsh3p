@@ -14,11 +14,19 @@ The bundled article catalogue and the Apple Watch brief catalogue work offline. 
 
 ## What does the timeline contain?
 
-Project build 262 contains 6,635 timeline records. Curated chronology and archived date mentions are stored separately; a database record count does not establish historical accuracy.
+The bundled catalogue contains 6,596 dated events and intervals, each linked to its article and source. A database record count does not establish historical accuracy.
 
 ## Does History Vision use AI?
 
 Optional research assistance can use Apple Foundation Models on supported devices. Generated text is labelled, grounded in the available source packet where possible, and is not treated as an independently verified historical source.
+
+## Is History Vision free?
+
+Yes. Every article, its sources, catalogue search, saved articles and reading paths are free. Premium adds the timeline and comparison, AI briefings, and research collections with evidence reviews. One purchase covers iPhone, iPad and Mac.
+
+## Can I add my own people and events?
+
+Yes. Enter a name and History Vision looks it up in Wikidata, national library records, OpenAlex and Open Library (Wikipedia only when those hold too little). On devices with Apple Intelligence, a short article is written on the device. Added entries stay on your device and are labelled as not reviewed.
 
 ## Which platforms are supported?
 

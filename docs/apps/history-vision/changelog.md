@@ -1,5 +1,9 @@
 # History Vision Changelog
 
+## 1.1.1 (Mac App Store, December 2026)
+
+- The Mac release of the 1.1 features below.
+
 ## 1.1 (App Store, December 3, 2026)
 
 - Add people and events to the timeline with clearly labelled on-device write-ups; improves date interpretation and expands the sourced catalogue.

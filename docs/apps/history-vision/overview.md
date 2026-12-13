@@ -12,9 +12,9 @@ head:
 
 <div class="overview-status-pill overview-status-release">Status: App Store release</div>
 
-<p class="overview-last-updated">Last updated: <span data-date="2026-12-03">December 3, 2026</span></p>
+<p class="overview-last-updated">Last updated: <span data-date="2026-12-13">December 13, 2026</span></p>
 
-[View on the App Store](https://apps.apple.com/app/history-vision/id6811299487) · [Release notes](/apps/history-vision/changelog)
+[View on the App Store](https://apps.apple.com/app/history-vision/id6811299487) · [Release notes](/apps/history-vision/changelog) · [Support](/apps/history-vision/support) · [Privacy](/apps/history-vision/privacy-policy)
 
 ## Application Purpose
 
@@ -24,7 +24,8 @@ Primary user outcomes:
 
 - discover articles by period, region, source status, or recommendation
 - read structured long-form articles with inline references and source details
-- search and compare 6,635 bundled timeline records across eras and regions
+- search and compare 6,596 bundled timeline records across eras and regions
+- add your own people and events, researched from open sources and written up on your device
 - save articles, reading progress, review state, and private research notes locally
 - carry offline briefs, chronology, and a reading list onto Apple Watch
 
@@ -36,15 +37,15 @@ Primary user outcomes:
 </div>
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
-  <div><span>project build</span><strong>1.0 · build 262</strong></div>
-  <div><span>catalogue</span><strong>2,079 articles · 6,635 timeline records</strong></div>
+  <div><span>App Store</span><strong>iOS 1.1 · macOS 1.1.1</strong></div>
+  <div><span>catalogue</span><strong>2,079 articles · 6,596 timeline records</strong></div>
   <div><span>platforms</span><strong>iOS / iPadOS / macOS / watchOS</strong></div>
   <div><span>repo status</span><strong>private</strong></div>
 </div>
 
 <div class="overview-hero overview-app-release overview-reveal">
   <div class="overview-hero-copy">
-    <p>Move from a curated discovery surface into a complete searchable library, source-labelled articles, research tools, and a chronology that separates curated history from archived date mentions.</p>
+    <p>Move from a curated discovery surface into a complete searchable library, source-labelled articles, research tools, and a chronology of sourced events and intervals.</p>
   </div>
   <div class="overview-hero-media">
     <img src="/icons/history-vision.png?v=20260914-2" alt="History Vision icon" class="overview-app-icon" />
@@ -64,7 +65,7 @@ Primary user outcomes:
 
 ## Current Catalogue
 
-The bundled database in project build 262 contains **2,079 articles**, **6,635 timeline records**, **4,532 research sources**, and **4,868 structured historical claims**. October content work expanded source-backed entries and corrected chronology across modern and ancient topics. Source-backed editorial content and archived research material remain visibly distinguished; database counts and structural validation are not substitutes for independent historical review.
+The bundled database contains **2,079 articles**, **6,596 timeline records**, **7,596 research sources**, and **4,829 structured historical claims**. Every article can be browsed by period and world region. Source-backed editorial content remains visibly distinguished from entries a reader adds; database counts and structural validation are not substitutes for independent historical review.
 
 ## Related Pages
 
