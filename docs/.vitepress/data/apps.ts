@@ -84,8 +84,8 @@ export const appCatalog: AppCatalogEntry[] = [
     slug: 'history-vision', name: 'History Vision', category: 'History and timelines',
     description: 'A source-aware historical library with research tools, dense timelines, and an offline Watch companion.', icon: '/icons/history-vision.png?v=20260914-2',
     status: 'public', statusLabel: 'App Store release', version: '1.1', releaseDate: '2026-12-03', platforms: ['macOS', 'iPadOS', 'iOS', 'watchOS'],
-    useCases: ['history', 'research', 'reading'], overview: '/apps/history-vision/overview', installation: '/apps/history-vision/installation', changelog: '/apps/history-vision/changelog', privacy: '/policies/privacy-policy',
-    installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/history-vision/id6811299487', privacySummary: 'Source-aware reading experience; private beta access is handled through support.'
+    useCases: ['history', 'research', 'reading'], overview: '/apps/history-vision/overview', installation: '/apps/history-vision/installation', changelog: '/apps/history-vision/changelog', privacy: '/apps/history-vision/privacy-policy',
+    installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/history-vision/id6811299487', privacySummary: 'No account, ads or tracking; optional lookups go to Wikimedia and open research services only when you start them.'
   },
   {
     slug: 'lingua-latina', name: 'Lingua Latina', category: 'Latin language study',

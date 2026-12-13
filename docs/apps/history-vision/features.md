@@ -29,8 +29,8 @@
 
 ## Timeline And Comparison
 
-- Search 6,635 bundled timeline records with year, region, period, and text filters (project build 262).
-- Separate curated events and intervals from unreviewed archived date mentions.
+- Search 6,596 bundled timeline records with year, region, period, and text filters.
+- Add your own people and events; they appear on the timeline beside the catalogue, labelled as not reviewed.
 - List and comparison presentations with shared chronology, semantic types, uncertainty labels, and source links.
 - Dense-timeline navigation designed for progressive filtering instead of rendering every record as an equal card.
 

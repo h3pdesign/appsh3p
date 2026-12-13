@@ -13,7 +13,7 @@
 
 ## Content Model
 
-The SQLite catalogue in project build 262 includes 2,079 article records, 4,532 research sources, 4,868 structured claims, and 6,635 timeline records. Curated chronology and archived date mentions remain separate data classes. These counts describe the bundled data shape, not editorial verification.
+The SQLite catalogue includes 2,079 article records, 7,596 research sources, 4,829 structured claims, and 6,596 timeline records. Entries a reader adds are stored separately on their device. These counts describe the bundled data shape, not editorial verification.
 
 ## Source Boundaries
 
