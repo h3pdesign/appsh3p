@@ -14,7 +14,7 @@ head:
 
 <p class="overview-last-updated">Last updated: <span data-date="2026-12-13">December 13, 2026</span></p>
 
-[View on the App Store](https://apps.apple.com/app/history-vision/id6811299487) · [Release notes](/apps/history-vision/changelog) · [Support](/apps/history-vision/support) · [Privacy](/apps/history-vision/privacy-policy)
+[View on the App Store](https://apps.apple.com/app/history-vision/id6811299487) · [How-to video](/apps/history-vision/video) · [Release notes](/apps/history-vision/changelog) · [Support](/apps/history-vision/support) · [Privacy](/apps/history-vision/privacy-policy)
 
 ## Application Purpose
 
@@ -57,6 +57,7 @@ Primary user outcomes:
 
 ## Quick Links
 
+- [How-to Video](/apps/history-vision/video)
 - [Components Overview](/apps/history-vision/components-overview)
 - [Installation](/apps/history-vision/installation)
 - [Features](/apps/history-vision/features)
@@ -69,6 +70,7 @@ The bundled database contains **2,079 articles**, **6,596 timeline records**, **
 
 ## Related Pages
 
+- [How-to Video](/apps/history-vision/video)
 - [Components Overview](/apps/history-vision/components-overview)
 - [Installation](/apps/history-vision/installation)
 - [Features](/apps/history-vision/features)

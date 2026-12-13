@@ -6,6 +6,8 @@ Need help with History Vision? Start here, then reach out through [Support and F
 
 ## Getting Started
 
+New to the app? Watch the [79-second how-to video](/apps/history-vision/video).
+
 - **Discover** suggests articles by period and region. **Research** searches all 2,079 articles; **Library** keeps your saved articles, notes and reading progress.
 - Tap an article's source markers to see where each statement comes from.
 - On Apple Watch, the companion shows daily briefs, a short chronology and your reading list without a connection.
