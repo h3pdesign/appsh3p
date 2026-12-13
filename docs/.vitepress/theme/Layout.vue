@@ -47,6 +47,7 @@ const currentAppSection = computed(() => {
     installation: 'Installation',
     features: 'Features',
     gallery: 'Gallery',
+    video: 'Video',
     changelog: 'Changelog',
     'known-issues': 'Known Issues',
     faq: 'FAQ',
@@ -110,6 +111,9 @@ const appDocTopLinks = computed<DocJumpLink[]>(() => {
   }
   if (appSlug.value === 'neon-vision-editor') {
     links.splice(2, 0, { text: 'Launch Story', link: base + '/launch-story' })
+  }
+  if (appSlug.value === 'history-vision') {
+    links.splice(links.findIndex((item) => item.text === 'Gallery') + 1, 0, { text: 'Video', link: base + '/video' })
   }
   return links
 })
