@@ -38,8 +38,7 @@ head:
       <a href="/changelog">View changelog <span>↗</span></a>
     </div>
     <div class="h3p-home-update-list">
-      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-11">Dec 11, 2026</time><span><strong>Neon Vision Editor 2.4.1</strong> Pasting text copied from Terminal always inserts it, and the editor keeps accepting typing.</span><b>↗</b></a>
-      <a href="/apps/lingua-latina/changelog"><time datetime="2026-12-07">Dec 7, 2026</time><span><strong>Lingua Latina 1.8.6</strong> Keeps context across AI follow-up questions and improves provider readiness and messaging in Offline Only mode.</span><b>↗</b></a>
+      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-13">Dec 13, 2026</time><span><strong>Neon Vision Editor 2.4.2</strong> Syntax colors stay readable in every theme, in light and dark appearance.</span><b>↗</b></a>
     </div>
   </section>
 

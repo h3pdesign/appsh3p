@@ -12,7 +12,22 @@ Distribution: [App Store 2.3.2](https://apps.apple.com/app/neon-vision-editor/id
 
 # Neon Vision Editor Changelog
 
-_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 11, 2026._
+_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 13, 2026._
+
+## v2.4.2 (published December 13, 2026)
+
+Release link: [GitHub Release v2.4.2](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.4.2)
+
+- Syntax colors stay readable in every theme, in light and dark appearance.
+- Code inside Markdown fenced blocks is highlighted as code, not as headings and lists.
+- Save errors, the menu bar status and counts appear in your language, and VoiceOver names the toolbar buttons.
+- Hard-to-read theme colors, such as Neon Glow's blue strings, now meet the WCAG AA contrast ratio. Colors you picked are kept.
+- In Markdown, list items color only their bullet, and plain prose is no longer colored like front matter.
+- On the Mac, the minimap's viewport marker follows the editor when you resize the window or move it to another display.
+- In Markdown, lines between ``` or ~~~ fences keep code colors on Mac, iPhone and iPad.
+- On iPhone, iPad and Apple Vision Pro, Choose and Reorder Icons is available in every toolbar preset. It switches to Custom, starting from the icons the current preset shows.
+- VoiceOver reads the Project Sidebar, Clear Editor, Insert Template, Welcome Tour and More Actions toolbar buttons by name on iPhone and iPad.
+- The Couldn't Save Document alert, its messages and its buttons, the Mac menu bar document status, Find in Files hit counts, PDF page counts in Project Previews, and the Terminal output and color well labels are translated.
 
 ## v2.4.1 (published December 11, 2026)
 
@@ -98,7 +113,6 @@ Release link: [GitHub Release v2.3.1](https://github.com/h3pdesign/Neon-Vision-E
 - A new Editor Background theme for the Markdown preview on Mac, iPhone and iPad. It has no background of its own, so the preview shows the same window background as the editor, including translucency, and uses the text and syntax colors of your editor theme. PDF export still prints on white.
 - Reverse Lines, Remove Duplicate Lines and Remove Blank Lines in the Editor > Transform menu now change the whole document when nothing is selected, as in the command palette, and the change can be undone. Before, they did nothing without a selection. Selecting the whole document with Cmd+A also works in long files.
 - Remove Duplicate Lines keeps blank lines, so paragraphs in Markdown and other text stay separated.
-
 ## v2.3.0 (published December 3, 2026)
 
 Release link: [GitHub Release v2.3.0](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.3.0)
