@@ -55,6 +55,15 @@ Primary user outcomes:
   </div>
 </div>
 
+## How to Use History Vision
+
+A 79-second tour of the iPhone app: Discover, reading with the cited sources, Research, the Timeline and your Library. [Chapters and details](/apps/history-vision/video).
+
+<video controls preload="none" playsinline poster="/media/history-vision/how-to-use-poster.jpg" width="1920" height="1080" style="width: 100%; height: auto; border-radius: 12px; background: #e9ecf1;" aria-label="How to use History Vision, a walkthrough of the iPhone app">
+  <source src="/media/history-vision/how-to-use.mp4" type="video/mp4" />
+  Your browser can't play this video. <a href="/media/history-vision/how-to-use.mp4">Download the video (MP4, 4.6 MB)</a>.
+</video>
+
 ## Quick Links
 
 - [How-to Video](/apps/history-vision/video)
