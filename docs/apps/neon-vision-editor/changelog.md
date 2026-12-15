@@ -12,7 +12,22 @@ Distribution: [App Store 2.3.2](https://apps.apple.com/app/neon-vision-editor/id
 
 # Neon Vision Editor Changelog
 
-_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 13, 2026._
+_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 15, 2026._
+
+## v2.4.3 (published December 15, 2026)
+
+Release link: [GitHub Release v2.4.3](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.4.3)
+
+- On the Mac, File > Reopen Closed Tab (Shift-Command-T) brings back the files you closed, most recent first.
+- On the Mac, Editor > Bookmarks marks lines with Command-F2, and F2 and Shift-F2 jump between them.
+- On the Mac, Expand Selection (Control-Shift-Command-Right Arrow) grows a selection from word to brackets, line and document.
+- On the Mac, a column guide at 80, 100 or 120 characters shows where long lines begin (Settings > Editor).
+- Unsaved tabs show their first line of text as the title, so scratch tabs for SQL, scripts and notes are easy to tell apart.
+- Rename an unsaved tab without saving a file, with File > Rename Tab… on the Mac or the tab's menu on iPhone and iPad.
+- On the Mac, a selection over several lines is highlighted as one continuous block, blank lines included.
+- Custom tab names are restored with their unsaved documents when the app reopens your session.
+- New untitled documents get distinct numbers, such as Untitled 1 and Untitled 2, instead of all being called Untitled 1.
+- Shrink Selection (Control-Shift-Command-Left Arrow) steps back through the selections that Expand Selection made.
 
 ## v2.4.2 (published December 13, 2026)
 
@@ -98,7 +113,6 @@ Release link: [GitHub Release v2.3.2](https://github.com/h3pdesign/Neon-Vision-E
 - Automatic CSV detection distinguishes ordinary comma-separated prose from tabular rows and recognizes common quoted fields and Windows line endings.
 - No migration required.
 - Development version 2.3.2 (build 1192).
-
 ## v2.3.1 (published December 6, 2026)
 
 Release link: [GitHub Release v2.3.1](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.3.1)

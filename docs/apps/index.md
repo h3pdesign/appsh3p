@@ -18,14 +18,14 @@
 <div class="apps-whats-new" aria-label="Latest updates">
   <div class="apps-whats-new-title">What's new</div>
   <div class="apps-whats-new-items">
-    <span class="apps-whats-new-item is-neon-vision-editor">Dec 13, 2026: Neon Vision Editor 2.4.2 Syntax colors stay readable in every theme, in light and dark appearance.</span>
+    <span class="apps-whats-new-item is-neon-vision-editor">Dec 15, 2026: Neon Vision Editor 2.4.3 On the Mac, File > Reopen Closed Tab (Shift-Command-T) brings back the files you closed, most recent first.</span>
   </div>
 </div>
 
 <div class="apps-release-timeline" aria-label="Latest app version and update dates">
   <div class="apps-release-group">
   <div class="apps-release-heading"><span>App</span><span>Version</span><span>Updated</span></div>
-  <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.4.2</span><span class="date">2026-12-13</span></div>
+  <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.4.3</span><span class="date">2026-12-15</span></div>
   <div class="apps-release-item gitbird"><span class="name">GitBird</span><span class="tag">2.1.10</span><span class="date">2026-10-25</span></div>
   <div class="apps-release-item liquid"><span class="name">Liquid Record</span><span class="tag">1.5.1</span><span class="date">2026-12-03</span></div>
   <div class="apps-release-item metric"><span class="name">Metrics Data</span><span class="tag">1.1.5</span><span class="date">2026-11-25</span></div>
