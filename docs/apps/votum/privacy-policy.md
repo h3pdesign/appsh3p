@@ -1,6 +1,6 @@
 # Privacy Policy for Votum
 
-_Last updated: December 16, 2026_
+_Last updated: December 15, 2026_
 
 Votum – Politik & Umfragen is a polling and election app for iPhone. The app does not require an account and does not include ads, tracking, or developer telemetry. The only data the app stores outside your device is an optional opinion vote on a legislative procedure, stored with a pseudonymous iCloud identifier (see "Opinion Votes").
 
