@@ -11,11 +11,11 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 ## December 2026
 
-### Votum 1.0.0 - December 16, 2026 (In App Review)
+### Votum 1.0.0 - December 16, 2026 (App Store release)
 
-- First release of Votum, submitted to App Review: weighted poll trends for the Bundestag, all 16 Länder, and Europe, with seats, coalitions, forecasts, analyses, legislative tracking with optional voting via iCloud, widgets, and an Apple Watch app. Public beta on TestFlight and a web version are available now.
+- First release of Votum, now on the App Store: weighted poll trends for the Bundestag, all 16 Länder, and Europe, with seats, coalitions, forecasts, analyses, legislative tracking with optional voting via iCloud, widgets, and an Apple Watch app. A web version is available too.
 
-[Votum documentation](/apps/votum/overview) · [Release notes](/apps/votum/changelog) · [TestFlight](https://testflight.apple.com/join/w4UdHdXF) · [Web version](https://h3pdesign.github.io/votum-data/app/)
+[Votum documentation](/apps/votum/overview) · [Release notes](/apps/votum/changelog) · [App Store](https://apps.apple.com/app/votum-politik-umfragen/id6847513547) · [Web version](https://h3pdesign.github.io/votum-data/app/)
 
 ### Neon Vision Editor 2.3.2 - December 7, 2026 (App Store)
 

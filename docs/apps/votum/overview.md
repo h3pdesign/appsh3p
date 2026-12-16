@@ -10,7 +10,7 @@ head:
 
 # Votum
 
-<div class="overview-status-pill overview-status-beta">Status: TestFlight beta · In App Review</div>
+<div class="overview-status-pill overview-status-release">Status: App Store release</div>
 
 <p class="overview-last-updated">Last updated: <span data-date="2026-12-16">December 16, 2026</span></p>
 
@@ -36,13 +36,13 @@ Primary user outcomes:
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
   <div><span>current version</span><strong>1.0.0</strong></div>
   <div><span>minimum OS</span><strong>iOS 26</strong></div>
-  <div><span>distribution</span><strong>TestFlight · App Review</strong></div>
+  <div><span>distribution</span><strong>App Store</strong></div>
 </div>
 
 <div class="overview-hero overview-reveal">
   <div class="overview-hero-copy">
     <p>All polls for the Bundestag, 16 Länder, and Europe as one weighted trend, with seats, coalitions, a forecast, and every source in the open. No account, no ads, no tracking.</p>
-    <p><a href="https://testflight.apple.com/join/w4UdHdXF" target="_blank" rel="noreferrer">Join the public beta on TestFlight ↗</a></p>
+    <p><a href="https://apps.apple.com/app/votum-politik-umfragen/id6847513547" target="_blank" rel="noreferrer">Download Votum on the App Store ↗</a></p>
     <p><a href="https://h3pdesign.github.io/votum-data/app/" target="_blank" rel="noreferrer">Open the web version in your browser ↗</a></p>
   </div>
   <div class="overview-hero-media">
@@ -55,7 +55,7 @@ Primary user outcomes:
 
 ## Quick Links
 
-- [TestFlight public beta](https://testflight.apple.com/join/w4UdHdXF)
+- [App Store](https://apps.apple.com/app/votum-politik-umfragen/id6847513547)
 - [Web version](https://h3pdesign.github.io/votum-data/app/)
 - [Product website](https://h3pdesign.github.io/votum-data/)
 - [Components Overview](/apps/votum/components-overview)
@@ -105,7 +105,7 @@ Purchases are handled by Apple; the local price is shown in the app.
 - watchOS 26 or later (Apple Watch app included)
 - any modern browser for the web version
 
-Votum is available in German, English, French, Spanish, and Danish. Version 1.0 is currently in App Review; until release, the public beta is open on [TestFlight](https://testflight.apple.com/join/w4UdHdXF).
+Votum is available in German, English, French, Spanish, and Danish. Get it on the [App Store](https://apps.apple.com/app/votum-politik-umfragen/id6847513547).
 
 Votum is independent. It is not affiliated with any party, government, or polling institute.
 

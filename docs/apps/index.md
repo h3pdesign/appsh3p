@@ -18,7 +18,7 @@
 <div class="apps-whats-new" aria-label="Latest updates">
   <div class="apps-whats-new-title">What's new</div>
   <div class="apps-whats-new-items">
-    <span class="apps-whats-new-item is-votum">Dec 16, 2026: Votum 1.0.0 First release, submitted to App Review together with four in-app purchases (Theme Pack and three sponsor tips). The public beta is open on TestFlight.</span>
+    <span class="apps-whats-new-item is-votum">Dec 16, 2026: Votum 1.0.0 First release, now on the App Store together with four in-app purchases (Theme Pack and three sponsor tips).</span>
     <span class="apps-whats-new-item is-neon-vision-editor">Dec 15, 2026: Neon Vision Editor 2.4.3 On the Mac, File > Reopen Closed Tab (Shift-Command-T) brings back the files you closed, most recent first.</span>
   </div>
 </div>
@@ -353,7 +353,7 @@
   <article class="app-card app-card-votum" data-changelog="/apps/votum/changelog" data-status="public" data-platforms="ipados,ios,watchos" data-use-cases="politics,data,insights">
     <img loading="lazy" decoding="async" src="/icons/votum.png?v=20261216-1" alt="Votum icon" class="app-icon" />
     <div class="app-card-content">
-      <h3 class="app-title-row"><a class="app-title-link" href="/apps/votum/overview">Votum</a><span class="app-status app-status-beta">TestFlight beta · In App Review</span></h3>
+      <h3 class="app-title-row"><a class="app-title-link" href="/apps/votum/overview">Votum</a><span class="app-status app-status-release">App Store release</span></h3>
       <div class="app-card-meta-row">
         <div class="app-platform-pills">
           <span>iPadOS</span><span>iOS</span><span>watchOS</span><span>Web</span>
@@ -366,8 +366,8 @@
       <p>German and European polls as one weighted trend for the Bundestag, all 16 Länder, and the European Parliament, with seats, coalitions, a forecast with 2,000 simulations, house effects, legislative tracking, widgets, and an Apple Watch app. No Votum account is needed to browse polls; optional law votes require iCloud and are linked to a pseudonymous identifier.</p>
       <div class="app-actions-row">
         <a class="chip chip-link" href="/apps/votum/changelog">Release notes</a>
-        <span class="chip chip-live">TestFlight: public beta</span>
-        <a class="chip chip-link" href="https://testflight.apple.com/join/w4UdHdXF" target="_blank" rel="noreferrer">TestFlight</a>
+        <span class="chip chip-live">App Store: public listing</span>
+        <a class="chip chip-link" href="https://apps.apple.com/app/votum-politik-umfragen/id6847513547" target="_blank" rel="noreferrer">App Store</a>
         <a class="chip chip-link" href="https://h3pdesign.github.io/votum-data/app/" target="_blank" rel="noreferrer">Web version</a>
         <a class="chip chip-link" href="https://h3pdesign.github.io/votum-data/" target="_blank" rel="noreferrer">Website</a>
         <a class="chip chip-link" href="/apps/votum/features">Features</a>
