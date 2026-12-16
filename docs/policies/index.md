@@ -60,7 +60,7 @@ These app-specific policies document data handling where an app has its own priv
   </a>
   <a class="policy-card policy-card-primary" href="/apps/votum/privacy-policy">
     <span>Votum Privacy Policy</span>
-    <strong>No account or tracking, public poll downloads, optional anonymous law votes in CloudKit shown only as totals, and App Store purchases.</strong>
+    <strong>No Votum account is needed to browse polls. Optional law votes require iCloud and use a pseudonymous identifier.</strong>
   </a>
   <a class="policy-card policy-card-primary" href="/apps/image-sorter-ai/privacy-policy">
     <span>Image Sorter Privacy Policy</span>
@@ -81,7 +81,7 @@ These app-specific policies document data handling where an app has its own priv
 | Vistral | Covered by [Website Privacy Policy](/policies/privacy-policy) and app documentation | No dedicated app privacy page is currently published on this site. |
 | History Vision | [Dedicated app policy](/apps/history-vision/privacy-policy) | Covers local reading and research data, optional Wikimedia lookups, Apple Watch sync and App Store purchases. |
 | Morphia | [Dedicated app policy](/apps/morphia/privacy-policy) | Covers on-device artwork data, add-only Photos access, and the Studio in-app purchase. |
-| Votum | [Dedicated app policy](/apps/votum/privacy-policy) | Covers poll downloads, optional anonymous law votes in CloudKit, local notifications, and the Theme Pack and sponsor purchases. The web version has its own [policy in German](https://h3pdesign.github.io/votum-data/datenschutz.html). |
+| Votum | [Dedicated app policy](/apps/votum/privacy-policy) | Covers poll downloads, optional law votes linked to a pseudonymous iCloud identifier, local notifications, and the Theme Pack and sponsor purchases. The [main Votum privacy policy in German](https://h3pdesign.github.io/votum-data/datenschutz.html) covers both the app and the web version. |
 
 ## Privacy Request Path
 

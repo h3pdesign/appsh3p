@@ -13,7 +13,7 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 ### Votum 1.0.0 - December 16, 2026 (In App Review)
 
-- First release of Votum, submitted to App Review: weighted poll trends for the Bundestag, all 16 Länder, and Europe, with seats, coalitions, forecasts, analyses, laws with anonymous votes, widgets, and an Apple Watch app. Public beta on TestFlight and a web version are available now.
+- First release of Votum, submitted to App Review: weighted poll trends for the Bundestag, all 16 Länder, and Europe, with seats, coalitions, forecasts, analyses, legislative tracking with optional voting via iCloud, widgets, and an Apple Watch app. Public beta on TestFlight and a web version are available now.
 
 [Votum documentation](/apps/votum/overview) · [Release notes](/apps/votum/changelog) · [TestFlight](https://testflight.apple.com/join/w4UdHdXF) · [Web version](https://h3pdesign.github.io/votum-data/app/)
 

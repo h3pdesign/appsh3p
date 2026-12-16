@@ -37,7 +37,7 @@
 ## Laws and Your Opinion
 
 - current legislative procedures of the Bundestag/Bundesrat and the Landtag of Saxony-Anhalt with status and documents
-- an optional, anonymous vote ("Dafür", "Dagegen", "Enthaltung") on each law; results are shown only as totals, never as individual votes
+- an optional vote ("Dafür", "Dagegen", "Enthaltung") on each law; voting requires iCloud and uses a pseudonymous identifier
 - votes can be changed at any time; the web version can also withdraw a vote
 - comparison of Votum users' majority with the Bundestag groups' roll-call votes
 

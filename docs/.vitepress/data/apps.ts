@@ -106,7 +106,7 @@ export const appCatalog: AppCatalogEntry[] = [
     description: 'Weighted poll trends for the Bundestag, all 16 Länder, and Europe, with seats, coalitions, and forecasts.', icon: '/icons/votum.png?v=20261216-1',
     status: 'public', statusLabel: 'TestFlight beta · In App Review', version: '1.0.0', releaseDate: '2026-12-16', platforms: ['iOS', 'iPadOS', 'watchOS', 'Web'],
     useCases: ['politics', 'data', 'insights'], overview: '/apps/votum/overview', installation: '/apps/votum/installation', changelog: '/apps/votum/changelog', privacy: '/apps/votum/privacy-policy',
-    installLabel: 'TestFlight', installUrl: 'https://testflight.apple.com/join/w4UdHdXF', websiteLabel: 'Web version', websiteUrl: 'https://h3pdesign.github.io/votum-data/app/', privacySummary: 'No account, ads or tracking; optional anonymous law votes are stored in CloudKit and shown only as totals.'
+    installLabel: 'TestFlight', installUrl: 'https://testflight.apple.com/join/w4UdHdXF', websiteLabel: 'Web version', websiteUrl: 'https://h3pdesign.github.io/votum-data/app/', privacySummary: 'No Votum account is needed to browse polls. Optional law votes require iCloud and are linked to a pseudonymous identifier.'
   }
 ]
 

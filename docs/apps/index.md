@@ -363,7 +363,7 @@
           <span class="app-updated-badge">updated recently</span>
         </div>
       </div>
-      <p>German and European polls as one weighted trend for the Bundestag, all 16 Länder, and the European Parliament, with seats, coalitions, a forecast with 2,000 simulations, house effects, laws with anonymous votes, widgets, and an Apple Watch app. No account, no ads, no tracking.</p>
+      <p>German and European polls as one weighted trend for the Bundestag, all 16 Länder, and the European Parliament, with seats, coalitions, a forecast with 2,000 simulations, house effects, legislative tracking, widgets, and an Apple Watch app. No Votum account is needed to browse polls; optional law votes require iCloud and are linked to a pseudonymous identifier.</p>
       <div class="app-actions-row">
         <a class="chip chip-link" href="/apps/votum/changelog">Release notes</a>
         <span class="chip chip-live">TestFlight: public beta</span>

@@ -4,7 +4,7 @@ Screenshots from Votum 1.0 on iPhone, iPad, and Apple Watch.
 
 <div class="votum-gallery-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;margin:16px 0 32px">
   <img src="/media/votum/votum-1.0-trend.jpg" alt="Votum Inland tab with the weighted Bundestag trend and next elections" width="700" height="1521" loading="lazy" />
-  <img src="/media/votum/votum-1.0-gesetze-abstimmen.jpg" alt="Votum law page with the anonymous opinion vote shown as totals" width="700" height="1521" loading="lazy" />
+  <img src="/media/votum/votum-1.0-gesetze-abstimmen.jpg" alt="Votum law page showing aggregate vote counts" width="700" height="1521" loading="lazy" />
   <img src="/media/votum/votum-1.0-gesetzgebung.jpg" alt="Votum list of Bundestag legislative procedures" width="700" height="1521" loading="lazy" />
   <img src="/media/votum/votum-1.0-prognose.jpg" alt="Votum election forecast for Schleswig-Holstein" width="700" height="1521" loading="lazy" />
   <img src="/media/votum/votum-1.0-europa-umfragen.jpg" alt="Votum poll trend for Sweden" width="700" height="1521" loading="lazy" />

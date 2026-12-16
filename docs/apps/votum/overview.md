@@ -23,7 +23,7 @@ Primary user outcomes:
 - see the current weighted poll trend for the Bundestag, every Landtag, the European Parliament, and countries across Europe
 - understand seats, possible coalitions, and whether the current government would still have a majority
 - read an election forecast with ranges, based on 2,000 simulations, before every scheduled election
-- follow laws in the Bundestag and the Landtag of Saxony-Anhalt and add your own anonymous opinion, shown only as totals
+- follow laws in the Bundestag and the Landtag of Saxony-Anhalt and cast an optional opinion vote using iCloud; votes are linked to a pseudonymous identifier
 - get notified about new polls and upcoming elections, and keep the trend on the Home Screen and Apple Watch
 
 <div class="overview-platform-badges overview-reveal" aria-label="supported platforms">
@@ -70,7 +70,7 @@ Primary user outcomes:
 
 - **Germany:** the Bundestag and all 16 state parliaments, each with its own trend, seat distribution, coalitions, poll history, and next election date. A Germany map colours each state by its leading party or governing majority.
 - **Europe:** the European Parliament with all political groups and their national member parties, a map with the 2024 European election results in all 27 member states, and poll trends for countries across Europe.
-- **Laws:** current legislative procedures from the Bundestag/Bundesrat (DIP) and the Landtag of Saxony-Anhalt (PADOKA), with status, documents, and an optional anonymous vote.
+- **Laws:** current legislative procedures from the Bundestag/Bundesrat (DIP) and the Landtag of Saxony-Anhalt (PADOKA), with status, documents, and optional voting via iCloud.
 - **Parties:** short profiles with political placement, poll history, results in every parliament where the party stands, and its European Parliament group.
 
 ## How the Numbers Are Made

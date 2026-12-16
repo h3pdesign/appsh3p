@@ -1,8 +1,10 @@
 # Privacy Policy for Votum
 
-_Last updated: December 15, 2026_
+_Last updated: December 16, 2026_
 
-Votum – Politik & Umfragen is a polling and election app for iPhone. The app does not require an account and does not include ads, tracking, or developer telemetry. The only data the app stores outside your device is an optional, anonymous opinion vote on a legislative procedure (see "Opinion Votes").
+Votum – Politik & Umfragen is a polling and election app for iPhone. You can browse polls without a Votum account. The app does not include ads, tracking, or developer telemetry. Optional opinion votes require iCloud and are linked to a pseudonymous, app-specific identifier.
+
+The [main Votum privacy policy (German)](https://h3pdesign.github.io/votum-data/datenschutz.html) covers both the app and the web version.
 
 ## Data Stored Locally
 
@@ -12,9 +14,9 @@ The app stores poll data, your followed parliaments, notification settings, the 
 
 On each legislative procedure (Inland › Gesetzgebung Bundestag or Gesetzgebung Sachsen-Anhalt › a procedure › card "Deine Meinung") you can optionally vote "Dafür", "Dagegen" or "Enthaltung". Voting requires an iCloud account.
 
-- Your vote is saved in the app's public CloudKit database at Apple (container iCloud.com.h3p.VotumApp). The record contains only the procedure, your choice and the parliament.
-- So that each person can vote only once per procedure, the record name is a one-way hash of the iCloud user identifier that Apple provides for this app only. It contains no name, e-mail address or other contact data, and the developer cannot identify you from it.
-- The results are shown to all users as totals. Individual votes are not displayed.
+- Your vote is saved in the app's public CloudKit database at Apple (container iCloud.com.h3p.VotumApp). The record contains the procedure, your choice and the parliament. CloudKit adds an app-specific creator reference and timestamps.
+- So that each person can vote only once per procedure, the record name is a one-way hash derived from the app-specific iCloud identifier and the legislative procedure. Votum does not receive your name or email address from iCloud sign-in. The vote is pseudonymous, not anonymous.
+- Votum displays vote results as totals.
 - Votes are not used for tracking or advertising and are not shared with third parties. Apple's privacy policy applies to iCloud.
 - Your own vote is also remembered on the device so the result is shown right away. To have a vote deleted, contact us via Support and Feedback.
 
@@ -39,11 +41,9 @@ Themes and sponsor support are processed by Apple through the App Store. The dev
 
 The app does not use tracking technologies and does not share data with third parties for advertising or tracking. There is no developer analytics and no background behavioral measurement.
 
-## App Store Privacy Details
+## Voting Data Classification
 
-- Data collected: User Content › Other User Content (the optional opinion vote), used for App Functionality.
-- No data is linked to the user's identity.
-- No data is used for tracking.
+Optional votes can reveal political opinions, which are sensitive information. Votum uses this information for voting and tallying, not for tracking. The vote record is linked to an app-specific iCloud identifier.
 
 ## Contact
 
