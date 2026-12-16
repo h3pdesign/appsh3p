@@ -1,8 +1,8 @@
 # Votum Changelog
 
-## 1.0.0 (In App Review, December 16, 2026)
+## 1.0.0 (App Store release, December 16, 2026)
 
-- First release, submitted to App Review together with four in-app purchases (Theme Pack and three sponsor tips). The public beta is open on [TestFlight](https://testflight.apple.com/join/w4UdHdXF).
+- First release on the [App Store](https://apps.apple.com/app/votum-politik-umfragen/id6847513547), together with four in-app purchases (Theme Pack and three sponsor tips).
 - Weighted poll trend for the Bundestag, all 16 state parliaments, the European Parliament, and countries across Europe, with seats, coalitions, and a majority check for the government.
 - Election forecast with 2,000 simulations before every scheduled election.
 - Insights with momentum, net shifts, house effects, spread, and institute accuracy.

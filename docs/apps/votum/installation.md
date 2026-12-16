@@ -1,14 +1,8 @@
 # Votum Installation
 
-## TestFlight Public Beta
+## App Store
 
-Votum 1.0 is in App Review. Until it is released on the App Store, you can test it through the public beta:
-
-1. Install [TestFlight](https://apps.apple.com/app/testflight/id899247664) on your iPhone or iPad.
-2. Open the [Votum TestFlight invitation](https://testflight.apple.com/join/w4UdHdXF) on the device and tap **Accept**.
-3. Tap **Install**. The Apple Watch app can then be installed from the Watch app on your iPhone.
-
-This page will link to the App Store listing as soon as Votum is released.
+Download [Votum from the App Store](https://apps.apple.com/app/votum-politik-umfragen/id6847513547) on your iPhone or iPad. It is free; the Theme Pack and sponsor tips are optional in-app purchases. The Apple Watch app can then be installed from the Watch app on your iPhone.
 
 ## Web Version
 
