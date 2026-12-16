@@ -30,6 +30,7 @@ The app overview links to installation, features, gallery, FAQ, known issues, pr
 - [Metrics Data](/apps/metric-data/overview)
 - [Lingua Latina](/apps/lingua-latina/overview)
 - [Morphia](/apps/morphia/overview)
+- [Votum](/apps/votum/overview)
 - [Vistral](/apps/vistral/overview)
 - [History Vision](/apps/history-vision/overview)
 - [Broadside](/apps/broadside/overview)

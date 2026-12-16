@@ -23,6 +23,7 @@ App-specific privacy details:
 - History Vision has an app-specific policy at [Privacy Policy for History Vision](/apps/history-vision/privacy-policy).
 - Image Sorter has an app-specific policy at [Privacy Policy for Image Sorter](/apps/image-sorter-ai/privacy-policy), covering local processing and optional external providers.
 - Morphia has an app-specific policy at [Privacy Policy for Morphia](/apps/morphia/privacy-policy).
+- Votum has an app-specific policy at [Privacy Policy for Votum](/apps/votum/privacy-policy).
 
 The current app privacy policy status table is maintained at [Policies Overview](/policies/index#app-privacy-status).
 
