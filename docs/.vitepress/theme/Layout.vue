@@ -76,7 +76,8 @@ const topSwitcherLinks = [
   { key: 'vistral', text: 'Vistral', link: '/apps/vistral/overview' },
   { key: 'history-vision', text: 'History', link: '/apps/history-vision/overview' },
   { key: 'lingua-latina', text: 'Lingua', link: '/apps/lingua-latina/overview' },
-  { key: 'morphia', text: 'Morphia', link: '/apps/morphia/overview' }
+  { key: 'morphia', text: 'Morphia', link: '/apps/morphia/overview' },
+  { key: 'votum', text: 'Votum', link: '/apps/votum/overview' }
 ]
 
 const appUpdatedBySlug: Record<string, string> = {
@@ -90,7 +91,8 @@ const appUpdatedBySlug: Record<string, string> = {
   'vistral': 'November 10, 2026',
   'history-vision': 'October 27, 2026',
   'lingua-latina': 'November 9, 2026',
-  'morphia': 'November 14, 2026'
+  'morphia': 'November 14, 2026',
+  'votum': 'December 16, 2026'
 }
 
 const appDocTopLinks = computed<DocJumpLink[]>(() => {
@@ -106,7 +108,7 @@ const appDocTopLinks = computed<DocJumpLink[]>(() => {
     { text: 'Known Issues', link: base + '/known-issues' },
     { text: 'FAQ', link: base + '/faq' }
   ]
-  if (appSlug.value === 'metric-data' || appSlug.value === 'lingua-latina' || appSlug.value === 'gitbird' || appSlug.value === 'liquid-record' || appSlug.value === 'morphia') {
+  if (appSlug.value === 'metric-data' || appSlug.value === 'lingua-latina' || appSlug.value === 'gitbird' || appSlug.value === 'liquid-record' || appSlug.value === 'morphia' || appSlug.value === 'votum') {
     links.push({ text: 'Privacy', link: base + '/privacy-policy' })
   }
   if (appSlug.value === 'neon-vision-editor') {
@@ -1460,7 +1462,7 @@ onBeforeUnmount(() => {
               <a href="/apps/release-assistant/overview">Release Assistant</a>
               <a href="/apps/broadside/overview">Broadside</a>
               <a href="/apps/image-sorter/overview">Image Sorter</a>
-              <a href="/apps/morphia/overview">Morphia</a>
+              <a href="/apps/votum/overview">Votum</a>
             </section>
             <section class="h3p-app-site-footer-column">
               <h3>Resources</h3>

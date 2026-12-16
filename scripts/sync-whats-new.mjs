@@ -15,7 +15,8 @@ const appNames = {
   'neon-vision-editor': 'Neon Vision Editor',
   'release-assistant': 'Release Assistant',
   'vistral': 'Vistral',
-  'broadside': 'Broadside'
+  'broadside': 'Broadside',
+  'votum': 'Votum'
 }
 const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 

@@ -21,6 +21,7 @@ These terms also apply to your use of h3p-provided apps referenced on this site,
 - History Vision
 - Lingua Latina
 - Morphia
+- Votum
 
 For Liquid Record distributed through Apple's App Store, the app license is governed by Apple's [Standard Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). Full Access is a one-time, non-consumable in-app purchase, not a subscription. Apple displays the localized price and purchase terms before confirmation and processes the transaction. One recording and playback of that recording are available at no cost; additional recordings and the production toolset require Full Access. Refund requests are made through Apple and are subject to Apple's eligibility rules. These terms do not limit non-waivable statutory consumer rights.
 

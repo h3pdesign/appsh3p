@@ -39,6 +39,7 @@
   <div class="apps-release-item history"><span class="name">History Vision</span><span class="tag">1.1</span><span class="date">2026-12-03</span></div>
   <div class="apps-release-item lingua"><span class="name">Lingua Latina</span><span class="tag">1.8.6</span><span class="date">2026-12-07</span></div>
   <div class="apps-release-item morphia"><span class="name">Morphia</span><span class="tag">1.4.0</span><span class="date">2026-11-25</span></div>
+  <div class="apps-release-item votum"><span class="name">Votum</span><span class="tag">1.0.0</span><span class="date">2026-12-16</span></div>
   </div>
 </div>
 
@@ -347,6 +348,32 @@
       </div>
     </div>
   </article>
+
+  <article class="app-card app-card-votum" data-changelog="/apps/votum/changelog" data-status="public" data-platforms="ipados,ios,watchos" data-use-cases="politics,data,insights">
+    <img loading="lazy" decoding="async" src="/icons/votum.png?v=20261216-1" alt="Votum icon" class="app-icon" />
+    <div class="app-card-content">
+      <h3 class="app-title-row"><a class="app-title-link" href="/apps/votum/overview">Votum</a><span class="app-status app-status-beta">TestFlight beta · In App Review</span></h3>
+      <div class="app-card-meta-row">
+        <div class="app-platform-pills">
+          <span>iPadOS</span><span>iOS</span><span>watchOS</span><span>Web</span>
+        </div>
+        <div class="app-meta-right">
+          <span class="app-doc-state app-doc-state-active">Docs: Active</span>
+          <span class="app-updated-badge">updated recently</span>
+        </div>
+      </div>
+      <p>German and European polls as one weighted trend for the Bundestag, all 16 Länder, and the European Parliament, with seats, coalitions, a forecast with 2,000 simulations, house effects, laws with anonymous votes, widgets, and an Apple Watch app. No account, no ads, no tracking.</p>
+      <div class="app-actions-row">
+        <a class="chip chip-link" href="/apps/votum/changelog">Release notes</a>
+        <span class="chip chip-live">TestFlight: public beta</span>
+        <a class="chip chip-link" href="https://testflight.apple.com/join/w4UdHdXF" target="_blank" rel="noreferrer">TestFlight</a>
+        <a class="chip chip-link" href="https://h3pdesign.github.io/votum-data/app/" target="_blank" rel="noreferrer">Web version</a>
+        <a class="chip chip-link" href="https://h3pdesign.github.io/votum-data/" target="_blank" rel="noreferrer">Website</a>
+        <a class="chip chip-link" href="/apps/votum/features">Features</a>
+        <a class="chip chip-link" href="/apps/votum/privacy-policy">Privacy Policy</a>
+      </div>
+    </div>
+  </article>
 </div>
 
 ## Documentation Map
@@ -502,6 +529,20 @@
       <a href="/apps/morphia/privacy-policy">Privacy</a>
     </div>
   </section>
+  <section>
+    <h3>Votum</h3>
+    <div>
+      <a href="/apps/votum/overview">Overview</a>
+      <a href="/apps/votum/components-overview">Components</a>
+      <a href="/apps/votum/installation">Install</a>
+      <a href="/apps/votum/features">Features</a>
+      <a href="/apps/votum/gallery">Gallery</a>
+      <a href="/apps/votum/changelog">Changelog</a>
+      <a href="/apps/votum/known-issues">Known Issues</a>
+      <a href="/apps/votum/faq">FAQ</a>
+      <a href="/apps/votum/privacy-policy">Privacy</a>
+    </div>
+  </section>
 </div>
 
 <div class="apps-status-legend" aria-label="App status legend">
@@ -535,6 +576,7 @@
       <a href="/apps/history-vision/components-overview">History Vision</a>
       <a href="/apps/lingua-latina/components-overview">Lingua Latina</a>
       <a href="/apps/morphia/components-overview">Morphia</a>
+      <a href="/apps/votum/components-overview">Votum</a>
     </nav>
   </section>
   <section aria-labelledby="source-code-repositories">
@@ -614,6 +656,7 @@
 .apps-whats-new-item.is-history { --item-accent: #7c8f38; }
 .apps-whats-new-item.is-lingua, .apps-whats-new-item.is-lingua-latina { --item-accent: #b25686; }
 .apps-whats-new-item.is-morphia { --item-accent: #e0456a; }
+.apps-whats-new-item.is-votum { --item-accent: #4f5bd5; }
 
 
 .apps-release-timeline {

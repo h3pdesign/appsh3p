@@ -100,6 +100,13 @@ export const appCatalog: AppCatalogEntry[] = [
     status: 'public', statusLabel: 'App Store release', version: '1.4.0', releaseDate: '2026-11-25', platforms: ['iOS', 'iPadOS', 'watchOS'],
     useCases: ['art', 'visual', 'learning'], overview: '/apps/morphia/overview', installation: '/apps/morphia/installation', changelog: '/apps/morphia/changelog', privacy: '/apps/morphia/privacy-policy',
     installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/morphia-living-art/id6833573410', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Morphia-Public/', privacySummary: 'App Store privacy lists Data Not Collected; runs on device, with optional Game Center.'
+  },
+  {
+    slug: 'votum', name: 'Votum', category: 'Polls, elections, and parliaments',
+    description: 'Weighted poll trends for the Bundestag, all 16 Länder, and Europe, with seats, coalitions, and forecasts.', icon: '/icons/votum.png?v=20261216-1',
+    status: 'public', statusLabel: 'TestFlight beta · In App Review', version: '1.0.0', releaseDate: '2026-12-16', platforms: ['iOS', 'iPadOS', 'watchOS', 'Web'],
+    useCases: ['politics', 'data', 'insights'], overview: '/apps/votum/overview', installation: '/apps/votum/installation', changelog: '/apps/votum/changelog', privacy: '/apps/votum/privacy-policy',
+    installLabel: 'TestFlight', installUrl: 'https://testflight.apple.com/join/w4UdHdXF', websiteLabel: 'Web version', websiteUrl: 'https://h3pdesign.github.io/votum-data/app/', privacySummary: 'No account, ads or tracking; optional anonymous law votes are stored in CloudKit and shown only as totals.'
   }
 ]
 

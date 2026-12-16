@@ -3620,6 +3620,11 @@ html.app-theme-morphia {
   --app-accent-2: #d9a93a;
 }
 
+html.app-theme-votum {
+  --app-accent: #4f5bd5;
+  --app-accent-2: #1fb5d6;
+}
+
 html.h3p-apps-index-route body,
 html.h3p-app-doc-route body,
 html.h3p-changelog-route body {
@@ -4368,6 +4373,7 @@ html.h3p-apps-index-route .vp-doc > h1:first-child {
 .h3p-apps-index-route .apps-release-item.history .tag { color: #88a94b; border-color: rgba(113, 141, 54, 0.5); }
 .h3p-apps-index-route .apps-release-item.lingua .tag { color: #cc6c9e; border-color: rgba(182, 78, 132, 0.5); }
 .h3p-apps-index-route .apps-release-item.morphia .tag { color: #e0456a; border-color: rgba(224, 69, 106, 0.5); }
+.h3p-apps-index-route .apps-release-item.votum .tag { color: #6b76e8; border-color: rgba(79, 91, 213, 0.5); }
 
 .h3p-apps-index-route .apps-carousel {
   margin-top: 18px;
@@ -4460,6 +4466,7 @@ html.h3p-apps-index-route .vp-doc > h1:first-child {
 .h3p-apps-index-route .app-card-history { --app-card-accent: #718d36; }
 .h3p-apps-index-route .app-card-lingua { --app-card-accent: #b64e84; }
 .h3p-apps-index-route .app-card-morphia { --app-card-accent: #e0456a; }
+.h3p-apps-index-route .app-card-votum { --app-card-accent: #4f5bd5; }
 
 .h3p-apps-index-route .app-card:hover,
 .h3p-apps-index-route .app-card:focus-within {
