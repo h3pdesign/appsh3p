@@ -18,6 +18,7 @@
 <div class="apps-whats-new" aria-label="Latest updates">
   <div class="apps-whats-new-title">What's new</div>
   <div class="apps-whats-new-items">
+    <span class="apps-whats-new-item is-votum">Dec 16, 2026: Votum 1.0.0 First release, submitted to App Review together with four in-app purchases (Theme Pack and three sponsor tips). The public beta is open on TestFlight.</span>
     <span class="apps-whats-new-item is-neon-vision-editor">Dec 15, 2026: Neon Vision Editor 2.4.3 On the Mac, File > Reopen Closed Tab (Shift-Command-T) brings back the files you closed, most recent first.</span>
   </div>
 </div>
