@@ -30,6 +30,7 @@
       <a class="gs-app-item" href="/apps/metric-data/overview"><img src="/icons/metric-data.png?v=20260430-1" alt="" /><span><strong>Metrics Data</strong><small>AdSense and GA4 reporting</small></span><b>App Store</b></a>
       <a class="gs-app-item" href="/apps/lingua-latina/overview"><img src="/icons/lingua-latina.png?v=20260430-1" alt="" /><span><strong>Lingua Latina</strong><small>Latin dictionary, grammar, and study</small></span><b>App Store</b></a>
       <a class="gs-app-item" href="/apps/morphia/overview"><img src="/icons/morphia.png?v=20261114-1" alt="" /><span><strong>Morphia</strong><small>Generative art inspired by biology</small></span><b>App Store</b></a>
+      <a class="gs-app-item" href="/apps/votum/overview"><img src="/icons/votum.png?v=20261216-1" alt="" /><span><strong>Votum</strong><small>Polls, seats, and coalitions</small></span><b>TestFlight · Web</b></a>
       <a class="gs-app-item" href="/apps/vistral/overview"><img src="/icons/vistral.png?v=20260430-1" alt="" /><span><strong>Vistral</strong><small>Personal data dashboards</small></span><b>App Store</b></a>
       <a class="gs-app-item" href="/apps/history-vision/overview"><img src="/icons/history-vision.png?v=20260914-2" alt="" /><span><strong>History Vision</strong><small>Source-aware history and timelines</small></span><b>App Store</b></a>
       <a class="gs-app-item" href="/apps/broadside/overview"><img src="/icons/broadside.png?v=20261126-1" alt="" /><span><strong>Broadside</strong><small>Your feeds as a daily front page</small></span><b>App Store</b></a>
