@@ -16,9 +16,9 @@ On each legislative procedure (Inland › Gesetzgebung Bundestag or Gesetzgebung
 
 - Your vote is saved in the app's public CloudKit database at Apple (container iCloud.com.h3p.VotumApp). The record contains the procedure, your choice and the parliament. CloudKit adds an app-specific creator reference and timestamps.
 - So that each person can vote only once per procedure, the record name is a one-way hash derived from the app-specific iCloud identifier and the legislative procedure. Votum does not receive your name or email address from iCloud sign-in. The vote is pseudonymous, not anonymous.
-- Votum displays vote results as totals.
+- Votum displays aggregate totals for each legislative procedure rather than individual votes. An authorized automated tally service processes individual votes to calculate those totals. The published counts do not include voter identifiers.
 - Votes are not used for tracking or advertising and are not shared with third parties. Apple's privacy policy applies to iCloud.
-- Your own vote is also remembered on the device so the result is shown right away. To have a vote deleted, contact us via Support and Feedback.
+- Your own vote is also remembered on the device so it can be shown right away. To withdraw it, use “Stimme zurücknehmen” (Withdraw vote) where the control is available, or contact Support and Feedback for help. Updated totals are published separately and may take until a later tally run to appear.
 
 ## Poll Data Downloads
 
