@@ -18,19 +18,20 @@
 <div class="apps-whats-new" aria-label="Latest updates">
   <div class="apps-whats-new-title">What's new</div>
   <div class="apps-whats-new-items">
+    <span class="apps-whats-new-item is-neon-vision-editor">Dec 17, 2026: Neon Vision Editor 2.5.1 Improves Markdown preview with nested lists, footnotes, GitHub alerts and links to headings and local files.</span>
+    <span class="apps-whats-new-item is-broadside">Dec 16, 2026: Broadside 1.5.0 Adds custom mastheads, NewsBlur sync and simpler setup for BazQux, hosted Miniflux and FreshRSS on iPhone.</span>
     <span class="apps-whats-new-item is-votum">Dec 16, 2026: Votum 1.0.0 First release on the App Store, together with four in-app purchases (Theme Pack and three sponsor tips).</span>
-    <span class="apps-whats-new-item is-neon-vision-editor">Dec 15, 2026: Neon Vision Editor 2.4.3 On the Mac, File > Reopen Closed Tab (Shift-Command-T) brings back the files you closed, most recent first.</span>
   </div>
 </div>
 
 <div class="apps-release-timeline" aria-label="Latest app version and update dates">
   <div class="apps-release-group">
   <div class="apps-release-heading"><span>App</span><span>Version</span><span>Updated</span></div>
-  <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.4.3</span><span class="date">2026-12-15</span></div>
+  <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.5.1 (GitHub)</span><span class="date">2026-12-17</span></div>
   <div class="apps-release-item gitbird"><span class="name">GitBird</span><span class="tag">2.1.10</span><span class="date">2026-10-25</span></div>
   <div class="apps-release-item liquid"><span class="name">Liquid Record</span><span class="tag">1.5.1</span><span class="date">2026-12-03</span></div>
   <div class="apps-release-item metric"><span class="name">Metrics Data</span><span class="tag">1.1.5</span><span class="date">2026-11-25</span></div>
-  <div class="apps-release-item broadside"><span class="name">Broadside</span><span class="tag">1.1.0</span><span class="date">2026-12-06</span></div>
+  <div class="apps-release-item broadside"><span class="name">Broadside</span><span class="tag">1.5.0 (iPhone)</span><span class="date">2026-12-16</span></div>
   </div>
   <div class="apps-release-group">
   <div class="apps-release-heading"><span>App</span><span>Version</span><span>Updated</span></div>
@@ -219,7 +220,7 @@
   <article class="app-card app-card-broadside" data-changelog="/apps/broadside/changelog" data-status="public" data-platforms="macos,ipados,ios" data-use-cases="reading,research">
     <img loading="lazy" decoding="async" src="/icons/broadside.png?v=20261126-1" alt="Broadside icon" class="app-icon" />
     <div class="app-card-content">
-      <h3 class="app-title-row"><a class="app-title-link" href="/apps/broadside/overview">Broadside</a><span class="app-status app-status-release">App Store release</span></h3>
+      <h3 class="app-title-row"><a class="app-title-link" href="/apps/broadside/overview">Broadside</a><span class="app-status app-status-release">US App Store: iPhone 1.5.0 / Mac 1.4.0</span></h3>
       <div class="app-card-meta-row">
         <div class="app-platform-pills">
           <span>macOS</span><span>iPadOS</span><span>iOS</span>

@@ -81,11 +81,11 @@ const topSwitcherLinks = [
 ]
 
 const appUpdatedBySlug: Record<string, string> = {
-  'neon-vision-editor': 'December 15, 2026',
+  'neon-vision-editor': 'December 17, 2026',
   'gitbird': 'October 25, 2026',
   'liquid-record': 'November 13, 2026',
   'metric-data': 'November 14, 2026',
-  'broadside': 'February 13, 2026',
+  'broadside': 'December 17, 2026',
   'release-assistant': 'May 6, 2026',
   'image-sorter': 'November 24, 2026',
   'vistral': 'December 17, 2026',

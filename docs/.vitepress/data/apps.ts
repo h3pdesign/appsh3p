@@ -27,7 +27,7 @@ export const appCatalog: AppCatalogEntry[] = [
   {
     slug: 'neon-vision-editor', name: 'Neon Vision Editor', category: 'Native text, Markdown, and code editor',
     description: 'A focused editor for real files across Apple platforms.', icon: '/icons/neon-vision-editor.png?v=20260401-2',
-    status: 'public', statusLabel: 'GitHub release · App Store available', version: '2.4.3', releaseDate: '2026-12-15', platforms: ['macOS', 'iPadOS', 'iOS', 'visionOS'],
+    status: 'public', statusLabel: 'GitHub release · App Store available', version: '2.5.1', releaseDate: '2026-12-17', platforms: ['macOS', 'iPadOS', 'iOS', 'visionOS'],
     useCases: ['coding', 'markdown', 'ai'], overview: '/apps/neon-vision-editor/overview', installation: '/apps/neon-vision-editor/installation', changelog: '/apps/neon-vision-editor/changelog', privacy: '/policies/ai-and-data',
     installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/neon-vision-editor/id6758950965', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Neon-Vision-Editor/', githubUrl: 'https://github.com/h3pdesign/Neon-Vision-Editor/releases', privacySummary: 'Local-first editing; AI data handling is documented and user-controlled.'
   },
@@ -55,7 +55,7 @@ export const appCatalog: AppCatalogEntry[] = [
   {
     slug: 'broadside', name: 'Broadside', category: 'Reading and news library',
     description: 'A newspaper-style reader that sets your RSS/Atom feeds, Feedly and X timeline into a daily front page.', icon: '/icons/broadside.png?v=20261126-1',
-    status: 'public', statusLabel: 'App Store release', version: '1.1.0', releaseDate: '2026-12-06', platforms: ['macOS', 'iPadOS', 'iOS'],
+    status: 'public', statusLabel: 'App Store · iPhone 1.5.0 / Mac 1.4.0 (US)', version: '1.5.0', releaseDate: '2026-12-16', platforms: ['macOS', 'iPadOS', 'iOS'],
     useCases: ['reading', 'research'], overview: '/apps/broadside/overview', installation: '/apps/broadside/installation', changelog: '/apps/broadside/changelog', privacy: '/apps/broadside/privacy-policy',
     installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/broadside-newspaper/id6839681018', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Broadside-Public/', privacySummary: 'No data collected; feeds, Feedly and X are fetched directly from the device and tokens stay in the Keychain.'
   },

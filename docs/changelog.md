@@ -11,6 +11,18 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 ## December 2026
 
+### Neon Vision Editor 2.5.1 - December 17, 2026 (GitHub macOS download)
+
+- Improves Markdown preview with nested lists, footnotes, GitHub alerts and links to headings and local files.
+
+[Full release notes](/apps/neon-vision-editor/changelog) · [GitHub release](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.5.1) · [App Store](https://apps.apple.com/de/app/neon-vision-editor/id6758950965)
+
+### Broadside 1.5.0 - December 16, 2026 (iPhone App Store)
+
+- Adds custom mastheads, NewsBlur sync and simpler setup for BazQux, hosted Miniflux and FreshRSS on iPhone. The US Mac App Store listing showed 1.4.0 at the December 17 check.
+
+[Full release notes](/apps/broadside/changelog) · [iPhone App Store](https://apps.apple.com/us/app/broadside-newspaper/id6839681018) · [Mac App Store](https://apps.apple.com/us/app/broadside-newspaper/id6839681018?platform=mac)
+
 ### Votum 1.0.0 - December 16, 2026 (App Store release)
 
 - First release of Votum, now on the App Store: weighted poll trends for the Bundestag, all 16 Länder, and Europe, with seats, coalitions, forecasts, analyses, legislative tracking with optional voting via iCloud, widgets, and an Apple Watch app. A web version is available too.

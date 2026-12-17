@@ -38,8 +38,9 @@ head:
       <a href="/changelog">View changelog <span>↗</span></a>
     </div>
     <div class="h3p-home-update-list">
+      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-17">Dec 17, 2026</time><span><strong>Neon Vision Editor 2.5.1</strong> Improves Markdown preview with nested lists, footnotes, GitHub alerts and links to headings and local files.</span><b>↗</b></a>
+      <a href="/apps/broadside/changelog"><time datetime="2026-12-16">Dec 16, 2026</time><span><strong>Broadside 1.5.0</strong> Adds custom mastheads, NewsBlur sync and simpler setup for BazQux, hosted Miniflux and FreshRSS on iPhone.</span><b>↗</b></a>
       <a href="/apps/votum/changelog"><time datetime="2026-12-16">Dec 16, 2026</time><span><strong>Votum 1.0.0</strong> First release on the App Store, together with four in-app purchases (Theme Pack and three sponsor tips).</span><b>↗</b></a>
-      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-15">Dec 15, 2026</time><span><strong>Neon Vision Editor 2.4.3</strong> On the Mac, File > Reopen Closed Tab (Shift-Command-T) brings back the files you closed, most recent first.</span><b>↗</b></a>
     </div>
   </section>
 

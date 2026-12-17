@@ -8,11 +8,19 @@ head:
       content: https://apps-h3p.com/media/neon/neon-v1.4-hero.webp
 ---
 
-Distribution: [App Store 2.3.2](https://apps.apple.com/app/neon-vision-editor/id6758950965) · [GitHub Releases](https://github.com/h3pdesign/Neon-Vision-Editor/releases). Releases may differ by channel.
+Distribution: [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965) · [GitHub Releases](https://github.com/h3pdesign/Neon-Vision-Editor/releases). Releases may differ by channel.
 
 # Neon Vision Editor Changelog
 
-_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 15, 2026._
+_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 17, 2026._
+
+## v2.5.1 (published December 17, 2026)
+
+Release link: [GitHub Release v2.5.1](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.5.1) (direct macOS download). The [German iPhone App Store listing](https://apps.apple.com/de/app/neon-vision-editor/id6758950965) showed 2.5.0 on December 17.
+
+- Improves Markdown preview with nested lists, footnotes, GitHub alerts and links to headings and local files.
+- Check tasks from the preview, paste images into saved Markdown documents, and format Markdown tables with keyboard navigation on Mac.
+- See the linked release for the full list and download assets.
 
 ## v2.4.3 (published December 15, 2026)
 
