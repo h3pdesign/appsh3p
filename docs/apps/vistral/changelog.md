@@ -1,10 +1,34 @@
 # Vistral Changelog
 
+## 1.4.0 (App Store, December 14, 2026)
+
+- Charts in the Archive, Midnight, Atlas and Imperial themes blend each metric's color into a theme gradient. Parchment and Verdigris keep solid colors.
+- Increased Contrast and Vistral's High Contrast setting switch charts back to solid colors.
+- Easier-to-read subscription screen in dark mode.
+
+[View on the App Store](https://apps.apple.com/app/vistral/id6759879882)
+
+## 1.3.0 (December 2026)
+
+- Optional 7-day average in detail charts, shown only where at least four of seven days were recorded.
+- Labels for the highest and lowest values, and a median line in distributions.
+- VoiceOver chart summaries include the 7-day average.
+
+## 1.2.1 (December 2026)
+
+- Sleep notifications no longer report missing data as 0.0 hours.
+- Digest notifications focus on the relevant observation, no longer repeat old summaries, and have German titles.
+
 ## 1.2.0 (App Store, November 25, 2026)
 
 - Makes neighboring charts easier to tell apart and improves German localization, including on Apple Watch.
 
 [View on the App Store](https://apps.apple.com/app/vistral/id6759879882)
+
+## 1.1.0 (November 2026)
+
+- Subscription Watch lists each detected recurring charge and marks charges without a payment for over 45 days.
+- Bank CSV files with extra separators or empty trailing fields import correctly, and more formats for negative amounts are recognized.
 
 ## 1.0 (App Store, November 10, 2026)
 

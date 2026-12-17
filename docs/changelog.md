@@ -17,6 +17,12 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 [Votum documentation](/apps/votum/overview) · [Release notes](/apps/votum/changelog) · [App Store](https://apps.apple.com/app/votum-politik-umfragen/id6847513547) · [Web version](https://h3pdesign.github.io/votum-data/app/)
 
+### Vistral 1.4.0 - December 14, 2026 (App Store)
+
+- Adds theme gradients to charts and improves the subscription screen in dark mode. Version 1.3.0 added the 7-day average and high, low and median labels.
+
+[Full release notes](/apps/vistral/changelog) · [App Store](https://apps.apple.com/app/vistral/id6759879882) · [Website](https://h3pdesign.github.io/Vistral-Public/)
+
 ### Neon Vision Editor 2.3.2 - December 7, 2026 (App Store)
 
 - Improves tab focus and clipboard handling on Mac and distinguishes CSV more reliably.

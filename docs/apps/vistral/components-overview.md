@@ -9,7 +9,7 @@ Core structure inferred from project configuration and requirements:
 
 ## Data + Insight Flow
 
-1. Import user data exports.
+1. Import CSV or XML files, or read Apple Health and the calendar after permission.
 2. Normalize and store local records.
 3. Compute derived metrics and correlations.
 4. Render dashboard cards with source-aware context.

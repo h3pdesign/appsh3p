@@ -88,7 +88,7 @@ const appUpdatedBySlug: Record<string, string> = {
   'broadside': 'February 13, 2026',
   'release-assistant': 'May 6, 2026',
   'image-sorter': 'November 24, 2026',
-  'vistral': 'November 10, 2026',
+  'vistral': 'December 17, 2026',
   'history-vision': 'October 27, 2026',
   'lingua-latina': 'November 9, 2026',
   'morphia': 'November 14, 2026',

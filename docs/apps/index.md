@@ -36,7 +36,7 @@
   <div class="apps-release-heading"><span>App</span><span>Version</span><span>Updated</span></div>
   <div class="apps-release-item release"><span class="name">Release Assistant</span><span class="tag">0.2.0</span><span class="date">2026-05-06</span></div>
   <div class="apps-release-item sorter"><span class="name">Image Sorter</span><span class="tag">1.1</span><span class="date">2026-12-05</span></div>
-  <div class="apps-release-item vistral"><span class="name">Vistral</span><span class="tag">1.2.0</span><span class="date">2026-11-25</span></div>
+  <div class="apps-release-item vistral"><span class="name">Vistral</span><span class="tag">1.4.0</span><span class="date">2026-12-14</span></div>
   <div class="apps-release-item history"><span class="name">History Vision</span><span class="tag">1.1</span><span class="date">2026-12-03</span></div>
   <div class="apps-release-item lingua"><span class="name">Lingua Latina</span><span class="tag">1.8.6</span><span class="date">2026-12-07</span></div>
   <div class="apps-release-item morphia"><span class="name">Morphia</span><span class="tag">1.4.0</span><span class="date">2026-11-25</span></div>
@@ -258,24 +258,24 @@
     </div>
   </article>
 
-  <article class="app-card app-card-vistral" data-changelog="/apps/vistral/changelog" data-status="public" data-platforms="macos,ipados,ios,tvos,watchos,visionos" data-use-cases="analytics,visual,insights">
+  <article class="app-card app-card-vistral" data-changelog="/apps/vistral/changelog" data-status="public" data-platforms="ipados,ios,watchos" data-use-cases="analytics,visual,insights">
     <img loading="lazy" decoding="async" src="/icons/vistral.png?v=20260430-1" alt="Vistral icon" class="app-icon" />
     <div class="app-card-content">
       <h3 class="app-title-row"><a class="app-title-link" href="/apps/vistral/overview">Vistral</a><span class="app-status app-status-release">App Store release</span></h3>
       <div class="app-card-meta-row">
         <div class="app-platform-pills">
-          <span>macOS</span><span>iPadOS</span><span>iOS</span><span>tvOS</span><span>watchOS</span><span>visionOS</span>
+          <span>iPadOS</span><span>iOS</span><span>watchOS</span>
         </div>
         <div class="app-meta-right">
           <span class="app-doc-state app-doc-state-active">Docs: Active</span>
           <span class="app-updated-badge">updated recently</span>
         </div>
       </div>
-      <p>Personal data visualization app with local-first analytics dashboards and explainable insight blocks.</p>
+      <p>Spending, sleep, steps, screen time, calendar, books and travel as clear, explainable charts, worked out on your device.</p>
       <div class="app-actions-row">
         <a class="chip chip-link" href="/apps/vistral/changelog">Release notes</a>
-        <span class="chip chip-live">App Store: public listing</span>
         <a class="chip chip-link" href="https://apps.apple.com/app/vistral/id6759879882" target="_blank" rel="noreferrer">App Store</a>
+        <a class="chip chip-link" href="https://h3pdesign.github.io/Vistral-Public/" target="_blank" rel="noreferrer">Website</a>
       </div>
     </div>
   </article>
@@ -487,6 +487,7 @@
       <a href="/apps/vistral/changelog">Changelog</a>
       <a href="/apps/vistral/known-issues">Known Issues</a>
       <a href="/apps/vistral/faq">FAQ</a>
+      <a href="/apps/vistral/support">Support</a>
     </div>
   </section>
   <section>

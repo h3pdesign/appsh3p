@@ -76,9 +76,9 @@ export const appCatalog: AppCatalogEntry[] = [
   {
     slug: 'vistral', name: 'Vistral', category: 'Personal data visualization',
     description: 'Private, explainable dashboards for the data you choose to explore.', icon: '/icons/vistral.png?v=20260430-1',
-    status: 'public', statusLabel: 'App Store release', version: '1.2.0', releaseDate: '2026-11-25', platforms: ['macOS', 'iPadOS', 'iOS', 'tvOS', 'watchOS', 'visionOS'],
+    status: 'public', statusLabel: 'App Store release', version: '1.4.0', releaseDate: '2026-12-14', platforms: ['iOS', 'iPadOS', 'watchOS'],
     useCases: ['analytics', 'visual', 'insights'], overview: '/apps/vistral/overview', installation: '/apps/vistral/installation', changelog: '/apps/vistral/changelog', privacy: '/policies/privacy-policy',
-    installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/vistral/id6759879882', privacySummary: 'Local-first analytics for data the user chooses to explore.'
+    installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/vistral/id6759879882', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Vistral-Public/', privacySummary: 'No account or ad tracking; raw data stays on the device, and only lightweight settings sync through iCloud.'
   },
   {
     slug: 'history-vision', name: 'History Vision', category: 'History and timelines',
