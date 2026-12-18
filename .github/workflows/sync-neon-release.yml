@@ -71,6 +71,9 @@ jobs:
         run: npm run docs:sync-whats-new
 
       - name: Commit and push if changed
+        # Committed through the GitHub API so GitHub signs it: main requires signed commits.
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git add docs/index.md docs/apps/index.md docs/apps/compare.md docs/.vitepress/data/apps.ts docs/.vitepress/theme/Layout.vue docs/apps/neon-vision-editor/overview.md docs/apps/neon-vision-editor/changelog.md docs/apps/metric-data/overview.md docs/apps/metric-data/changelog.md docs/apps/release-assistant/overview.md docs/apps/release-assistant/changelog.md
 
@@ -79,10 +82,7 @@ jobs:
             exit 0
           fi
 
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Sync app release version references"
-          git push
+          python3 .github/scripts/commit_via_api.py "Sync app release version references"
 
   sync-scheduled:
     if: github.event_name == 'schedule'
@@ -107,6 +107,9 @@ jobs:
           npm run docs:sync-whats-new
 
       - name: Commit and push if changed
+        # Committed through the GitHub API so GitHub signs it: main requires signed commits.
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git add docs/index.md docs/apps/index.md docs/apps/compare.md docs/.vitepress/data/apps.ts docs/.vitepress/theme/Layout.vue docs/apps/neon-vision-editor/overview.md docs/apps/neon-vision-editor/changelog.md docs/apps/metric-data/overview.md docs/apps/metric-data/changelog.md docs/apps/release-assistant/overview.md docs/apps/release-assistant/changelog.md
 
@@ -115,7 +118,4 @@ jobs:
             exit 0
           fi
 
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Sync app release version references"
-          git push
+          python3 .github/scripts/commit_via_api.py "Sync app release version references"
