@@ -16,11 +16,18 @@ _Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/N
 
 ## v2.5.1 (published December 17, 2026)
 
-Release link: [GitHub Release v2.5.1](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.5.1) (direct macOS download). The [German iPhone App Store listing](https://apps.apple.com/de/app/neon-vision-editor/id6758950965) showed 2.5.0 on December 17.
+Release link: [GitHub Release v2.5.1](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.5.1)
 
-- Improves Markdown preview with nested lists, footnotes, GitHub alerts and links to headings and local files.
-- Check tasks from the preview, paste images into saved Markdown documents, and format Markdown tables with keyboard navigation on Mac.
-- See the linked release for the full list and download assets.
+- The Markdown preview uses Apple's swift-markdown parser, so nested lists, quotes and code render like on GitHub.
+- The Markdown preview renders footnotes, GitHub alerts such as Note and Warning, and YAML front matter.
+- Links in the Markdown preview work: #heading links scroll, and links to local Markdown files open in a tab.
+- Check a task by clicking its box in the Markdown preview, or with Shift-Command-X in the editor.
+- Paste or drop an image into a saved Markdown document to store it in an assets folder and insert its link.
+- Markdown > Format Table aligns a table's columns, and on the Mac, Tab and Shift-Tab move between its cells.
+- Export the Markdown preview as an HTML file, on the Mac and on iPhone and iPad.
+- Pasting a URL over selected text in Markdown creates a link.
+- Selecting text in a Markdown document shows its word count and reading time in the status bar.
+- Quick Look for Markdown shows code blocks, nested and task lists, quotes, tables and front matter instead of plain paragraphs.
 
 ## v2.4.3 (published December 15, 2026)
 
@@ -107,7 +114,6 @@ Release link: [GitHub Release v2.3.4](https://github.com/h3pdesign/Neon-Vision-E
 - No migration required. Existing documents and preferences are preserved.
 - Development version 2.3.4 (build 1194).
 - The localization audit covers both optional and standard welcome-tour pages.
-
 ## v2.3.2 (published December 6, 2026)
 
 Release link: [GitHub Release v2.3.2](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.3.2)

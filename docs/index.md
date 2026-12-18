@@ -38,9 +38,10 @@ head:
       <a href="/changelog">View changelog <span>↗</span></a>
     </div>
     <div class="h3p-home-update-list">
-      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-17">Dec 17, 2026</time><span><strong>Neon Vision Editor 2.5.1</strong> Improves Markdown preview with nested lists, footnotes, GitHub alerts and links to headings and local files.</span><b>↗</b></a>
+      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-17">Dec 17, 2026</time><span><strong>Neon Vision Editor 2.5.1</strong> The Markdown preview uses Apple's swift-markdown parser, so nested lists, quotes and code render like on GitHub.</span><b>↗</b></a>
       <a href="/apps/broadside/changelog"><time datetime="2026-12-16">Dec 16, 2026</time><span><strong>Broadside 1.5.0</strong> Adds custom mastheads, NewsBlur sync and simpler setup for BazQux, hosted Miniflux and FreshRSS on iPhone.</span><b>↗</b></a>
       <a href="/apps/votum/changelog"><time datetime="2026-12-16">Dec 16, 2026</time><span><strong>Votum 1.0.0</strong> First release on the App Store, together with four in-app purchases (Theme Pack and three sponsor tips).</span><b>↗</b></a>
+      <a href="/apps/vistral/changelog"><time datetime="2026-12-14">Dec 14, 2026</time><span><strong>Vistral 1.4.0</strong> Charts in the Archive, Midnight, Atlas and Imperial themes blend each metric's color into a theme gradient. Parchment and Verdigris keep solid colors.</span><b>↗</b></a>
     </div>
   </section>
 
