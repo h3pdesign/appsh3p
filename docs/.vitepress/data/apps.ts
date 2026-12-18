@@ -53,6 +53,13 @@ export const appCatalog: AppCatalogEntry[] = [
     installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/metrics-data/id6758959570', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Metrics-Data-Public/', privacySummary: 'Google account data is user-authorized; App Store privacy lists Data Not Collected.'
   },
   {
+    slug: 'prismwake', name: 'Prismwake', category: 'App Store analytics',
+    description: 'Compare downloads, sales, proceeds and subscriber activity across your App Store portfolio.', icon: '/icons/prismwake.png',
+    status: 'internal', statusLabel: 'In development', version: '1.0.0', releaseDate: '', platforms: ['macOS', 'iPadOS', 'iOS'],
+    useCases: ['analytics', 'reporting', 'developer'], overview: '/apps/prismwake/overview', installation: '/apps/prismwake/installation', changelog: '/apps/prismwake/changelog', privacy: '/apps/prismwake/privacy-policy',
+    installLabel: 'Preview guide', installUrl: '/apps/prismwake/installation', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Prismwake-Public/', privacySummary: 'On-device analysis with direct Apple requests and optional private iCloud sharing.'
+  },
+  {
     slug: 'broadside', name: 'Broadside', category: 'Reading and news library',
     description: 'A newspaper-style reader that sets your RSS/Atom feeds, Feedly and X timeline into a daily front page.', icon: '/icons/broadside.png?v=20261126-1',
     status: 'public', statusLabel: 'App Store · iPhone 1.5.0 / Mac 1.4.0 (US)', version: '1.5.0', releaseDate: '2026-12-16', platforms: ['macOS', 'iPadOS', 'iOS'],

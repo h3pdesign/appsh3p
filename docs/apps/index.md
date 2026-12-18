@@ -218,6 +218,27 @@
     </div>
   </article>
 
+  <article class="app-card app-card-prismwake" data-changelog="/apps/prismwake/changelog" data-status="internal" data-platforms="macos,ipados,ios" data-use-cases="analytics,reporting,developer">
+    <img loading="lazy" decoding="async" src="/icons/prismwake.png" alt="Prismwake icon" class="app-icon" />
+    <div class="app-card-content">
+      <h3 class="app-title-row"><a class="app-title-link" href="/apps/prismwake/overview">Prismwake</a><span class="app-status app-status-alpha">In development</span></h3>
+      <div class="app-card-meta-row">
+        <div class="app-platform-pills">
+          <span>macOS</span><span>iPadOS</span><span>iOS</span>
+        </div>
+        <div class="app-meta-right">
+          <span class="app-doc-state app-doc-state-active">Docs: Active</span>
+          <span class="app-updated-badge">updated recently</span>
+        </div>
+      </div>
+      <p>Compare App Store downloads, sales, proceeds and subscription activity. Record a test and track its outcome.</p>
+      <div class="app-actions-row">
+        <a class="chip chip-link" href="/apps/prismwake/changelog">Preview notes</a>
+        <a class="chip chip-link" href="https://h3pdesign.github.io/Prismwake-Public/" target="_blank" rel="noreferrer">Product website</a>
+      </div>
+    </div>
+  </article>
+
   <article class="app-card app-card-broadside" data-changelog="/apps/broadside/changelog" data-status="public" data-platforms="macos,ipados,ios" data-use-cases="reading,research">
     <img loading="lazy" decoding="async" src="/icons/broadside.png?v=20261126-1" alt="Broadside icon" class="app-icon" />
     <div class="app-card-content">
@@ -1019,6 +1040,7 @@
 
 .app-card-neon::before { background: linear-gradient(180deg, #8f4dff, #b682ff); }
 .app-card-metric::before { background: linear-gradient(180deg, #39b66b, #8be5aa); }
+.app-card-prismwake::before { background: linear-gradient(180deg, #41dce3, #937bff); }
 .app-card-broadside::before { background: linear-gradient(180deg, #4f86ff, #93b5ff); }
 .app-card-release::before { background: linear-gradient(180deg, #2dc0ff, #74e0ff); }
 

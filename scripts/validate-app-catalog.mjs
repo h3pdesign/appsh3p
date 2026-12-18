@@ -6,8 +6,8 @@ const slugs = [...source.matchAll(/slug:\s*'([^']+)'/g)].map((match) => match[1]
 const missing = slugs.filter((slug) => !index.includes(`/apps/${slug}/overview`))
 const duplicate = slugs.filter((slug, index) => slugs.indexOf(slug) !== index)
 
-if (slugs.length !== 12 || missing.length || duplicate.length) {
-  console.error('[app-catalog] expected 12 unique catalog entries represented in docs/apps/index.md')
+if (slugs.length !== 13 || missing.length || duplicate.length) {
+  console.error('[app-catalog] expected 13 unique catalog entries represented in docs/apps/index.md')
   if (missing.length) console.error(`[app-catalog] missing: ${missing.join(', ')}`)
   if (duplicate.length) console.error(`[app-catalog] duplicate: ${duplicate.join(', ')}`)
   process.exit(1)
