@@ -78,7 +78,7 @@ export const appCatalog: AppCatalogEntry[] = [
     description: 'A deliberate queue for organizing, naming, and processing images.', icon: '/icons/image-sorter.png?v=20260914-1',
     status: 'public', statusLabel: 'App Store release', version: '1.1', releaseDate: '2026-12-05', platforms: ['macOS'],
     useCases: ['visual', 'workflow'], overview: '/apps/image-sorter/overview', installation: '/apps/image-sorter/installation', changelog: '/apps/image-sorter/changelog', privacy: '/apps/image-sorter-ai/privacy-policy',
-    installLabel: 'Mac App Store', installUrl: 'https://apps.apple.com/app/image-sorter-ai/id6832581913', privacySummary: 'Local-first image organization with optional services documented in the privacy policy.'
+    installLabel: 'Mac App Store', installUrl: 'https://apps.apple.com/app/image-sorter-ai/id6832581913', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Image-Sorter-AI-Public/', privacySummary: 'Local-first image organization with optional services documented in the privacy policy.'
   },
   {
     slug: 'vistral', name: 'Vistral', category: 'Personal data visualization',
