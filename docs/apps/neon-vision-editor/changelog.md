@@ -12,7 +12,35 @@ Distribution: [App Store](https://apps.apple.com/app/neon-vision-editor/id675895
 
 # Neon Vision Editor Changelog
 
-_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 17, 2026._
+_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 18, 2026._
+
+## v2.5.3 (published December 18, 2026)
+
+Release link: [GitHub Release v2.5.3](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.5.3)
+
+- Project cards no longer slow the app down while they prepare previews for a large project, for example at launch.
+- The editor stays responsive while project cards load, even in a project with over 1,500 Markdown files.
+- The project card grid fills in without redrawing the editor window every few moments.
+- Project cards are sorted and grouped into folder sections in the background, not on the main thread.
+- While a large project loads, card list updates come further apart the longer preparation takes, up to 2 seconds.
+- The first project cards still appear right away, and the full list shows as soon as preparation finishes.
+- Preparing project card previews no longer re-sorts the whole card list on the main thread and re-renders the editor window every 150 ms.
+- Development version 2.5.3 (build 1225): project card preparation sorts and groups cards in the background and spaces out list updates (up to every 2 seconds), so a project with over 1,500 Markdown files no longer stalls the window at launch.
+
+## v2.5.2 (published December 18, 2026)
+
+Release link: [GitHub Release v2.5.2](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.5.2)
+
+- On the Mac, Editor > Transform has Convert to Uppercase and Convert to Lowercase, for the selection or the caret line.
+- On the Mac, the end of a document stays reachable after pasting text that wraps over several lines.
+- On the Mac, dictation and input-method text appear at the insertion point, not a line higher behind the text above.
+- On the Mac, MeierScript and run-console scripts in the GitHub build can write to /tmp again.
+- On the Mac, a Markdown Formatting menu in the window toolbar holds the formatting commands for Markdown documents.
+- On the Mac, the floating Markdown formatting bar is off by default; turn it on from the toolbar menu or in Settings.
+- In the App Store build, scripts still write only to the script's folder or another folder opened in the editor; its sandbox doesn't allow `/tmp`.
+- On the Mac, the scroll area grows to every wrapped row instead of stopping a few lines short of the document end (#1269).
+- On the Mac, composed dictation and input-method text are drawn on the caret line over the editor background, so the text after the insertion point no longer shows through (#1268).
+- On the Mac, the floating Markdown formatting bar keeps its full width after expanding instead of showing only Bold and Italic, and the collapsed bar sits at the editor's trailing edge again.
 
 ## v2.5.1 (published December 17, 2026)
 
@@ -88,7 +116,6 @@ Release link: [GitHub Release v2.4.0](https://github.com/h3pdesign/Neon-Vision-E
 - On the Mac, Reveal Current File in Project opens the Files sidebar and scrolls to the selected document.
 - Failed local saves offer a retry. On Mac you can save a separate copy, and on mobile you can open a recovery copy when one exists.
 - The Mac menu bar distinguishes unsaved changes and conflicts from save failures, and shows the save error in the menu.
-
 ## v2.3.5 (published December 8, 2026)
 
 Release link: [GitHub Release v2.3.5](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.3.5)
