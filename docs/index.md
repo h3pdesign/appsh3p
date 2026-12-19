@@ -45,6 +45,17 @@ head:
     </div>
   </section>
 
+  <section class="h3p-home-intro h3p-home-article" aria-labelledby="home-article-title">
+    <div>
+      <p class="h3p-eyebrow">From the journal</p>
+      <h2 id="home-article-title">Native by default, human by design.</h2>
+    </div>
+    <div>
+      <p>A long read about every h3p app in 2026: what each one does, what changed in its latest release, and why it exists.</p>
+      <div class="h3p-home-actions"><a class="h3p-button h3p-button-primary" href="https://h3pdesign.github.io/articles/apps-2026/" target="_blank" rel="noreferrer noopener">Read the article <span>↗</span></a></div>
+    </div>
+  </section>
+
   <section class="h3p-home-intro" aria-labelledby="home-intro-title">
     <div>
       <p class="h3p-eyebrow">A focused software catalogue</p>
