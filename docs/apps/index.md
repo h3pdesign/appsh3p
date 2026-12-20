@@ -18,7 +18,7 @@
 <div class="apps-whats-new" aria-label="Latest updates">
   <div class="apps-whats-new-title">What's new</div>
   <div class="apps-whats-new-items">
-    <span class="apps-whats-new-item is-neon-vision-editor">Dec 18, 2026: Neon Vision Editor 2.5.3 Project cards no longer slow the app down while they prepare previews for a large project, for example at launch.</span>
+    <span class="apps-whats-new-item is-neon-vision-editor">Dec 19, 2026: Neon Vision Editor 2.5.4 Changing one color of a custom theme keeps its background and text colors.</span>
     <span class="apps-whats-new-item is-broadside">Dec 16, 2026: Broadside 1.5.0 Adds custom mastheads, NewsBlur sync and simpler setup for BazQux, hosted Miniflux and FreshRSS on iPhone.</span>
     <span class="apps-whats-new-item is-votum">Dec 16, 2026: Votum 1.0.0 First release on the App Store, together with four in-app purchases (Theme Pack and three sponsor tips).</span>
     <span class="apps-whats-new-item is-vistral">Dec 14, 2026: Vistral 1.4.0 Charts in the Archive, Midnight, Atlas and Imperial themes blend each metric's color into a theme gradient. Parchment and Verdigris keep solid colors.</span>
@@ -28,7 +28,7 @@
 <div class="apps-release-timeline" aria-label="Latest app version and update dates">
   <div class="apps-release-group">
   <div class="apps-release-heading"><span>App</span><span>Version</span><span>Updated</span></div>
-  <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.5.3</span><span class="date">2026-12-18</span></div>
+  <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.5.4</span><span class="date">2026-12-19</span></div>
   <div class="apps-release-item gitbird"><span class="name">GitBird</span><span class="tag">2.1.10</span><span class="date">2026-10-25</span></div>
   <div class="apps-release-item liquid"><span class="name">Liquid Record</span><span class="tag">1.5.1</span><span class="date">2026-12-03</span></div>
   <div class="apps-release-item metric"><span class="name">Metrics Data</span><span class="tag">1.1.5</span><span class="date">2026-11-25</span></div>

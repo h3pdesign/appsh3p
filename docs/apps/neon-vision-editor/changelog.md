@@ -12,7 +12,22 @@ Distribution: [App Store](https://apps.apple.com/app/neon-vision-editor/id675895
 
 # Neon Vision Editor Changelog
 
-_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 18, 2026._
+_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 19, 2026._
+
+## v2.5.4 (published December 19, 2026)
+
+Release link: [GitHub Release v2.5.4](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.5.4)
+
+- Changing one color of a custom theme keeps its background and text colors.
+- Double-click selects the whole word on the Mac, and the text stays in place while you type and delete.
+- Files with one very long line open on iPhone and iPad without crashing the app.
+- Theme settings have a Color Intensity option: Dimmed is the familiar look, Vibrant shows colors at full strength.
+- The Mac editor has the Apple spell checker in Edit > Spelling and Grammar.
+- The system font picker on iPhone and iPad can offer fonts that you installed with other apps.
+- Changing one color of a custom theme no longer turns the background and text into dark mode colors. Each color you pick is saved on its own.
+- Colors you pick yourself appear as picked in the editor, and the color settings show the colors the editor really uses.
+- Double-clicking a word in the Mac editor selects the whole word, also when the pointer moves a little or sits near the edge of the line. Dragging after a double click extends the selection word by word (#1312).
+- The text in the Mac editor stays in place while you type or delete, also in files with long wrapped lines (#1310).
 
 ## v2.5.3 (published December 18, 2026)
 
@@ -101,7 +116,6 @@ Release link: [GitHub Release v2.4.1](https://github.com/h3pdesign/Neon-Vision-E
 - The Mac App Store build now includes the sidebar terminal. Like the run console, it runs inside the App Sandbox: it reaches only folders you opened, its home folder is the app container, and it says so below the command field.
 - On the Mac, Return in an empty terminal command field sends a blank line, so prompts waiting for Return can be answered.
 - On the Mac, pasting a path copied from Terminal inserts the text instead of trying to open it. Copied files from Finder still open as documents.
-
 ## v2.4.0 (published December 9, 2026)
 
 Release link: [GitHub Release v2.4.0](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.4.0)
