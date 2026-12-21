@@ -9,9 +9,9 @@ description: Compare App Store downloads, proceeds and subscriptions across your
 
 Prismwake helps developers understand what changed across their App Store portfolio and decide what to test next. Start with a fictional portfolio or connect your own App Store Connect reports.
 
-**In development for iPhone, iPad and Mac.** Prismwake is not yet available on the App Store.
+**Available on the App Store for iPhone, iPad and Mac.** Prismwake is free to download, with optional Prismwake Plus.
 
-[Interactive product preview](https://h3pdesign.github.io/Prismwake-Public/) · [Setup guide](./installation) · [Support](./support)
+[Download on the App Store](https://apps.apple.com/app/prismwake-app-analytics/id6849141037) · [Product website](https://h3pdesign.github.io/Prismwake-Public/) · [Setup guide](./installation) · [Support](./support)
 
 ## Follow a change from discovery to revenue
 

@@ -11,6 +11,12 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 ## December 2026
 
+### Prismwake 1.0.0 - December 21, 2026 (App Store)
+
+- First release on the App Store. Compare downloads, sales, proceeds and subscriber activity across your App Store portfolio on iPhone, iPad and Mac. Free, with Prismwake Plus as an optional in-app purchase.
+
+[Full release notes](/apps/prismwake/changelog) · [App Store](https://apps.apple.com/app/prismwake-app-analytics/id6849141037)
+
 ### Neon Vision Editor 2.5.1 - December 17, 2026 (GitHub macOS download)
 
 - Improves Markdown preview with nested lists, footnotes, GitHub alerts and links to headings and local files.

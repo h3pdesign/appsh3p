@@ -217,10 +217,10 @@
     </div>
   </article>
 
-  <article class="app-card app-card-prismwake" data-changelog="/apps/prismwake/changelog" data-status="internal" data-platforms="macos,ipados,ios" data-use-cases="analytics,reporting,developer">
+  <article class="app-card app-card-prismwake" data-changelog="/apps/prismwake/changelog" data-status="public" data-platforms="macos,ipados,ios" data-use-cases="analytics,reporting,developer">
     <img loading="lazy" decoding="async" src="/icons/prismwake.png" alt="Prismwake icon" class="app-icon" />
     <div class="app-card-content">
-      <h3 class="app-title-row"><a class="app-title-link" href="/apps/prismwake/overview">Prismwake</a><span class="app-status app-status-alpha">In development</span></h3>
+      <h3 class="app-title-row"><a class="app-title-link" href="/apps/prismwake/overview">Prismwake</a><span class="app-status app-status-release">App Store release</span></h3>
       <div class="app-card-meta-row">
         <div class="app-platform-pills">
           <span>macOS</span><span>iPadOS</span><span>iOS</span>
@@ -232,7 +232,8 @@
       </div>
       <p>Compare App Store downloads, sales, proceeds and subscription activity. Record a test and track its outcome.</p>
       <div class="app-actions-row">
-        <a class="chip chip-link" href="/apps/prismwake/changelog">Preview notes</a>
+        <a class="chip chip-link" href="https://apps.apple.com/app/prismwake-app-analytics/id6849141037" target="_blank" rel="noreferrer">App Store</a>
+        <a class="chip chip-link" href="/apps/prismwake/changelog">Release notes</a>
         <a class="chip chip-link" href="https://h3pdesign.github.io/Prismwake-Public/" target="_blank" rel="noreferrer">Product website</a>
       </div>
     </div>

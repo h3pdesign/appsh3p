@@ -1,10 +1,10 @@
 # Getting started with Prismwake
 
-Prismwake is in development for iOS 17, iPadOS 17 and macOS 14 or later. There is no public App Store download yet.
+Prismwake runs on iOS 17, iPadOS 17 and macOS 14 or later. [Download it free on the App Store](https://apps.apple.com/app/prismwake-app-analytics/id6849141037).
 
-## Explore the preview
+## Explore the demo
 
-Try the [interactive chart](https://h3pdesign.github.io/Prismwake-Public/) in a browser. In a preview build, choose **Explore demo** on the welcome screen for a fictional 90-day portfolio. Live subscriber reports require a connection.
+Try the [interactive chart](https://h3pdesign.github.io/Prismwake-Public/) in a browser. In the app, choose **Explore demo** on the welcome screen for a fictional 90-day portfolio. Live subscriber reports require a connection.
 
 ## Connect a portfolio
 
