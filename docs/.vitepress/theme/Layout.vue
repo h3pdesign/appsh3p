@@ -86,7 +86,7 @@ const appUpdatedBySlug: Record<string, string> = {
   'gitbird': 'October 25, 2026',
   'liquid-record': 'November 13, 2026',
   'metric-data': 'November 14, 2026',
-  'prismwake': 'December 18, 2026',
+  'prismwake': 'December 21, 2026',
   'broadside': 'December 17, 2026',
   'release-assistant': 'May 6, 2026',
   'image-sorter': 'November 24, 2026',

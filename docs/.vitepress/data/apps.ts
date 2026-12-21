@@ -55,9 +55,9 @@ export const appCatalog: AppCatalogEntry[] = [
   {
     slug: 'prismwake', name: 'Prismwake', category: 'App Store analytics',
     description: 'Compare downloads, sales, proceeds and subscriber activity across your App Store portfolio.', icon: '/icons/prismwake.png',
-    status: 'internal', statusLabel: 'In development', version: '1.0.0', releaseDate: '', platforms: ['macOS', 'iPadOS', 'iOS'],
+    status: 'public', statusLabel: 'App Store release', version: '1.0.0', releaseDate: '2026-12-21', platforms: ['macOS', 'iPadOS', 'iOS'],
     useCases: ['analytics', 'reporting', 'developer'], overview: '/apps/prismwake/overview', installation: '/apps/prismwake/installation', changelog: '/apps/prismwake/changelog', privacy: '/apps/prismwake/privacy-policy',
-    installLabel: 'Preview guide', installUrl: '/apps/prismwake/installation', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Prismwake-Public/', privacySummary: 'On-device analysis with direct Apple requests and optional private iCloud sharing.'
+    installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/prismwake-app-analytics/id6849141037', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Prismwake-Public/', privacySummary: 'On-device analysis with direct Apple requests and optional private iCloud sharing.'
   },
   {
     slug: 'broadside', name: 'Broadside', category: 'Reading and news library',
