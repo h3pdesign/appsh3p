@@ -21,7 +21,6 @@
     <span class="apps-whats-new-item is-neon-vision-editor">Dec 19, 2026: Neon Vision Editor 2.5.4 Changing one color of a custom theme keeps its background and text colors.</span>
     <span class="apps-whats-new-item is-broadside">Dec 16, 2026: Broadside 1.5.0 Adds custom mastheads, NewsBlur sync and simpler setup for BazQux, hosted Miniflux and FreshRSS on iPhone.</span>
     <span class="apps-whats-new-item is-votum">Dec 16, 2026: Votum 1.0.0 First release on the App Store, together with four in-app purchases (Theme Pack and three sponsor tips).</span>
-    <span class="apps-whats-new-item is-vistral">Dec 14, 2026: Vistral 1.4.0 Charts in the Archive, Midnight, Atlas and Imperial themes blend each metric's color into a theme gradient. Parchment and Verdigris keep solid colors.</span>
   </div>
 </div>
 
