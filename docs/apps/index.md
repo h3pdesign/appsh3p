@@ -398,6 +398,23 @@
       </div>
     </div>
   </article>
+
+  <article class="app-card app-card-gallarium" data-status="testflight" data-platforms="macos,ipados,ios" data-use-cases="visual,workflow">
+    <img loading="lazy" decoding="async" src="/icons/gallarium.png" alt="Gallarium icon" class="app-icon" />
+    <div class="app-card-content">
+      <h3 class="app-title-row"><a class="app-title-link" href="https://h3pdesign.github.io/gallarium/" target="_blank" rel="noreferrer">Gallarium</a><span class="app-status app-status-alpha">Coming soon · TestFlight</span></h3>
+      <div class="app-card-meta-row">
+        <div class="app-platform-pills">
+          <span>macOS</span><span>iPadOS</span><span>iOS</span>
+        </div>
+      </div>
+      <p>A calm image library in a masonry layout. Apple Intelligence names, categorizes, and tags your images on your device.</p>
+      <div class="app-actions-row">
+        <a class="chip chip-link" href="https://h3pdesign.github.io/gallarium/" target="_blank" rel="noreferrer">Product website</a>
+        <a class="chip chip-link" href="https://testflight.apple.com/join/Hw9WbMkM" target="_blank" rel="noreferrer">TestFlight</a>
+      </div>
+    </div>
+  </article>
 </div>
 
 ## Documentation Map

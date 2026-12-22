@@ -1477,6 +1477,7 @@ onBeforeUnmount(() => {
               <a href="/apps/broadside/overview">Broadside</a>
               <a href="/apps/image-sorter/overview">Image Sorter</a>
               <a href="/apps/votum/overview">Votum</a>
+              <a href="https://h3pdesign.github.io/gallarium/" target="_blank" rel="noreferrer noopener">Gallarium</a>
             </section>
             <section class="h3p-app-site-footer-column">
               <h3>Resources</h3>
