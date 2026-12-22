@@ -4374,6 +4374,7 @@ html.h3p-apps-index-route .vp-doc > h1:first-child {
 .h3p-apps-index-route .apps-release-item.lingua .tag { color: #cc6c9e; border-color: rgba(182, 78, 132, 0.5); }
 .h3p-apps-index-route .apps-release-item.morphia .tag { color: #e0456a; border-color: rgba(224, 69, 106, 0.5); }
 .h3p-apps-index-route .apps-release-item.votum .tag { color: #6b76e8; border-color: rgba(79, 91, 213, 0.5); }
+.h3p-apps-index-route .apps-release-item.prismwake .tag { color: #937bff; border-color: rgba(147, 123, 255, 0.5); }
 
 .h3p-apps-index-route .apps-carousel {
   margin-top: 18px;
@@ -4468,6 +4469,7 @@ html.h3p-apps-index-route .vp-doc > h1:first-child {
 .h3p-apps-index-route .app-card-morphia { --app-card-accent: #e0456a; }
 .h3p-apps-index-route .app-card-votum { --app-card-accent: #4f5bd5; }
 .h3p-apps-index-route .app-card-gallarium { --app-card-accent: #d9698f; }
+.h3p-apps-index-route .app-card-maphistory { --app-card-accent: #339578; }
 
 .h3p-apps-index-route .app-card:hover,
 .h3p-apps-index-route .app-card:focus-within {

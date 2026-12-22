@@ -3,7 +3,7 @@
 <div class="apps-top-row">
   <div class="apps-index-intro-copy">
     <p class="apps-index-eyebrow">App library</p>
-    <p class="apps-intro">Explore eleven focused apps, each with a clear purpose, platform story, and complete documentation path.</p>
+    <p class="apps-intro">Explore fifteen focused apps, each with a clear purpose and platform story.</p>
     <p class="apps-intro-note">Choose an app to see its overview, features, installation guidance, gallery, release history, and support resources.</p>
   </div>
   <div class="apps-avatar-card">
@@ -31,6 +31,7 @@
   <div class="apps-release-item gitbird"><span class="name">GitBird</span><span class="tag">2.1.10</span><span class="date">2026-10-25</span></div>
   <div class="apps-release-item liquid"><span class="name">Liquid Record</span><span class="tag">1.5.1</span><span class="date">2026-12-03</span></div>
   <div class="apps-release-item metric"><span class="name">Metrics Data</span><span class="tag">1.1.5</span><span class="date">2026-11-25</span></div>
+  <div class="apps-release-item prismwake"><span class="name">Prismwake</span><span class="tag">1.0.0</span><span class="date">2026-12-21</span></div>
   <div class="apps-release-item broadside"><span class="name">Broadside</span><span class="tag">1.5.0 (iPhone)</span><span class="date">2026-12-16</span></div>
   </div>
   <div class="apps-release-group">
@@ -97,7 +98,7 @@
   <button type="button" data-app-filter="usecase:reading">Reading</button>
   <button type="button" data-app-filter="usecase:language">Language</button>
 </div>
-<div class="apps-filter-status" aria-live="polite"><span data-app-count>11 apps shown</span><span data-app-empty hidden>No apps match. Try another search or filter.</span><a href="/apps/compare">Compare all apps →</a></div>
+<div class="apps-filter-status" aria-live="polite"><span data-app-count>15 apps shown</span><span data-app-empty hidden>No apps match. Try another search or filter.</span><a href="/apps/compare">Compare all apps →</a></div>
 
 <div class="apps-grid">
   <article class="app-card app-card-neon" data-changelog="/apps/neon-vision-editor/changelog" data-status="public" data-platforms="macos,ipados,ios,visionos" data-use-cases="coding,markdown,ai">
@@ -256,6 +257,7 @@
       <div class="app-actions-row">
         <a class="chip chip-link" href="/apps/broadside/changelog">Release notes</a>
         <a class="chip chip-link" href="https://apps.apple.com/app/broadside-newspaper/id6839681018" target="_blank" rel="noreferrer">App Store</a>
+        <a class="chip chip-link" href="https://h3pdesign.github.io/Broadside-Public/" target="_blank" rel="noreferrer">Website</a>
       </div>
     </div>
   </article>
@@ -277,6 +279,7 @@
       <div class="app-actions-row">
         <a class="chip chip-link" href="/apps/image-sorter/changelog">Release notes</a>
         <a class="chip" href="https://apps.apple.com/app/image-sorter-ai/id6832581913">Mac App Store</a>
+        <a class="chip chip-link" href="https://h3pdesign.github.io/Image-Sorter-AI-Public/" target="_blank" rel="noreferrer">Website</a>
       </div>
     </div>
   </article>
@@ -320,6 +323,7 @@
       <div class="app-actions-row">
         <a class="chip chip-link" href="/apps/history-vision/changelog">Release notes</a>
         <a class="chip chip-link" href="https://apps.apple.com/app/history-vision/id6811299487" target="_blank" rel="noreferrer">App Store</a>
+        <a class="chip chip-link" href="https://h3pdesign.github.io/History-Vision-Public/" target="_blank" rel="noreferrer">Website</a>
       </div>
     </div>
   </article>
@@ -412,6 +416,23 @@
       <div class="app-actions-row">
         <a class="chip chip-link" href="https://h3pdesign.github.io/gallarium/" target="_blank" rel="noreferrer">Product website</a>
         <a class="chip chip-link" href="https://testflight.apple.com/join/Hw9WbMkM" target="_blank" rel="noreferrer">TestFlight</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="app-card app-card-maphistory" data-status="public" data-platforms="web" data-use-cases="history,research,learning">
+    <img loading="lazy" decoding="async" src="/icons/maphistory.png" alt="MapHistory icon" class="app-icon" />
+    <div class="app-card-content">
+      <h3 class="app-title-row"><a class="app-title-link" href="https://h3pdesign.github.io/MapHistory/" target="_blank" rel="noreferrer">MapHistory</a><span class="app-status app-status-release">Live on the web</span></h3>
+      <div class="app-card-meta-row">
+        <div class="app-platform-pills">
+          <span>Web</span>
+        </div>
+      </div>
+      <p>Historic maps draped over 3D terrain in Aarhus, Bryrup and Rügen, 90 expeditions on a globe, and the battle of Waterloo in 18 phases.</p>
+      <div class="app-actions-row">
+        <a class="chip chip-link" href="https://h3pdesign.github.io/MapHistory/" target="_blank" rel="noreferrer">Product website</a>
+        <a class="chip chip-link" href="https://github.com/h3pdesign/MapHistory" target="_blank" rel="noreferrer">GitHub</a>
       </div>
     </div>
   </article>

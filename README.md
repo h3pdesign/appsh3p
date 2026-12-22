@@ -45,7 +45,7 @@ It provides:
 - app-specific icons, media, screenshots, and release-linked content
 - shared navigation, app-page styling, and footer across the documentation
 
-The catalogue covers twelve apps: Neon Vision Editor, GitBird, Liquid Record, Metrics Data, Broadside, Release Assistant, Image Sorter, Vistral, History Vision, Lingua Latina, Morphia, and Votum. Availability and platform support are documented per app.
+The catalogue covers fifteen apps: Neon Vision Editor, GitBird, Liquid Record, Metrics Data, Broadside, Release Assistant, Image Sorter, Vistral, History Vision, Lingua Latina, Morphia, Votum, Prismwake, Gallarium, and MapHistory. Availability and platform support are documented per app.
 
 ### Politics & Conflict Monitor
 
