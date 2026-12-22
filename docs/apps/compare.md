@@ -24,6 +24,8 @@ Use this view when you know the job you want to do but not which app is the best
 | [Lingua Latina](/apps/lingua-latina/overview) | Latin dictionary, grammar, and study | iOS · iPadOS | App Store release · 1.8.6 (2026-12-07) | [App Store](https://apps.apple.com/app/lingua-latina/id6767503541) · [Product website](https://h3pdesign.github.io/Lingua-Latina-Public/) · [Release notes](/apps/lingua-latina/changelog) | [App policy](/apps/lingua-latina/privacy-policy) |
 | [Morphia](/apps/morphia/overview) | Generative art driven by biology simulations, with games | iOS · iPadOS · watchOS | App Store release · 1.4.0 (2026-11-25) | [App Store](https://apps.apple.com/app/morphia-living-art/id6833573410) · [Product website](https://h3pdesign.github.io/Morphia-Public/) · [Release notes](/apps/morphia/changelog) | [App policy](/apps/morphia/privacy-policy) |
 | [Votum](/apps/votum/overview) | Polls, seats, coalitions, and forecasts for Germany and Europe | iOS · iPadOS · watchOS · Web | App Store release · 1.0.0 (2026-12-16) | [App Store](https://apps.apple.com/app/votum-politik-umfragen/id6847513547) · [Web version](https://h3pdesign.github.io/votum-data/app/) · [Release notes](/apps/votum/changelog) | [App policy](/apps/votum/privacy-policy) |
+| [Gallarium](https://h3pdesign.github.io/gallarium/) | Browsing and organizing an image library | macOS · iPadOS · iOS | Coming soon · TestFlight | [Product website](https://h3pdesign.github.io/gallarium/) · [TestFlight](https://testflight.apple.com/join/Hw9WbMkM) | [App policy](https://h3pdesign.github.io/gallarium/privacy.html) |
+| [MapHistory](https://h3pdesign.github.io/MapHistory/) | Historic maps, expeditions, and battlefields in 3D | Web | Live on the web | [Product website](https://h3pdesign.github.io/MapHistory/) · [GitHub](https://github.com/h3pdesign/MapHistory) | [App policy](https://h3pdesign.github.io/MapHistory/privacy.html) |
 
 ## Choose by use case
 
@@ -36,6 +38,8 @@ Use this view when you know the job you want to do but not which app is the best
 - **Language study:** [Lingua Latina](/apps/lingua-latina/overview)
 - **Generative art and biology:** [Morphia](/apps/morphia/overview)
 - **Polls and elections:** [Votum](/apps/votum/overview)
+- **Image libraries:** [Gallarium](https://h3pdesign.github.io/gallarium/)
+- **Historic maps:** [MapHistory](https://h3pdesign.github.io/MapHistory/)
 
 <style>
 .compare-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 24px; }
