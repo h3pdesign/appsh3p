@@ -12,7 +12,22 @@ Distribution: [App Store](https://apps.apple.com/app/neon-vision-editor/id675895
 
 # Neon Vision Editor Changelog
 
-_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 19, 2026._
+_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 21, 2026._
+
+## v2.6.0 (published December 21, 2026)
+
+Release link: [GitHub Release v2.6.0](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.6.0)
+
+- Tabs on iPhone and iPad look like the Mac's, and the iPad toolbar sits at the top in Liquid Glass.
+- The Mac keeps earlier versions of each file you save, so you can compare or restore them.
+- A path bar above the Mac editor shows the project folders, the file and the symbol at the caret.
+- The Mac Services menu can open selected text from any app in a new tab, and open selected files and folders from Finder.
+- Shortcuts, Spotlight and Siri can format JSON, and on the Mac open files or text in a new tab.
+- Settings > Shortcuts on the Mac covers 13 more menu commands, and a Record button sets a shortcut by pressing it.
+- Tools > Browse File History… compares an earlier version with the current text, restores it, or opens it in a new tab. The Mac keeps up to 50 versions of each file.
+- Click a folder in the path bar to open its files, or the symbol to jump to another one. View > Show Path Bar turns it off.
+- Window > Merge All Windows gathers every editor window into one window with tabs.
+- On iPad the tab bar collapses while you scroll, and the toolbar is a Liquid Glass capsule beside the tabs until you expand it.
 
 ## v2.5.4 (published December 19, 2026)
 
@@ -101,7 +116,6 @@ Release link: [GitHub Release v2.4.2](https://github.com/h3pdesign/Neon-Vision-E
 - On iPhone, iPad and Apple Vision Pro, Choose and Reorder Icons is available in every toolbar preset. It switches to Custom, starting from the icons the current preset shows.
 - VoiceOver reads the Project Sidebar, Clear Editor, Insert Template, Welcome Tour and More Actions toolbar buttons by name on iPhone and iPad.
 - The Couldn't Save Document alert, its messages and its buttons, the Mac menu bar document status, Find in Files hit counts, PDF page counts in Project Previews, and the Terminal output and color well labels are translated.
-
 ## v2.4.1 (published December 11, 2026)
 
 Release link: [GitHub Release v2.4.1](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.4.1)

@@ -38,8 +38,7 @@ head:
       <a href="/changelog">View changelog <span>↗</span></a>
     </div>
     <div class="h3p-home-update-list">
-      <a href="/apps/prismwake/changelog"><time datetime="2026-12-21">Dec 21, 2026</time><span><strong>Prismwake 1.0.0</strong> First release on the App Store: App Store analytics for your portfolio on iPhone, iPad and Mac, with optional Prismwake Plus.</span><b>↗</b></a>
-      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-19">Dec 19, 2026</time><span><strong>Neon Vision Editor 2.5.4</strong> Changing one color of a custom theme keeps its background and text colors.</span><b>↗</b></a>
+      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-21">Dec 21, 2026</time><span><strong>Neon Vision Editor 2.6.0</strong> Tabs on iPhone and iPad look like the Mac's, and the iPad toolbar sits at the top in Liquid Glass.</span><b>↗</b></a>
       <a href="/apps/broadside/changelog"><time datetime="2026-12-16">Dec 16, 2026</time><span><strong>Broadside 1.5.0</strong> Adds custom mastheads, NewsBlur sync and simpler setup for BazQux, hosted Miniflux and FreshRSS on iPhone.</span><b>↗</b></a>
       <a href="/apps/votum/changelog"><time datetime="2026-12-16">Dec 16, 2026</time><span><strong>Votum 1.0.0</strong> First release on the App Store, together with four in-app purchases (Theme Pack and three sponsor tips).</span><b>↗</b></a>
     </div>
