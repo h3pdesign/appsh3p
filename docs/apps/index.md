@@ -403,10 +403,10 @@
     </div>
   </article>
 
-  <article class="app-card app-card-gallarium" data-status="testflight" data-platforms="macos,ipados,ios" data-use-cases="visual,workflow">
+  <article class="app-card app-card-gallarium" data-status="public" data-platforms="macos,ipados,ios" data-use-cases="visual,workflow">
     <img loading="lazy" decoding="async" src="/icons/gallarium.png" alt="Gallarium icon" class="app-icon" />
     <div class="app-card-content">
-      <h3 class="app-title-row"><a class="app-title-link" href="https://h3pdesign.github.io/gallarium/" target="_blank" rel="noreferrer">Gallarium</a><span class="app-status app-status-alpha">Coming soon · TestFlight</span></h3>
+      <h3 class="app-title-row"><a class="app-title-link" href="https://h3pdesign.github.io/gallarium/" target="_blank" rel="noreferrer">Gallarium</a><span class="app-status app-status-release">App Store: iPhone and iPad / Mac beta</span></h3>
       <div class="app-card-meta-row">
         <div class="app-platform-pills">
           <span>macOS</span><span>iPadOS</span><span>iOS</span>
@@ -414,8 +414,10 @@
       </div>
       <p>A calm image library in a masonry layout. Apple Intelligence names, categorizes, and tags your images on your device.</p>
       <div class="app-actions-row">
+        <span class="chip chip-live">App Store: public listing</span>
+        <a class="chip chip-link" href="https://apps.apple.com/app/gallarium-image-masonry/id6849888587" target="_blank" rel="noreferrer">App Store</a>
+        <a class="chip chip-link" href="https://testflight.apple.com/join/Hw9WbMkM" target="_blank" rel="noreferrer">Mac beta on TestFlight</a>
         <a class="chip chip-link" href="https://h3pdesign.github.io/gallarium/" target="_blank" rel="noreferrer">Product website</a>
-        <a class="chip chip-link" href="https://testflight.apple.com/join/Hw9WbMkM" target="_blank" rel="noreferrer">TestFlight</a>
       </div>
     </div>
   </article>

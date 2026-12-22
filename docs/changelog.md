@@ -11,6 +11,12 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 ## December 2026
 
+### Gallarium 1.0 - December 22, 2026 (App Store)
+
+- First release on the App Store for iPhone and iPad. A calm masonry image library: Apple Intelligence can name, categorize and tag your images on your device. Free, with Gallarium Pro as an optional single payment. The Mac version is on TestFlight while Apple reviews it.
+
+[Product website](https://h3pdesign.github.io/gallarium/) · [App Store](https://apps.apple.com/app/gallarium-image-masonry/id6849888587) · [Mac beta on TestFlight](https://testflight.apple.com/join/Hw9WbMkM)
+
 ### Prismwake 1.0.0 - December 21, 2026 (App Store)
 
 - First release on the App Store. Compare downloads, sales, proceeds and subscriber activity across your App Store portfolio on iPhone, iPad and Mac. Free, with Prismwake Plus as an optional in-app purchase.
