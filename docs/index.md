@@ -38,9 +38,7 @@ head:
       <a href="/changelog">View changelog <span>↗</span></a>
     </div>
     <div class="h3p-home-update-list">
-      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-21">Dec 21, 2026</time><span><strong>Neon Vision Editor 2.6.0</strong> Tabs on iPhone and iPad look like the Mac's, and the iPad toolbar sits at the top in Liquid Glass.</span><b>↗</b></a>
-      <a href="/apps/broadside/changelog"><time datetime="2026-12-16">Dec 16, 2026</time><span><strong>Broadside 1.5.0</strong> Adds custom mastheads, NewsBlur sync and simpler setup for BazQux, hosted Miniflux and FreshRSS on iPhone.</span><b>↗</b></a>
-      <a href="/apps/votum/changelog"><time datetime="2026-12-16">Dec 16, 2026</time><span><strong>Votum 1.0.0</strong> First release on the App Store, together with four in-app purchases (Theme Pack and three sponsor tips).</span><b>↗</b></a>
+      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-22">Dec 22, 2026</time><span><strong>Neon Vision Editor 2.6.2</strong> On the Mac the sidebars stay with every new tab and file, and a new tab shows the project and its Markdown cards at once.</span><b>↗</b></a>
     </div>
   </section>
 

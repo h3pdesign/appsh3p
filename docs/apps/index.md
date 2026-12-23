@@ -18,16 +18,14 @@
 <div class="apps-whats-new" aria-label="Latest updates">
   <div class="apps-whats-new-title">What's new</div>
   <div class="apps-whats-new-items">
-    <span class="apps-whats-new-item is-neon-vision-editor">Dec 21, 2026: Neon Vision Editor 2.6.0 Tabs on iPhone and iPad look like the Mac's, and the iPad toolbar sits at the top in Liquid Glass.</span>
-    <span class="apps-whats-new-item is-broadside">Dec 16, 2026: Broadside 1.5.0 Adds custom mastheads, NewsBlur sync and simpler setup for BazQux, hosted Miniflux and FreshRSS on iPhone.</span>
-    <span class="apps-whats-new-item is-votum">Dec 16, 2026: Votum 1.0.0 First release on the App Store, together with four in-app purchases (Theme Pack and three sponsor tips).</span>
+    <span class="apps-whats-new-item is-neon-vision-editor">Dec 22, 2026: Neon Vision Editor 2.6.2 On the Mac the sidebars stay with every new tab and file, and a new tab shows the project and its Markdown cards at once.</span>
   </div>
 </div>
 
 <div class="apps-release-timeline" aria-label="Latest app version and update dates">
   <div class="apps-release-group">
   <div class="apps-release-heading"><span>App</span><span>Version</span><span>Updated</span></div>
-  <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.6.0</span><span class="date">2026-12-21</span></div>
+  <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.6.2</span><span class="date">2026-12-22</span></div>
   <div class="apps-release-item gitbird"><span class="name">GitBird</span><span class="tag">2.1.10</span><span class="date">2026-10-25</span></div>
   <div class="apps-release-item liquid"><span class="name">Liquid Record</span><span class="tag">1.5.1</span><span class="date">2026-12-03</span></div>
   <div class="apps-release-item metric"><span class="name">Metrics Data</span><span class="tag">1.1.5</span><span class="date">2026-11-25</span></div>

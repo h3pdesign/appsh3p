@@ -12,7 +12,22 @@ Distribution: [App Store](https://apps.apple.com/app/neon-vision-editor/id675895
 
 # Neon Vision Editor Changelog
 
-_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 21, 2026._
+_Source: GitHub Releases for [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor). Last synced on December 22, 2026._
+
+## v2.6.2 (published December 22, 2026)
+
+Release link: [GitHub Release v2.6.2](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.6.2)
+
+- On the Mac the sidebars stay with every new tab and file, and a new tab shows the project and its Markdown cards at once.
+- The project sidebar no longer keeps the Mac busy while it sits idle.
+- On iPhone in landscape each sidebar can be closed again, and you can switch between them.
+- Opening a folder in the project sidebar also opens its subfolders, so two levels show at once.
+- With Line Wrap on, Up and Down Arrow move to the next numbered line. Settings > Editor can change it back.
+- Stacked Markdown cards start narrower, and the Mac editor's first line sits a little lower.
+- Settings > Updates now controls the Mac updater: the automatic check and its interval take effect, and a new option downloads and installs updates automatically.
+- The Mac editor scrolls as far per mouse wheel step as the Markdown preview.
+- Pasting into a new, empty tab leaves the cursor and the view at the top of the pasted text.
+- On the Mac, opening a new tab or a file no longer hides the sidebars. A file opened from the project sidebar or a Markdown card shows its tab with toolbar and sidebars at once, instead of a blank window while it loads.
 
 ## v2.6.0 (published December 21, 2026)
 
@@ -101,7 +116,6 @@ Release link: [GitHub Release v2.4.3](https://github.com/h3pdesign/Neon-Vision-E
 - Custom tab names are restored with their unsaved documents when the app reopens your session.
 - New untitled documents get distinct numbers, such as Untitled 1 and Untitled 2, instead of all being called Untitled 1.
 - Shrink Selection (Control-Shift-Command-Left Arrow) steps back through the selections that Expand Selection made.
-
 ## v2.4.2 (published December 13, 2026)
 
 Release link: [GitHub Release v2.4.2](https://github.com/h3pdesign/Neon-Vision-Editor/releases/tag/v2.4.2)
