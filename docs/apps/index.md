@@ -423,16 +423,16 @@
   <article class="app-card app-card-maphistory" data-status="public" data-platforms="web" data-use-cases="history,research,learning">
     <img loading="lazy" decoding="async" src="/icons/maphistory.png" alt="Orbiseum icon" class="app-icon" />
     <div class="app-card-content">
-      <h3 class="app-title-row"><a class="app-title-link" href="https://h3pdesign.github.io/MapHistory/" target="_blank" rel="noreferrer">Orbiseum</a><span class="app-status app-status-release">Live on the web</span></h3>
+      <h3 class="app-title-row"><a class="app-title-link" href="https://orbiseum.com/" target="_blank" rel="noreferrer">Orbiseum</a><span class="app-status app-status-release">Live on the web</span></h3>
       <div class="app-card-meta-row">
         <div class="app-platform-pills">
           <span>Web</span>
         </div>
       </div>
       <p>Historic maps draped over 3D terrain in Aarhus, Bryrup and Rügen, 90 expeditions on a globe, and the battle of Waterloo in 18 phases.</p>
-      <p>On the web: <a href="https://h3pdesign.github.io/MapHistory/" target="_blank" rel="noreferrer">h3pdesign.github.io/MapHistory</a> · orbiseum.com (soon)</p>
+      <p>On the web: <a href="https://orbiseum.com/" target="_blank" rel="noreferrer">orbiseum.com</a> · <a href="https://h3pdesign.github.io/MapHistory/" target="_blank" rel="noreferrer">h3pdesign.github.io/MapHistory</a></p>
       <div class="app-actions-row">
-        <a class="chip chip-link" href="https://h3pdesign.github.io/MapHistory/" target="_blank" rel="noreferrer">Product website</a>
+        <a class="chip chip-link" href="https://orbiseum.com/" target="_blank" rel="noreferrer">Product website</a>
         <a class="chip chip-link" href="https://github.com/h3pdesign/MapHistory" target="_blank" rel="noreferrer">GitHub</a>
       </div>
     </div>
