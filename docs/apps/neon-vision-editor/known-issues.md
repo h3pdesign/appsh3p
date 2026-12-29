@@ -28,7 +28,7 @@ Workaround:
 
 Behavior in [TestFlight](https://testflight.apple.com/join/YWB2fGAP) can differ from [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965) while fixes are being validated.
 
-App Store, GitHub Releases, and Homebrew currently publish version 2.1.5. Release channels can diverge temporarily during future reviews.
+The [installation page](/apps/neon-vision-editor/installation) lists the current version on each release channel. App Store versions can trail GitHub while Apple reviews them.
 
 Workaround:
 

@@ -1,5 +1,21 @@
 # Metrics Data Changelog
 
+## 1.1.8 (App Store, December 16, 2026)
+
+- Adds App Analytics from App Store Connect: impressions, product page views, conversion rate, sessions, active devices, crashes, installs and deletions for each app.
+- Lists App Store Connect as its own account, and draws each metric in quality and reach charts as its own line.
+- The Mac App Store listing showed 1.1.7 when checked on December 29.
+
+[View on the App Store](https://apps.apple.com/app/metrics-data/id6758959570)
+
+## 1.1.7 (App Store, December 14, 2026)
+
+- Adds sales and downloads from App Store Connect, with a download summary for Siri.
+
+## 1.1.6 (App Store, December 13, 2026)
+
+- Adds ⌘R to refresh, completes more of the German translation and fixes VoiceOver labels.
+
 ## 1.1.5 (App Store, November 25, 2026)
 
 - Adds a native Mac app, more useful weekly earnings digests, and corrected local dates in CSV exports.

@@ -1,5 +1,12 @@
 # Vistral Changelog
 
+## 1.4.1 (App Store, December 2026)
+
+- Imported data stays visible after launch, and CSV import handles more bank and app formats.
+- Counts Health and Calendar exports more accurately, and PDF exports include the full report.
+
+[View on the App Store](https://apps.apple.com/app/vistral/id6759879882)
+
 ## 1.4.0 (App Store, December 14, 2026)
 
 - Charts in the Archive, Midnight, Atlas and Imperial themes blend each metric's color into a theme gradient. Parchment and Verdigris keep solid colors.

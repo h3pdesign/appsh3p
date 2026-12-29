@@ -1,5 +1,19 @@
 # Lingua Latina Changelog
 
+## 1.9.1 (App Store, December 2026)
+
+- Corrects the dictionary entries of more than 100 common words and improves the German meanings of about 600.
+- Fixes example sentences. The verb study deck now holds only verbs.
+- Study streaks follow your local date, and review scheduling and iCloud sync are improved.
+
+[View on the App Store](https://apps.apple.com/app/lingua-latina/id6767503541)
+
+## 1.9 (App Store, December 17, 2026)
+
+- Faster dictionary search that recognizes inflected forms, with quotations from classical texts on word pages.
+- Schedules reviews with FSRS and syncs study progress through iCloud.
+- Reads Latin text from photos, and adds Siri and Shortcuts support and a Word of the Day widget.
+
 ## 1.8.6 (App Store, December 7, 2026)
 
 - Keeps context across AI follow-up questions and improves provider readiness and messaging in Offline Only mode.

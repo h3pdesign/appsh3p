@@ -32,7 +32,7 @@ Primary user outcomes:
 </div>
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
-  <div><span>App Store version</span><strong>1.4.0</strong></div>
+  <div><span>App Store version</span><strong>1.4.1</strong></div>
   <div><span>minimum OS</span><strong>iOS 17 / iPadOS 17</strong></div>
   <div><span>distribution</span><strong>App Store</strong></div>
 </div>

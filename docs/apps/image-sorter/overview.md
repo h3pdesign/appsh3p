@@ -32,7 +32,7 @@ Primary user outcomes:
 </div>
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
-  <div><span>App Store version</span><strong>1.1</strong></div>
+  <div><span>App Store version</span><strong>1.3</strong></div>
   <div><span>platform</span><strong>macOS</strong></div>
   <div><span>distribution</span><strong>Mac App Store</strong></div>
 </div>

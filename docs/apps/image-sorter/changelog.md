@@ -1,5 +1,17 @@
 # Image Sorter Changelog
 
+## 1.3 (App Store, December 16, 2026)
+
+- Renames a whole batch at once with a template that can use the name, category, date and number.
+- Show Sorted Copy reveals the sorted file in Finder.
+- Images already in the queue are no longer added twice, and removed categories stay removed.
+
+[View on the Mac App Store](https://apps.apple.com/app/image-sorter-ai/id6832581913)
+
+## 1.2 (App Store, December 14, 2026)
+
+- Adds whole folders, changes the category of several images at once and opens Quick Look with the space bar.
+
 ## 1.1 (App Store, December 5, 2026)
 
 - Import entire folders, recategorize multiple images at once, and preview a selected image with Quick Look.

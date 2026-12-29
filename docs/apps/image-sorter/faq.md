@@ -2,7 +2,7 @@
 
 ## Is Image Sorter AI available?
 
-Yes. Version 1.0 is available for Mac on the [App Store](https://apps.apple.com/app/image-sorter-ai/id6832581913).
+Yes. Image Sorter is available for Mac on the [App Store](https://apps.apple.com/app/image-sorter-ai/id6832581913).
 
 ## Is Image Sorter available on iOS or iPadOS?
 

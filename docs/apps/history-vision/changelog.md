@@ -1,5 +1,18 @@
 # History Vision Changelog
 
+## 1.2 (iPhone and iPad App Store, December 29, 2026)
+
+- A Map view in the Timeline places more than 13,000 sourced events on a map.
+- The timeline now holds more than 20,000 dated events. An Eras menu jumps to a period, and Play moves through time by itself.
+- Adds keyboard shortcuts for the timeline and a small map to events with a place.
+- The Mac App Store listing showed 1.1.2 when checked on December 29.
+
+[View on the App Store](https://apps.apple.com/app/history-vision/id6811299487)
+
+## 1.1.2 (App Store, December 14, 2026)
+
+- Adds illustrations for topics such as the Cold War and the World Wars, and fixes browsing, search, date display and layouts on iPhone and Apple Watch.
+
 ## 1.1.1 (Mac App Store, December 2026)
 
 - The Mac release of the 1.1 features below.

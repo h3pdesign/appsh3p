@@ -33,7 +33,7 @@ Primary user outcomes:
 </div>
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
-  <div><span>current version</span><strong>1.2.0</strong></div>
+  <div><span>current version</span><strong>1.5.1</strong></div>
   <div><span>minimum OS</span><strong>iOS 18</strong></div>
   <div><span>distribution</span><strong>App Store</strong></div>
 </div>

@@ -38,7 +38,7 @@ head:
       <a href="/changelog">View changelog <span>↗</span></a>
     </div>
     <div class="h3p-home-update-list">
-      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-22">Dec 22, 2026</time><span><strong>Neon Vision Editor 2.6.2</strong> On the Mac the sidebars stay with every new tab and file, and a new tab shows the project and its Markdown cards at once.</span><b>↗</b></a>
+      <a href="/apps/history-vision/changelog"><time datetime="2026-12-29">Dec 29, 2026</time><span><strong>History Vision 1.2</strong> A Map view in the Timeline places more than 13,000 sourced events on a map.</span><b>↗</b></a>
     </div>
   </section>
 

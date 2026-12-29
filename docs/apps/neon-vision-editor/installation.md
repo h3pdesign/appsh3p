@@ -17,13 +17,13 @@ head:
 - App Store: [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965)
 - TestFlight preview: [TestFlight](https://testflight.apple.com/join/YWB2fGAP)
 
-Version 2.1.5 is available through the App Store, GitHub Releases, and Homebrew. TestFlight may contain preview builds.
+Neon Vision Editor is available through the App Store, GitHub Releases, and Homebrew. Versions can differ by channel. TestFlight may contain preview builds.
 
 | Channel | Platform | Current track |
 |---|---|---|
-| GitHub Releases | macOS | v2.1.5 direct notarized build |
-| Homebrew Cask | macOS | v2.1.5 cask delivery |
-| App Store | macOS / iOS / iPadOS / visionOS | v2.1.5 public listing |
+| GitHub Releases | macOS | v2.6.2 direct notarized build |
+| Homebrew Cask | macOS | Latest cask delivery |
+| App Store | macOS / iOS / iPadOS / visionOS | v2.6.2 on iOS / iPadOS, v2.5.4 on macOS, v2.6.1 on visionOS |
 | TestFlight | iOS / iPadOS / macOS / visionOS | Preview availability varies |
 
 ## Direct macOS Install
