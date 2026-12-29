@@ -38,7 +38,7 @@ head:
       <a href="/changelog">View changelog <span>↗</span></a>
     </div>
     <div class="h3p-home-update-list">
-      <a href="/apps/neon-vision-editor/changelog"><time datetime="2026-12-22">Dec 22, 2026</time><span><strong>Neon Vision Editor 2.6.2</strong> On the Mac the sidebars stay with every new tab and file, and a new tab shows the project and its Markdown cards at once.</span><b>↗</b></a>
+<p>No app updates have been documented in the last seven days. Browse the changelog for earlier releases.</p>
     </div>
   </section>
 

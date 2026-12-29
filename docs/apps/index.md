@@ -18,7 +18,7 @@
 <div class="apps-whats-new" aria-label="Latest updates">
   <div class="apps-whats-new-title">What's new</div>
   <div class="apps-whats-new-items">
-    <span class="apps-whats-new-item is-neon-vision-editor">Dec 22, 2026: Neon Vision Editor 2.6.2 On the Mac the sidebars stay with every new tab and file, and a new tab shows the project and its Markdown cards at once.</span>
+<span class="apps-whats-new-item">No app updates have been documented in the last seven days. Browse the changelog for earlier releases.</span>
   </div>
 </div>
 
