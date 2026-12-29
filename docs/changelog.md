@@ -11,6 +11,72 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 ## December 2026
 
+### Gallarium 1.3 - December 29, 2026 (App Store)
+
+- Reverts saved edits to the original, shows your images on a Places map, finds similar images and cleans up duplicates. For iPhone and iPad; the Mac version is on TestFlight.
+
+[Product website](https://h3pdesign.github.io/gallarium/) · [App Store](https://apps.apple.com/app/gallarium-image-masonry/id6849888587)
+
+### History Vision 1.2 - December 29, 2026 (iPhone and iPad App Store)
+
+- Places more than 13,000 sourced events on a map and adds an Eras menu and automatic playback to the timeline.
+
+[Full release notes](/apps/history-vision/changelog) · [App Store](https://apps.apple.com/app/history-vision/id6811299487)
+
+### Prismwake 1.1.1 - December 2026 (App Store)
+
+- Keeps syncing when the private iCloud copy has a problem. Version 1.1 added weekly totals, trend comparisons and rank movement.
+
+[Full release notes](/apps/prismwake/changelog) · [App Store](https://apps.apple.com/app/prismwake-app-analytics/id6849141037)
+
+### Morphia 1.5.1 - December 2026 (App Store)
+
+- Timed games pause when you leave the app, and simulations run at the same speed on every device. Version 1.5.0 added six mini-games.
+
+[Full release notes](/apps/morphia/changelog) · [App Store](https://apps.apple.com/app/morphia-living-art/id6833573410)
+
+### Vistral 1.4.1 - December 2026 (App Store)
+
+- Keeps imported data visible after launch and reads more CSV formats.
+
+[Full release notes](/apps/vistral/changelog) · [App Store](https://apps.apple.com/app/vistral/id6759879882)
+
+### Votum 1.2 - December 2026 (App Store)
+
+- Splits the country tabs into sections and compares the poll trend with the last election. Version 1.1 added the USA tab and the Freedom Barometer.
+
+[Full release notes](/apps/votum/changelog) · [App Store](https://apps.apple.com/app/votum-politik-umfragen/id6847513547)
+
+### Lingua Latina 1.9.1 - December 2026 (App Store)
+
+- Corrects more than 100 common dictionary entries. Version 1.9 added faster search, FSRS review scheduling and iCloud sync.
+
+[Full release notes](/apps/lingua-latina/changelog) · [App Store](https://apps.apple.com/app/lingua-latina/id6767503541)
+
+### Broadside 1.8.0 - December 21, 2026 (Mac App Store)
+
+- Adds smoother motion, two-finger swipes to save a story or mark it read, and a Clean sheet option. iPhone and iPad are at 1.5.0.
+
+[Full release notes](/apps/broadside/changelog) · [Mac App Store](https://apps.apple.com/us/app/broadside-newspaper/id6839681018?platform=mac)
+
+### Liquid Record 1.7.0 - December 20, 2026 (App Store)
+
+- Splits long recordings into parts without a gap, adds Pre-roll and recovers interrupted recordings.
+
+[Full release notes](/apps/liquid-record/changelog) · [App Store](https://apps.apple.com/app/liquid-record-audio-recorder/id6812232944)
+
+### Image Sorter AI 1.3 - December 16, 2026 (App Store)
+
+- Renames a whole batch at once with a template and reveals sorted copies in Finder.
+
+[Full release notes](/apps/image-sorter/changelog) · [App Store](https://apps.apple.com/app/image-sorter-ai/id6832581913)
+
+### Metrics Data 1.1.8 - December 16, 2026 (App Store)
+
+- Adds App Analytics from App Store Connect for each app. Version 1.1.7 added sales and downloads.
+
+[Full release notes](/apps/metric-data/changelog) · [App Store](https://apps.apple.com/app/metrics-data/id6758959570)
+
 ### Gallarium 1.0 - December 22, 2026 (App Store)
 
 - First release on the App Store for iPhone and iPad. A calm masonry image library: Apple Intelligence can name, categorize and tag your images on your device. Free, with Gallarium Pro as an optional single payment. The Mac version is on TestFlight while Apple reviews it.

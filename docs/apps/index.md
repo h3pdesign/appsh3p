@@ -18,7 +18,7 @@
 <div class="apps-whats-new" aria-label="Latest updates">
   <div class="apps-whats-new-title">What's new</div>
   <div class="apps-whats-new-items">
-<span class="apps-whats-new-item">No app updates have been documented in the last seven days. Browse the changelog for earlier releases.</span>
+    <span class="apps-whats-new-item is-history-vision">Dec 29, 2026: History Vision 1.2 A Map view in the Timeline places more than 13,000 sourced events on a map.</span>
   </div>
 </div>
 
@@ -27,20 +27,20 @@
   <div class="apps-release-heading"><span>App</span><span>Version</span><span>Updated</span></div>
   <div class="apps-release-item neon"><span class="name">Neon Vision Editor</span><span class="tag">v2.6.2</span><span class="date">2026-12-22</span></div>
   <div class="apps-release-item gitbird"><span class="name">GitBird</span><span class="tag">2.1.10</span><span class="date">2026-10-25</span></div>
-  <div class="apps-release-item liquid"><span class="name">Liquid Record</span><span class="tag">1.5.1</span><span class="date">2026-12-03</span></div>
-  <div class="apps-release-item metric"><span class="name">Metrics Data</span><span class="tag">1.1.5</span><span class="date">2026-11-25</span></div>
-  <div class="apps-release-item prismwake"><span class="name">Prismwake</span><span class="tag">1.0.0</span><span class="date">2026-12-21</span></div>
-  <div class="apps-release-item broadside"><span class="name">Broadside</span><span class="tag">1.5.0 (iPhone)</span><span class="date">2026-12-16</span></div>
+  <div class="apps-release-item liquid"><span class="name">Liquid Record</span><span class="tag">1.7.0</span><span class="date">2026-12-20</span></div>
+  <div class="apps-release-item metric"><span class="name">Metrics Data</span><span class="tag">1.1.8</span><span class="date">2026-12-16</span></div>
+  <div class="apps-release-item prismwake"><span class="name">Prismwake</span><span class="tag">1.1.1</span><span class="date">2026-12</span></div>
+  <div class="apps-release-item broadside"><span class="name">Broadside</span><span class="tag">1.8.0 (Mac)</span><span class="date">2026-12-21</span></div>
   </div>
   <div class="apps-release-group">
   <div class="apps-release-heading"><span>App</span><span>Version</span><span>Updated</span></div>
   <div class="apps-release-item release"><span class="name">Release Assistant</span><span class="tag">0.2.0</span><span class="date">2026-05-06</span></div>
-  <div class="apps-release-item sorter"><span class="name">Image Sorter</span><span class="tag">1.1</span><span class="date">2026-12-05</span></div>
-  <div class="apps-release-item vistral"><span class="name">Vistral</span><span class="tag">1.4.0</span><span class="date">2026-12-14</span></div>
-  <div class="apps-release-item history"><span class="name">History Vision</span><span class="tag">1.1</span><span class="date">2026-12-03</span></div>
-  <div class="apps-release-item lingua"><span class="name">Lingua Latina</span><span class="tag">1.8.6</span><span class="date">2026-12-07</span></div>
-  <div class="apps-release-item morphia"><span class="name">Morphia</span><span class="tag">1.4.0</span><span class="date">2026-11-25</span></div>
-  <div class="apps-release-item votum"><span class="name">Votum</span><span class="tag">1.0.0</span><span class="date">2026-12-16</span></div>
+  <div class="apps-release-item sorter"><span class="name">Image Sorter</span><span class="tag">1.3</span><span class="date">2026-12-16</span></div>
+  <div class="apps-release-item vistral"><span class="name">Vistral</span><span class="tag">1.4.1</span><span class="date">2026-12</span></div>
+  <div class="apps-release-item history"><span class="name">History Vision</span><span class="tag">1.2</span><span class="date">2026-12-29</span></div>
+  <div class="apps-release-item lingua"><span class="name">Lingua Latina</span><span class="tag">1.9.1</span><span class="date">2026-12</span></div>
+  <div class="apps-release-item morphia"><span class="name">Morphia</span><span class="tag">1.5.1</span><span class="date">2026-12</span></div>
+  <div class="apps-release-item votum"><span class="name">Votum</span><span class="tag">1.2</span><span class="date">2026-12</span></div>
   </div>
 </div>
 

@@ -38,7 +38,7 @@ head:
       <a href="/changelog">View changelog <span>↗</span></a>
     </div>
     <div class="h3p-home-update-list">
-<p>No app updates have been documented in the last seven days. Browse the changelog for earlier releases.</p>
+      <a href="/apps/history-vision/changelog"><time datetime="2026-12-29">Dec 29, 2026</time><span><strong>History Vision 1.2</strong> A Map view in the Timeline places more than 13,000 sourced events on a map.</span><b>↗</b></a>
     </div>
   </section>
 

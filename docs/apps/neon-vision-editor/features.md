@@ -93,7 +93,7 @@ Neon Vision Editor uses controlled neon accents with restrained contrast.
 - [TestFlight](https://testflight.apple.com/join/YWB2fGAP)
 - [GitHub](https://github.com/h3pdesign/Neon-Vision-Editor)
 
-App Store, GitHub Releases, and Homebrew currently publish version 2.1.5. TestFlight availability can vary while preview builds are validated.
+The [installation page](/apps/neon-vision-editor/installation) lists the current version on each release channel. TestFlight availability can vary while preview builds are validated.
 
 ## Related Pages
 

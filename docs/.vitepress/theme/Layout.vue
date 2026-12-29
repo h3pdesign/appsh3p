@@ -150,6 +150,8 @@ const appDocRelatedLinks = computed<DocJumpLink[]>(() => {
 const currentAppUpdatedOn = computed(() => {
   if (!isAppDocPage.value) return ''
   const catalogDate = appCatalogBySlug[appSlug.value]?.releaseDate
+  // Month only (YYYY-MM) when the App Store shows no exact release day.
+  if (catalogDate?.length === 7) return new Date(`${catalogDate}-01T00:00:00Z`).toLocaleDateString('en', { month: 'long', year: 'numeric', timeZone: 'UTC' })
   if (catalogDate) return new Date(`${catalogDate}T00:00:00Z`).toLocaleDateString('en', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
   return appUpdatedBySlug[appSlug.value] || 'May 15, 2026'
 })
@@ -770,8 +772,8 @@ function ensureHomeWidgets() {
 
       <section class="home-hero-widget-card home-hero-ticker">
         <h3>Latest release</h3>
-        <p><strong>Neon Vision Editor v2.1.5</strong> is the latest App Store release, published October 27, 2026.</p>
-        <a href="https://apps.apple.com/us/app/neon-vision-editor/id6758950965" target="_blank" rel="noreferrer noopener">View App Store listing</a>
+        <p><strong>History Vision 1.2</strong> is the latest App Store release, published December 29, 2026.</p>
+        <a href="https://apps.apple.com/app/history-vision/id6811299487" target="_blank" rel="noreferrer noopener">View App Store listing</a>
       </section>
     `
 

@@ -1,5 +1,23 @@
 # Liquid Record Changelog
 
+## 1.7.0 (App Store, December 20, 2026)
+
+- Splits long recordings into parts without a gap, by length or file size, and keeps recording after you leave the app.
+- Pre-roll keeps the 3, 5 or 10 seconds before you press Record. (Full Access, off by default)
+- Remembers the gain of each microphone, and a Lock Screen widget plays your last take.
+- Copies transcripts from the share sheet and shares summaries as images.
+- Recovers recordings cut off by a closed app or an empty battery at the next launch.
+
+[View on the App Store](https://apps.apple.com/app/liquid-record-audio-recorder/id6812232944)
+
+## 1.6.1 (App Store, December 13, 2026)
+
+- Cleans up temporary exports, so shared copies no longer take up storage. File names keep accents and non-Latin characters.
+
+## 1.6.0 (App Store, December 8, 2026)
+
+- Voice cleanup reduces fan noise, rumble and mains hum on finished recordings and leaves the original untouched.
+
 ## 1.5.1 (App Store, December 3, 2026)
 
 - Add timeline markers while reviewing an existing recording, directly at the playhead.

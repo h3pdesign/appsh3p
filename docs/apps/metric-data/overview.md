@@ -8,7 +8,7 @@ head:
       content: https://apps-h3p.com/media/metrics/dashboard-ipad.png
   - - script
     - type: application/ld+json
-    - '{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://apps-h3p.com/#organization","name":"H3P","url":"https://apps-h3p.com","sameAs":["https://github.com/h3pdesign"]},{"@type":"SoftwareApplication","@id":"https://apps-h3p.com/apps/metric-data/overview#app","name":"Metrics Data","applicationCategory":"BusinessApplication","operatingSystem":"iOS, iPadOS, watchOS","url":"https://apps-h3p.com/apps/metric-data/overview","downloadUrl":"https://apps.apple.com/app/metrics-data/id6758959570","softwareVersion":"1.1.5","isAccessibleForFree":true,"publisher":{"@id":"https://apps-h3p.com/#organization"}}]}'
+    - '{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://apps-h3p.com/#organization","name":"H3P","url":"https://apps-h3p.com","sameAs":["https://github.com/h3pdesign"]},{"@type":"SoftwareApplication","@id":"https://apps-h3p.com/apps/metric-data/overview#app","name":"Metrics Data","applicationCategory":"BusinessApplication","operatingSystem":"iOS, iPadOS, watchOS","url":"https://apps-h3p.com/apps/metric-data/overview","downloadUrl":"https://apps.apple.com/app/metrics-data/id6758959570","softwareVersion":"1.1.8","isAccessibleForFree":true,"publisher":{"@id":"https://apps-h3p.com/#organization"}}]}'
 ---
 
 # Metrics Data
@@ -36,7 +36,7 @@ Primary use:
 
 This app is not a public data crawler and does not access data outside the Google accounts explicitly authorized by the signed-in user. Metrics Data is available for iPhone, iPad, Mac, and Apple Watch.
 
-The App Store listing shows version **1.1.2** (released October 25, 2026). On iPad and foldable iPhones, charts appear side by side with chart zoom, your chart selection is kept when you fold, unfold, or resize, and privacy and terms links open in your language.
+The App Store listing shows version **1.1.8** (released December 16, 2026). It adds App Analytics from App Store Connect for each app. On iPad and foldable iPhones, charts appear side by side with chart zoom, your chart selection is kept when you fold, unfold, or resize, and privacy and terms links open in your language.
 
 <div class="overview-platform-badges overview-reveal" aria-label="supported platforms">
   <span>iOS</span>
@@ -45,7 +45,7 @@ The App Store listing shows version **1.1.2** (released October 25, 2026). On iP
 </div>
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
-  <div><span>App Store version</span><strong>1.1.5</strong></div>
+  <div><span>App Store version</span><strong>1.1.8</strong></div>
   <div><span>App Store platforms</span><strong>iPhone / iPad / Apple Watch</strong></div>
   <div><span>distribution</span><strong>App Store</strong></div>
 </div>

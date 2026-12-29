@@ -25,7 +25,7 @@ head:
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
   <div><span>iPhone · US App Store</span><strong>1.5.0</strong></div>
-  <div><span>Mac · US App Store</span><strong>1.4.0</strong></div>
+  <div><span>Mac · US App Store</span><strong>1.8.0</strong></div>
   <div><span>platforms</span><strong>macOS / iPadOS / iOS</strong></div>
   <div><span>repo status</span><strong>private</strong></div>
 </div>

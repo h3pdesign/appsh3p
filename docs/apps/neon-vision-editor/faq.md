@@ -17,7 +17,7 @@ head:
 
 ## Is Neon Vision Editor available on all Apple platforms?
 
-Yes. Version 2.1.5 is available on the App Store for macOS, iPadOS, iOS, and visionOS / Apple Vision Pro.
+Yes. It is available on the App Store for macOS, iPadOS, iOS, and visionOS / Apple Vision Pro.
 
 ## Where can I download it?
 
@@ -28,7 +28,7 @@ Yes. Version 2.1.5 is available on the App Store for macOS, iPadOS, iOS, and vis
 
 ## Why does the App Store version differ from the GitHub release?
 
-Direct GitHub releases can publish faster. App Store and TestFlight builds move through review, so the channels can temporarily differ even though App Store, GitHub Releases, and Homebrew currently publish version 2.1.5.
+Direct GitHub releases can publish faster. App Store and TestFlight builds move through review, so the channels can temporarily differ.
 
 ## Does Neon sync my documents through its own cloud?
 

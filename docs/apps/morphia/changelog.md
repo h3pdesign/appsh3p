@@ -1,5 +1,18 @@
 # Morphia Changelog
 
+## 1.5.1 (App Store, December 2026)
+
+- Timed games pause when you leave the app, and ants and slime mould run at the same speed on every device.
+- Saving no longer interrupts the canvas, and time-lapses keep an even pace.
+- VoiceOver reads out game results and completed goals. Apple Watch opens with the system you used last.
+
+[View on the App Store](https://apps.apple.com/app/morphia-living-art/id6833573410)
+
+## 1.5.0 (App Store, December 14, 2026)
+
+- Adds six mini-games for the newer living systems and a Play now section.
+- Fixes the Apple Watch buttons and adds a menu for switching systems.
+
 ## 1.4.0 (App Store, November 25, 2026)
 
 - Adds Heart Waves, Ant Trails and Bacterial Colony, each with goals, source notes, a quiz, and an Apple Watch version.
