@@ -1,6 +1,6 @@
 # Morphia Changelog
 
-## 1.5.1 (App Store, December 2026)
+## 1.5.1 (App Store, December 23, 2026)
 
 - Timed games pause when you leave the app, and ants and slime mould run at the same speed on every device.
 - Saving no longer interrupts the canvas, and time-lapses keep an even pace.

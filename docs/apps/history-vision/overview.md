@@ -37,7 +37,7 @@ Primary user outcomes:
 </div>
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
-  <div><span>App Store</span><strong>iOS 1.2 · macOS 1.1.2</strong></div>
+  <div><span>App Store</span><strong>iOS 1.3 · macOS 1.1.2</strong></div>
   <div><span>catalogue</span><strong>2,079 articles · 6,596 timeline records</strong></div>
   <div><span>platforms</span><strong>iOS / iPadOS / macOS / watchOS</strong></div>
   <div><span>repo status</span><strong>private</strong></div>

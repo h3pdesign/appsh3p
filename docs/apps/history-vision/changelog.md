@@ -1,11 +1,17 @@
 # History Vision Changelog
 
+## 1.3 (iPhone and iPad App Store, December 29, 2026)
+
+- A new look with ivory paper, lapis blue and gold accents, in light and dark mode, and Liquid Glass controls on iOS 26 and iPadOS 26 or later.
+- An overview strip shows every event in view, and the timeline navigator is now a histogram of all years.
+- Each kind of record has its own coloured symbol.
+- The Mac App Store listing showed 1.1.2 when checked on December 30.
+
 ## 1.2 (iPhone and iPad App Store, December 29, 2026)
 
 - A Map view in the Timeline places more than 13,000 sourced events on a map.
 - The timeline now holds more than 20,000 dated events. An Eras menu jumps to a period, and Play moves through time by itself.
 - Adds keyboard shortcuts for the timeline and a small map to events with a place.
-- The Mac App Store listing showed 1.1.2 when checked on December 29.
 
 [View on the App Store](https://apps.apple.com/app/history-vision/id6811299487)
 

@@ -55,7 +55,7 @@ export const appCatalog: AppCatalogEntry[] = [
   {
     slug: 'prismwake', name: 'Prismwake', category: 'App Store analytics',
     description: 'Compare downloads, sales, proceeds and subscriber activity across your App Store portfolio.', icon: '/icons/prismwake.png',
-    status: 'public', statusLabel: 'App Store release', version: '1.1.1', releaseDate: '2026-12', platforms: ['macOS', 'iPadOS', 'iOS'],
+    status: 'public', statusLabel: 'App Store release', version: '1.2', releaseDate: '2026-12-30', platforms: ['macOS', 'iPadOS', 'iOS'],
     useCases: ['analytics', 'reporting', 'developer'], overview: '/apps/prismwake/overview', installation: '/apps/prismwake/installation', changelog: '/apps/prismwake/changelog', privacy: '/apps/prismwake/privacy-policy',
     installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/prismwake-app-analytics/id6849141037', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Prismwake-Public/', privacySummary: 'On-device analysis with direct Apple requests and optional private iCloud sharing.'
   },
@@ -90,21 +90,21 @@ export const appCatalog: AppCatalogEntry[] = [
   {
     slug: 'history-vision', name: 'History Vision', category: 'History and timelines',
     description: 'A source-aware historical library with research tools, dense timelines, and an offline Watch companion.', icon: '/icons/history-vision.png?v=20260914-2',
-    status: 'public', statusLabel: 'App Store release', version: '1.2', releaseDate: '2026-12-29', platforms: ['macOS', 'iPadOS', 'iOS', 'watchOS'],
+    status: 'public', statusLabel: 'App Store release', version: '1.3', releaseDate: '2026-12-29', platforms: ['macOS', 'iPadOS', 'iOS', 'watchOS'],
     useCases: ['history', 'research', 'reading'], overview: '/apps/history-vision/overview', installation: '/apps/history-vision/installation', changelog: '/apps/history-vision/changelog', privacy: '/apps/history-vision/privacy-policy',
     installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/history-vision/id6811299487', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/History-Vision-Public/', privacySummary: 'No account, ads or tracking; optional lookups go to Wikimedia and open research services only when you start them.'
   },
   {
     slug: 'lingua-latina', name: 'Lingua Latina', category: 'Latin language study',
     description: 'Dictionary, morphology, grammar, and vocabulary in one native study space.', icon: '/icons/lingua-latina.png?v=20260430-1',
-    status: 'public', statusLabel: 'App Store release', version: '1.9.1', releaseDate: '2026-12', platforms: ['iOS', 'iPadOS'],
+    status: 'public', statusLabel: 'App Store release', version: '1.10', releaseDate: '2026-12-29', platforms: ['iOS', 'iPadOS'],
     useCases: ['language', 'study'], overview: '/apps/lingua-latina/overview', installation: '/apps/lingua-latina/installation', changelog: '/apps/lingua-latina/changelog', privacy: '/apps/lingua-latina/privacy-policy',
     installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/lingua-latina/id6767503541', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Lingua-Latina-Public/', privacySummary: 'App Store privacy lists Data Not Collected; optional external AI providers are user-enabled.'
   },
   {
     slug: 'morphia', name: 'Morphia', category: 'Generative art inspired by biology',
     description: 'Generative art where every canvas is a real biology simulation, with games, quizzes, and Game Center.', icon: '/icons/morphia.png?v=20261114-1',
-    status: 'public', statusLabel: 'App Store release', version: '1.5.1', releaseDate: '2026-12', platforms: ['iOS', 'iPadOS', 'watchOS'],
+    status: 'public', statusLabel: 'App Store release', version: '1.5.1', releaseDate: '2026-12-23', platforms: ['iOS', 'iPadOS', 'watchOS'],
     useCases: ['art', 'visual', 'learning'], overview: '/apps/morphia/overview', installation: '/apps/morphia/installation', changelog: '/apps/morphia/changelog', privacy: '/apps/morphia/privacy-policy',
     installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/morphia-living-art/id6833573410', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Morphia-Public/', privacySummary: 'App Store privacy lists Data Not Collected; runs on device, with optional Game Center.'
   },
