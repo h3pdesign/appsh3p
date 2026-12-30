@@ -1,6 +1,11 @@
 # Lingua Latina Changelog
 
-## 1.9.1 (App Store, December 2026)
+## 1.10 (App Store, December 29, 2026)
+
+- A quote finder in the Dictionary suggests Latin quotations that fit a message or letter, in the tone you choose. Matching happens on your device, and your message isn't stored.
+- Adds 18 annotated passages from Seneca, Horace, Virgil and others, with German and English translations and sources.
+
+## 1.9.1 (App Store, December 23, 2026)
 
 - Corrects the dictionary entries of more than 100 common words and improves the German meanings of about 600.
 - Fixes example sentences. The verb study deck now holds only verbs.

@@ -32,7 +32,7 @@ Primary user outcomes:
 </div>
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
-  <div><span>App Store version</span><strong>1.9.1</strong></div>
+  <div><span>App Store version</span><strong>1.10</strong></div>
   <div><span>App Store platforms</span><strong>iPhone / iPad</strong></div>
   <div><span>distribution</span><strong>App Store</strong></div>
 </div>
@@ -62,7 +62,7 @@ Primary user outcomes:
 
 Lingua Latina prioritizes speed, clarity, offline capability, native Apple UX, and optional AI assistance.
 
-The App Store listing showed version **1.9.1** when checked on December 29, 2026. It corrects dictionary entries for more than 100 common words. Version 1.9 added faster search that recognizes inflected forms, FSRS review scheduling, iCloud sync and a Word of the Day widget.
+The App Store listing showed version **1.10** when checked on December 30, 2026. It adds a quote finder that suggests Latin quotations for a message or letter, on your device. Version 1.9.1 corrected dictionary entries for more than 100 common words. Version 1.9 added faster search that recognizes inflected forms, FSRS review scheduling, iCloud sync and a Word of the Day widget.
 
 The app uses a single active language mode:
 

@@ -11,6 +11,24 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 ## December 2026
 
+### Prismwake 1.2 - December 30, 2026 (App Store)
+
+- Adds a Forecast view that compares current recurring revenue with what you could earn if every active trial converted.
+
+[Full release notes](/apps/prismwake/changelog) · [App Store](https://apps.apple.com/app/prismwake-app-analytics/id6849141037)
+
+### History Vision 1.3 - December 29, 2026 (iPhone and iPad App Store)
+
+- Brings a new look in ivory, lapis blue and gold, and a timeline navigator that shows all years as a histogram.
+
+[Full release notes](/apps/history-vision/changelog) · [App Store](https://apps.apple.com/app/history-vision/id6811299487)
+
+### Lingua Latina 1.10 - December 29, 2026 (App Store)
+
+- Adds a quote finder that suggests Latin quotations for a message or letter, on your device.
+
+[Full release notes](/apps/lingua-latina/changelog) · [App Store](https://apps.apple.com/app/lingua-latina/id6767503541)
+
 ### Gallarium 1.3 - December 29, 2026 (App Store)
 
 - Reverts saved edits to the original, shows your images on a Places map, finds similar images and cleans up duplicates. For iPhone and iPad; the Mac version is on TestFlight.
@@ -29,7 +47,7 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 [Full release notes](/apps/prismwake/changelog) · [App Store](https://apps.apple.com/app/prismwake-app-analytics/id6849141037)
 
-### Morphia 1.5.1 - December 2026 (App Store)
+### Morphia 1.5.1 - December 23, 2026 (App Store)
 
 - Timed games pause when you leave the app, and simulations run at the same speed on every device. Version 1.5.0 added six mini-games.
 
@@ -47,7 +65,7 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 [Full release notes](/apps/votum/changelog) · [App Store](https://apps.apple.com/app/votum-politik-umfragen/id6847513547)
 
-### Lingua Latina 1.9.1 - December 2026 (App Store)
+### Lingua Latina 1.9.1 - December 23, 2026 (App Store)
 
 - Corrects more than 100 common dictionary entries. Version 1.9 added faster search, FSRS review scheduling and iCloud sync.
 

@@ -12,7 +12,7 @@
 
 Download [History Vision from the App Store](https://apps.apple.com/app/history-vision/id6811299487) on iPhone, iPad or Mac. History Vision is free; one Premium purchase covers every platform. On iPhone, the Apple Watch companion installs from the Watch app.
 
-Current versions: **1.2** on iPhone and iPad, **1.1.2** on Mac.
+Current versions: **1.3** on iPhone and iPad, **1.1.2** on Mac.
 
 ## Local Setup (source builds)
 

@@ -38,7 +38,8 @@ head:
       <a href="/changelog">View changelog <span>↗</span></a>
     </div>
     <div class="h3p-home-update-list">
-      <a href="/apps/history-vision/changelog"><time datetime="2026-12-29">Dec 29, 2026</time><span><strong>History Vision 1.2</strong> A Map view in the Timeline places more than 13,000 sourced events on a map.</span><b>↗</b></a>
+      <a href="/apps/history-vision/changelog"><time datetime="2026-12-29">Dec 29, 2026</time><span><strong>History Vision 1.3</strong> A new look with ivory paper, lapis blue and gold accents, in light and dark mode, and Liquid Glass controls on iOS 26 and iPadOS 26 or later.</span><b>↗</b></a>
+      <a href="/apps/lingua-latina/changelog"><time datetime="2026-12-29">Dec 29, 2026</time><span><strong>Lingua Latina 1.10</strong> A quote finder in the Dictionary suggests Latin quotations that fit a message or letter, in the tone you choose. Matching happens on your device, and your message isn't stored.</span><b>↗</b></a>
     </div>
   </section>
 

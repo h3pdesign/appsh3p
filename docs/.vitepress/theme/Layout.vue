@@ -772,8 +772,8 @@ function ensureHomeWidgets() {
 
       <section class="home-hero-widget-card home-hero-ticker">
         <h3>Latest release</h3>
-        <p><strong>History Vision 1.2</strong> is the latest App Store release, published December 29, 2026.</p>
-        <a href="https://apps.apple.com/app/history-vision/id6811299487" target="_blank" rel="noreferrer noopener">View App Store listing</a>
+        <p><strong>Prismwake 1.2</strong> is the latest App Store release, published December 30, 2026.</p>
+        <a href="https://apps.apple.com/app/prismwake-app-analytics/id6849141037" target="_blank" rel="noreferrer noopener">View App Store listing</a>
       </section>
     `
 
