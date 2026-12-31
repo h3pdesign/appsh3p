@@ -17,6 +17,12 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 [Product website](https://h3pdesign.github.io/gallarium/) · [App Store](https://apps.apple.com/app/gallarium-image-masonry/id6849888587)
 
+### Neon Vision Editor 2.6.2 - December 30, 2026 (Mac App Store)
+
+- Adds file history, a path bar, and sidebars that stay in place across tabs.
+
+[Full release notes](/apps/neon-vision-editor/changelog) · [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965)
+
 ### Prismwake 1.2 - December 30, 2026 (App Store)
 
 - Adds a Forecast view that compares current recurring revenue with what you could earn if every active trial converted.
