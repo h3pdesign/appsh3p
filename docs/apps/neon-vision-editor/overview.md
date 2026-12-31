@@ -136,7 +136,7 @@ Live repository metrics (auto-updated by GitHub):
 - iOS
 - visionOS
 
-The direct macOS download on GitHub is v2.6.2 (December 22, 2026). On December 29 the [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965) showed 2.6.2 for iPhone and iPad, 2.5.4 for Mac and 2.6.1 for Apple Vision Pro. App Store versions vary by platform and review status; see the [product website](https://h3pdesign.github.io/Neon-Vision-Editor/) for channel-specific availability. TestFlight may contain preview builds.
+The direct macOS download on GitHub is v2.6.2 (December 22, 2026). On December 31 the [App Store](https://apps.apple.com/app/neon-vision-editor/id6758950965) showed 2.6.2 for Mac, iPhone and iPad and 2.6.1 for Apple Vision Pro. App Store versions vary by platform and review status; see the [product website](https://h3pdesign.github.io/Neon-Vision-Editor/) for channel-specific availability. TestFlight may contain preview builds.
 
 ## Why It Exists
 

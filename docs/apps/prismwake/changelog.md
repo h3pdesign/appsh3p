@@ -10,7 +10,7 @@
 - A problem with the private iCloud copy no longer interrupts syncing, so subscription reports load reliably.
 - Explains iCloud problems in plain language.
 
-## 1.1 · App Store release · December 2026
+## 1.1 · App Store release · December 24, 2026
 
 - Shows weekly unit totals with daily bars for each app, trends by app and market, and revenue compared with the period before.
 - Shows ranks with their weekly movement, and syncs when you pull down.

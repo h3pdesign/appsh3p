@@ -37,11 +37,11 @@
   <div class="apps-release-heading"><span>App</span><span>Version</span><span>Updated</span></div>
   <div class="apps-release-item release"><span class="name">Release Assistant</span><span class="tag">0.2.0</span><span class="date">2026-05-06</span></div>
   <div class="apps-release-item sorter"><span class="name">Image Sorter</span><span class="tag">1.3</span><span class="date">2026-12-16</span></div>
-  <div class="apps-release-item vistral"><span class="name">Vistral</span><span class="tag">1.4.1</span><span class="date">2026-12</span></div>
+  <div class="apps-release-item vistral"><span class="name">Vistral</span><span class="tag">1.4.1</span><span class="date">2026-12-23</span></div>
   <div class="apps-release-item history"><span class="name">History Vision</span><span class="tag">1.3</span><span class="date">2026-12-29</span></div>
   <div class="apps-release-item lingua"><span class="name">Lingua Latina</span><span class="tag">1.10</span><span class="date">2026-12-29</span></div>
   <div class="apps-release-item morphia"><span class="name">Morphia</span><span class="tag">1.5.1</span><span class="date">2026-12-23</span></div>
-  <div class="apps-release-item votum"><span class="name">Votum</span><span class="tag">1.2</span><span class="date">2026-12</span></div>
+  <div class="apps-release-item votum"><span class="name">Votum</span><span class="tag">1.2</span><span class="date">2026-12-23</span></div>
   </div>
 </div>
 

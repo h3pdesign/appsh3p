@@ -772,8 +772,8 @@ function ensureHomeWidgets() {
 
       <section class="home-hero-widget-card home-hero-ticker">
         <h3>Latest release</h3>
-        <p><strong>Prismwake 1.2</strong> is the latest App Store release, published December 30, 2026.</p>
-        <a href="https://apps.apple.com/app/prismwake-app-analytics/id6849141037" target="_blank" rel="noreferrer noopener">View App Store listing</a>
+        <p><strong>Gallarium 1.3.1</strong> is the latest App Store release, published December 31, 2026.</p>
+        <a href="https://apps.apple.com/app/gallarium-image-masonry/id6849888587" target="_blank" rel="noreferrer noopener">View App Store listing</a>
       </section>
     `
 
