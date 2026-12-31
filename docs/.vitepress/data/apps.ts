@@ -83,7 +83,7 @@ export const appCatalog: AppCatalogEntry[] = [
   {
     slug: 'vistral', name: 'Vistral', category: 'Personal data visualization',
     description: 'Private, explainable dashboards for the data you choose to explore.', icon: '/icons/vistral.png?v=20260430-1',
-    status: 'public', statusLabel: 'App Store release', version: '1.4.1', releaseDate: '2026-12', platforms: ['iOS', 'iPadOS', 'watchOS'],
+    status: 'public', statusLabel: 'App Store release', version: '1.4.1', releaseDate: '2026-12-23', platforms: ['iOS', 'iPadOS', 'watchOS'],
     useCases: ['analytics', 'visual', 'insights'], overview: '/apps/vistral/overview', installation: '/apps/vistral/installation', changelog: '/apps/vistral/changelog', privacy: '/policies/privacy-policy',
     installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/vistral/id6759879882', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Vistral-Public/', privacySummary: 'No account or ad tracking; raw data stays on the device, and only lightweight settings sync through iCloud.'
   },
@@ -111,7 +111,7 @@ export const appCatalog: AppCatalogEntry[] = [
   {
     slug: 'votum', name: 'Votum', category: 'Polls, elections, and parliaments',
     description: 'Weighted poll trends for the Bundestag, all 16 Länder, and Europe, with seats, coalitions, and forecasts.', icon: '/icons/votum.png?v=20261216-1',
-    status: 'public', statusLabel: 'App Store release', version: '1.2', releaseDate: '2026-12', platforms: ['iOS', 'iPadOS', 'watchOS', 'Web'],
+    status: 'public', statusLabel: 'App Store release', version: '1.2', releaseDate: '2026-12-23', platforms: ['iOS', 'iPadOS', 'watchOS', 'Web'],
     useCases: ['politics', 'data', 'insights'], overview: '/apps/votum/overview', installation: '/apps/votum/installation', changelog: '/apps/votum/changelog', privacy: '/apps/votum/privacy-policy',
     installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/votum-politik-umfragen/id6847513547', websiteLabel: 'Web version', websiteUrl: 'https://h3pdesign.github.io/votum-data/app/', privacySummary: 'No Votum account is needed to browse polls. Optional law votes require iCloud and are linked to a pseudonymous identifier.'
   }

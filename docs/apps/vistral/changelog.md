@@ -1,6 +1,6 @@
 # Vistral Changelog
 
-## 1.4.1 (App Store, December 2026)
+## 1.4.1 (App Store, December 23, 2026)
 
 - Imported data stays visible after launch, and CSV import handles more bank and app formats.
 - Counts Health and Calendar exports more accurately, and PDF exports include the full report.

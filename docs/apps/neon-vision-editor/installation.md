@@ -23,7 +23,7 @@ Neon Vision Editor is available through the App Store, GitHub Releases, and Home
 |---|---|---|
 | GitHub Releases | macOS | v2.6.2 direct notarized build |
 | Homebrew Cask | macOS | Latest cask delivery |
-| App Store | macOS / iOS / iPadOS / visionOS | v2.6.2 on iOS / iPadOS, v2.5.4 on macOS, v2.6.1 on visionOS |
+| App Store | macOS / iOS / iPadOS / visionOS | v2.6.2 on macOS / iOS / iPadOS, v2.6.1 on visionOS |
 | TestFlight | iOS / iPadOS / macOS / visionOS | Preview availability varies |
 
 ## Direct macOS Install

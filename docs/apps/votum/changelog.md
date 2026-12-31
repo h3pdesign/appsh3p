@@ -1,6 +1,6 @@
 # Votum Changelog
 
-## 1.2 (App Store, December 2026)
+## 1.2 (App Store, December 23, 2026)
 
 - Splits the home country, Abroad and USA tabs into sections such as overview, coalitions, polls and laws.
 - A new button compares the poll trend with the last election.

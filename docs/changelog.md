@@ -11,6 +11,12 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 ## December 2026
 
+### Gallarium 1.3.1 - December 31, 2026 (App Store)
+
+- Fixes a crash when deleting a mask, and the gallery shows edits, including crop and rotation, before you save them. For iPhone and iPad; the Mac version is on TestFlight.
+
+[Product website](https://h3pdesign.github.io/gallarium/) · [App Store](https://apps.apple.com/app/gallarium-image-masonry/id6849888587)
+
 ### Prismwake 1.2 - December 30, 2026 (App Store)
 
 - Adds a Forecast view that compares current recurring revenue with what you could earn if every active trial converted.
@@ -53,13 +59,13 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 [Full release notes](/apps/morphia/changelog) · [App Store](https://apps.apple.com/app/morphia-living-art/id6833573410)
 
-### Vistral 1.4.1 - December 2026 (App Store)
+### Vistral 1.4.1 - December 23, 2026 (App Store)
 
 - Keeps imported data visible after launch and reads more CSV formats.
 
 [Full release notes](/apps/vistral/changelog) · [App Store](https://apps.apple.com/app/vistral/id6759879882)
 
-### Votum 1.2 - December 2026 (App Store)
+### Votum 1.2 - December 23, 2026 (App Store)
 
 - Splits the country tabs into sections and compares the poll trend with the last election. Version 1.1 added the USA tab and the Freedom Barometer.
 
