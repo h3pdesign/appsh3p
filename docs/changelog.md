@@ -9,6 +9,14 @@ Source: published release notes and documentation snapshots from the H3P app cat
   <span class="is-breaking">Breaking</span>
 </div>
 
+## January 2027
+
+### Gallarium for Mac (Mac App Store)
+
+- The first Mac version is in the App Store since the turn of the year. It shares one listing and one Gallarium Pro purchase with iPhone and iPad.
+
+[Product website](https://h3pdesign.github.io/gallarium/) · [App Store](https://apps.apple.com/app/gallarium-image-masonry/id6849888587)
+
 ## December 2026
 
 ### Gallarium 1.3.1 - December 31, 2026 (App Store)
