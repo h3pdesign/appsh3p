@@ -405,7 +405,7 @@
   <article class="app-card app-card-gallarium" data-status="public" data-platforms="macos,ipados,ios" data-use-cases="visual,workflow">
     <img loading="lazy" decoding="async" src="/icons/gallarium.png" alt="Gallarium icon" class="app-icon" />
     <div class="app-card-content">
-      <h3 class="app-title-row"><a class="app-title-link" href="https://h3pdesign.github.io/gallarium/" target="_blank" rel="noreferrer">Gallarium</a><span class="app-status app-status-release">App Store: iPhone and iPad / Mac beta</span></h3>
+      <h3 class="app-title-row"><a class="app-title-link" href="https://h3pdesign.github.io/gallarium/" target="_blank" rel="noreferrer">Gallarium</a><span class="app-status app-status-release">App Store: iPhone, iPad and Mac</span></h3>
       <div class="app-card-meta-row">
         <div class="app-platform-pills">
           <span>macOS</span><span>iPadOS</span><span>iOS</span>
