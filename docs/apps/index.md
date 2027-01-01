@@ -351,13 +351,13 @@
     </div>
   </article>
 
-  <article class="app-card app-card-morphia" data-changelog="/apps/morphia/changelog" data-status="public" data-platforms="ipados,ios,watchos" data-use-cases="art,visual,learning">
+  <article class="app-card app-card-morphia" data-changelog="/apps/morphia/changelog" data-status="public" data-platforms="macos,ipados,ios,watchos" data-use-cases="art,visual,learning">
     <img loading="lazy" decoding="async" src="/icons/morphia.png?v=20261114-1" alt="Morphia icon" class="app-icon" />
     <div class="app-card-content">
       <h3 class="app-title-row"><a class="app-title-link" href="/apps/morphia/overview">Morphia</a><span class="app-status app-status-release">App Store release</span></h3>
       <div class="app-card-meta-row">
         <div class="app-platform-pills">
-          <span>iPadOS</span><span>iOS</span><span>watchOS</span>
+          <span>macOS</span><span>iPadOS</span><span>iOS</span><span>watchOS</span>
         </div>
         <div class="app-meta-right">
           <span class="app-doc-state app-doc-state-active">Docs: Active</span>
