@@ -6,7 +6,7 @@ Download [Morphia: Living Art on the App Store](https://apps.apple.com/app/morph
 
 ## Requirements
 
-- iPhone or iPad with iOS / iPadOS 18 or later
+- iPhone or iPad with iOS / iPadOS 18 or later, or a Mac with macOS 15 or later
 - for the Watch app: Apple Watch with watchOS 11 or later
 - a Metal-capable device (all devices that run iOS 18 qualify)
 

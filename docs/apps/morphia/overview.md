@@ -16,7 +16,7 @@ head:
 
 ## Application Purpose
 
-Morphia (listed on the App Store as **Morphia: Living Art**) is a generative art studio for iPhone, iPad, and Apple Watch where every canvas is a real biology simulation: animal coats, starling murmurations, cuttlefish skin, slime mould, fireflies, and sunflowers. You nudge the living system and it grows the art. Short "Why?" cards, deep dives, and quizzes explain the science, with every fact sourced from peer-reviewed research.
+Morphia (listed on the App Store as **Morphia: Living Art**) is a generative art studio for iPhone, iPad, Mac, and Apple Watch where every canvas is a real biology simulation: animal coats, starling murmurations, cuttlefish skin, slime mould, fireflies, and sunflowers. You nudge the living system and it grows the art. Short "Why?" cards, deep dives, and quizzes explain the science, with every fact sourced from peer-reviewed research.
 
 Primary user outcomes:
 
@@ -27,6 +27,7 @@ Primary user outcomes:
 - play ten game modes with stars, Expeditions, goals, and Game Center leaderboards
 
 <div class="overview-platform-badges overview-reveal" aria-label="supported platforms">
+  <span>macOS</span>
   <span>iOS</span>
   <span>iPadOS</span>
   <span>watchOS</span>
@@ -89,6 +90,7 @@ A one-time **Morphia Studio** in-app purchase (9,99 €, or the local App Store 
 
 - iOS 18 or later
 - iPadOS 18 or later
+- macOS 15 or later
 - watchOS 11 or later (Apple Watch app included)
 
 Morphia is designed iPhone-first and available in English and German. Get it on the App Store as [Morphia: Living Art](https://apps.apple.com/app/morphia-living-art/id6833573410).

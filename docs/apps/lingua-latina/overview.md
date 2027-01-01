@@ -27,13 +27,14 @@ Primary user outcomes:
 - ask optional AI-assisted questions without changing the local-first core workflow
 
 <div class="overview-platform-badges overview-reveal" aria-label="supported platforms">
+  <span>macOS</span>
   <span>iOS</span>
   <span>iPadOS</span>
 </div>
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
   <div><span>App Store version</span><strong>1.10</strong></div>
-  <div><span>App Store platforms</span><strong>iPhone / iPad</strong></div>
+  <div><span>App Store platforms</span><strong>iPhone / iPad / Mac</strong></div>
   <div><span>distribution</span><strong>App Store</strong></div>
 </div>
 
@@ -79,8 +80,9 @@ Optional external AI providers are user-selected in Settings. API keys are store
 
 - iOS
 - iPadOS
+- macOS 14 or later
 
-The current public App Store listing is for iPhone and iPad. macOS and visionOS targets in project materials are not presented as public App Store availability.
+The current public App Store listing is for iPhone, iPad and Mac. The Mac version is 1.9.1. The visionOS target in project materials is not presented as public App Store availability.
 
 ## Related Pages
 
