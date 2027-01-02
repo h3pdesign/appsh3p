@@ -10,7 +10,8 @@ The developer collects no data. Star Tally has no analytics, tracking, advertisi
 
 ## Requests to GitHub
 
-- Star Tally contacts GitHub's API directly from your Mac to load the repositories you choose. GitHub receives the repository names, your IP address and, if you added one, your GitHub token.
+- Star Tally contacts GitHub's API directly from your Mac to load the repositories you choose. GitHub receives the repository names, your IP address, the app's name and, if you added one, your GitHub token.
+- "Open on GitHub" opens the page in your browser.
 - GitHub handles these requests under its own [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 - A token is optional for public repositories. GitHub requires one for traffic data.
 
@@ -18,7 +19,14 @@ The developer collects no data. Star Tally has no analytics, tracking, advertisi
 
 - Your GitHub token is stored in the macOS Keychain.
 - Repository names, favorites and preferences are stored locally on your Mac.
-- Daily repository figures are saved on your Mac so the app can show a longer history than GitHub keeps.
+- Daily figures are saved on your Mac so the app can show a longer history than GitHub keeps: stars, release downloads and, with a suitable token, views and clones.
+- Nothing is synced through iCloud.
+
+## Removing Data
+
+- **Token:** choose Settings → GitHub Token → Clear Token. Do this before you delete the app, because deleting the app does not remove the Keychain entry. You can also revoke the token on GitHub.
+- **Saved history:** choose Settings → Delete Saved History.
+- **Everything else:** quit Star Tally and delete the folder `~/Library/Containers/com.h3p.StarTally`.
 
 ## Contact
 
