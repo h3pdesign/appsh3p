@@ -8,7 +8,7 @@ head:
       content: https://apps-h3p.com/media/metrics/dashboard-ipad.png
   - - script
     - type: application/ld+json
-    - '{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://apps-h3p.com/#organization","name":"H3P","url":"https://apps-h3p.com","sameAs":["https://github.com/h3pdesign"]},{"@type":"SoftwareApplication","@id":"https://apps-h3p.com/apps/metric-data/overview#app","name":"Metrics Data","applicationCategory":"BusinessApplication","operatingSystem":"iOS, iPadOS, watchOS","url":"https://apps-h3p.com/apps/metric-data/overview","downloadUrl":"https://apps.apple.com/app/metrics-data/id6758959570","softwareVersion":"1.1.8","isAccessibleForFree":true,"publisher":{"@id":"https://apps-h3p.com/#organization"}}]}'
+    - '{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://apps-h3p.com/#organization","name":"H3P","url":"https://apps-h3p.com","sameAs":["https://github.com/h3pdesign"]},{"@type":"SoftwareApplication","@id":"https://apps-h3p.com/apps/metric-data/overview#app","name":"Metrics Data","applicationCategory":"BusinessApplication","operatingSystem":"iOS, iPadOS, macOS, watchOS","url":"https://apps-h3p.com/apps/metric-data/overview","downloadUrl":"https://apps.apple.com/app/metrics-data/id6758959570","softwareVersion":"1.1.8","isAccessibleForFree":true,"publisher":{"@id":"https://apps-h3p.com/#organization"}}]}'
 ---
 
 # Metrics Data
@@ -41,12 +41,13 @@ The App Store listing shows version **1.1.8** (released December 16, 2026, and o
 <div class="overview-platform-badges overview-reveal" aria-label="supported platforms">
   <span>iOS</span>
   <span>iPadOS</span>
+  <span>macOS</span>
   <span>watchOS</span>
 </div>
 
 <div class="overview-mini-stats overview-reveal" aria-label="app stats">
   <div><span>App Store version</span><strong>1.1.8</strong></div>
-  <div><span>App Store platforms</span><strong>iPhone / iPad / Apple Watch</strong></div>
+  <div><span>App Store platforms</span><strong>iPhone / iPad / Mac / Apple Watch</strong></div>
   <div><span>distribution</span><strong>App Store</strong></div>
 </div>
 <div class="overview-hero overview-app-metric overview-reveal">

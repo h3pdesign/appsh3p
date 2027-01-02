@@ -48,7 +48,7 @@ export const appCatalog: AppCatalogEntry[] = [
   {
     slug: 'metric-data', name: 'Metrics Data', category: 'AdSense and GA4 analytics workspace',
     description: 'Focused AdSense and GA4 reporting with secure, account-owned access.', icon: '/icons/metric-data.png?v=20260430-1',
-    status: 'public', statusLabel: 'App Store release', version: '1.1.8', releaseDate: '2026-12-16', platforms: ['iOS', 'iPadOS', 'watchOS'],
+    status: 'public', statusLabel: 'App Store release', version: '1.1.8', releaseDate: '2026-12-16', platforms: ['macOS', 'iPadOS', 'iOS', 'watchOS'],
     useCases: ['analytics', 'reporting'], overview: '/apps/metric-data/overview', installation: '/apps/metric-data/installation', changelog: '/apps/metric-data/changelog', privacy: '/apps/metric-data/privacy-policy',
     installLabel: 'App Store', installUrl: 'https://apps.apple.com/app/metrics-data/id6758959570', websiteLabel: 'Product website', websiteUrl: 'https://h3pdesign.github.io/Metrics-Data-Public/', privacySummary: 'Google account data is user-authorized; App Store privacy lists Data Not Collected.'
   },
