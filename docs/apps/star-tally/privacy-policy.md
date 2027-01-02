@@ -25,7 +25,7 @@ The developer collects no data. Star Tally has no analytics, tracking, advertisi
 ## Removing Data
 
 - **Token:** choose Settings → GitHub Token → Clear Token. Do this before you delete the app, because deleting the app does not remove the Keychain entry. You can also revoke the token on GitHub.
-- **Saved history:** choose Settings → Delete Saved History.
+- **Saved history:** choose Settings → Saved History → Delete Saved History. Star Tally then starts a new history from the current figures.
 - **Everything else:** quit Star Tally and delete the folder `~/Library/Containers/com.h3p.StarTally`.
 
 ## Contact
