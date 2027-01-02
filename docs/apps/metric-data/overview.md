@@ -36,7 +36,7 @@ Primary use:
 
 This app is not a public data crawler and does not access data outside the Google accounts explicitly authorized by the signed-in user. Metrics Data is available for iPhone, iPad, Mac, and Apple Watch.
 
-The App Store listing shows version **1.1.8** (released December 16, 2026). It adds App Analytics from App Store Connect for each app. On iPad and foldable iPhones, charts appear side by side with chart zoom, your chart selection is kept when you fold, unfold, or resize, and privacy and terms links open in your language.
+The App Store listing shows version **1.1.8** (released December 16, 2026, and on January 1, 2027 for the Mac). It adds App Analytics from App Store Connect for each app. On iPad and foldable iPhones, charts appear side by side with chart zoom, your chart selection is kept when you fold, unfold, or resize, and privacy and terms links open in your language.
 
 <div class="overview-platform-badges overview-reveal" aria-label="supported platforms">
   <span>iOS</span>

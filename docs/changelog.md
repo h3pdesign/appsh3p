@@ -11,6 +11,12 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 ## January 2027
 
+### Metrics Data 1.1.8 - January 1, 2027 (Mac App Store)
+
+- Brings App Analytics from App Store Connect to the Mac, such as impressions, conversion rate and crashes for each app. iPhone and iPad have had it since December 16.
+
+[Full release notes](/apps/metric-data/changelog) · [App Store](https://apps.apple.com/app/metrics-data/id6758959570)
+
 ### Gallarium for Mac (Mac App Store)
 
 - The first Mac version is in the App Store since the turn of the year. It shares one listing and one Gallarium Pro purchase with iPhone and iPad.
@@ -61,7 +67,7 @@ Source: published release notes and documentation snapshots from the H3P app cat
 
 [Full release notes](/apps/history-vision/changelog) · [App Store](https://apps.apple.com/app/history-vision/id6811299487)
 
-### Prismwake 1.1.1 - December 2026 (App Store)
+### Prismwake 1.1.1 - December 25, 2026 (App Store)
 
 - Keeps syncing when the private iCloud copy has a problem. Version 1.1 added weekly totals, trend comparisons and rank movement.
 

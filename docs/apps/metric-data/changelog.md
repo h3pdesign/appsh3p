@@ -4,7 +4,7 @@
 
 - Adds App Analytics from App Store Connect: impressions, product page views, conversion rate, sessions, active devices, crashes, installs and deletions for each app.
 - Lists App Store Connect as its own account, and draws each metric in quality and reach charts as its own line.
-- The Mac App Store listing showed 1.1.7 when checked on December 29.
+- Version 1.1.8 reached the Mac App Store on January 1, 2027.
 
 [View on the App Store](https://apps.apple.com/app/metrics-data/id6758959570)
 
