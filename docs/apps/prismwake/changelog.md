@@ -5,7 +5,7 @@
 - Adds a Forecast view under Revenue. It compares your current monthly recurring revenue with what you could earn if every active trial converted.
 - Switches between sales and proceeds, filters by app and shows both amounts in your preferred currency.
 
-## 1.1.1 · App Store release · December 2026
+## 1.1.1 · App Store release · December 25, 2026
 
 - A problem with the private iCloud copy no longer interrupts syncing, so subscription reports load reliably.
 - Explains iCloud problems in plain language.

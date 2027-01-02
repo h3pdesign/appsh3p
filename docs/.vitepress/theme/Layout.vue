@@ -772,8 +772,8 @@ function ensureHomeWidgets() {
 
       <section class="home-hero-widget-card home-hero-ticker">
         <h3>Latest release</h3>
-        <p><strong>Gallarium 1.3.1</strong> is the latest App Store release, published December 31, 2026.</p>
-        <a href="https://apps.apple.com/app/gallarium-image-masonry/id6849888587" target="_blank" rel="noreferrer noopener">View App Store listing</a>
+        <p><strong>Metrics Data 1.1.8 for Mac</strong> is the latest App Store release, published January 1, 2027.</p>
+        <a href="https://apps.apple.com/app/metrics-data/id6758959570" target="_blank" rel="noreferrer noopener">View App Store listing</a>
       </section>
     `
 
